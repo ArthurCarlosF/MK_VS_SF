@@ -1,0 +1,21 @@
+"""Publish reviewed installed files and bounded evidence, excluding ROM/states."""
+from pathlib import Path
+import json,hashlib,shutil
+W=Path(__file__).resolve().parent;R=W.parent/'repositorio-github';P=Path('D:/Projetos/Mortal Kombat vs Street Fighter');E=W/'evidencias/basicos-43-20261206';manifest=json.loads((E/'instalacao-basicos.json').read_text());proof=R/'validacao-golpes-basicos';proof.mkdir(exist_ok=True)
+for record in manifest['files']:
+ rel=Path(record['file']);src=P/'expansao'/rel;assert hashlib.sha256(src.read_bytes()).hexdigest()==record['sha256'];dst=R/'expansao'/rel;dst.parent.mkdir(parents=True,exist_ok=True);shutil.copy2(src,dst)
+for name in ['Novo plano do projeto.txt','Validacao dos golpes basicos.txt','PROGRESSO PARA CONTINUAR.txt']:shutil.copy2(P/name,R/name)
+names=['progresso.json','funcional-43-aprovado.json','comparacao-inputs-mk.json','comparacao-inputs-sf.json','dano-sf-testes.json','chefes-basicos-medidos.json','chefes-basicos-testes.json','chefes-rotinas-originais.json','recuperacao-sem-contato-mk.json','recuperacao-sem-contato-testes.json','noob-basicos-compartilhados.json','zangief-agarramento-testes.json','vinculos-testes.json','geometria-quadros-sf.json','proximos-sf.json','relogio-aereo-sf.json','multijogador-basicos.json','interface.json','interface-instalacao.json']
+for name in names:
+ if (E/name).exists():shutil.copy2(E/name,proof/name)
+portable={'version':'golpes-basicos-2026-12-09','completeOriginalFidelityValidated':False,'files':[{'file':r['file'],'sha256':r['sha256'],**({'normalizedUtf8Sha256':hashlib.sha256((P/'expansao'/r['file']).read_text('utf-8').encode('utf-8')).hexdigest()} if Path(r['file']).suffix in ['.js','.cjs','.html'] else {})} for r in manifest['files']]};(proof/'instalacao.json').write_text(json.dumps(portable,ensure_ascii=False,indent=2),encoding='utf-8')
+tools=R/'ferramentas/validacao-golpes-basicos';tools.mkdir(exist_ok=True,parents=True)
+for pattern in ['*basicos*.py','*basicos*.cjs','*agarramento-abaixado*.py','*agarramento-abaixado*.cjs','*contato-passivo*.py','*poses-curtas*.py','capturar-quadros-aereos-faltantes-sf.py','carregar-modelo-testes.cjs','dano-nativo-sf.cjs','extrair-dano-basicos-sf.py','verificar-dano-original-sf.cjs','exportar-contato-passivo-sf.py','publicar-basicos-20261209.py']:
+ for src in W.glob(pattern):shutil.copy2(src,tools/src.name)
+(tools/'LEIA-ME.txt').write_text('Ferramentas da bancada local, preservadas para auditoria. Não são a rotina portátil npm test.\nAs capturas/exportações dependem das ROMs, ferramentas nativas e evidências locais não publicadas. O carregador aceita MK_ROOT para localizar expansao/. Caminhos de evidência e de fontes originais precisam ser configurados para outro ambiente. Os relatórios portáteis estão em validacao-golpes-basicos/.\n',encoding='utf-8')
+p=R/'package.json';package=json.loads(p.read_text());test=package['scripts']['test'];prefix='node validacao-golpes-basicos/verificar-recursos.cjs && ';package['scripts']['test']=test if prefix in test else prefix+test;p.write_text(json.dumps(package,ensure_ascii=False,indent=2)+'\n',encoding='utf-8')
+p=R/'PUBLICACAO.json';publication=json.loads(p.read_text());publication.update({'version':'golpes-basicos-2026-12-09','completeGame':False,'basicAttacksOriginalFidelityValidated':False,'basicAttacksNewlyApprovedCheckboxes':0,'basicAttacksProgressReport':'validacao-golpes-basicos/progresso.json'});p.write_text(json.dumps(publication,ensure_ascii=False,indent=2)+'\n',encoding='utf-8')
+p=R/'README.md';text=p.read_text('utf-8');paragraph='Correções de golpes básicos em 09/12/2026: dano SF pelas tabelas originais, contato por quadro, relógio aéreo, recuperação de MK, agarrão abaixado de Zangief e rotinas básicas dos chefes. As baterias de dano/primeiro contato passaram em 1.495 casos MK e 1.360 SF. A validação integral dos golpes básicos dos 43 ainda está pendente; nenhuma caixa nova foi marcada. Consulte [o relatório de progresso](validacao-golpes-basicos/progresso.json) e [as pendências](Validacao%20dos%20golpes%20basicos.txt).\n\n'
+if paragraph not in text:text=text.replace('## Organização e publicação',paragraph+'## Organização e publicação')
+p.write_text(text,encoding='utf-8')
+print('Prepared',len(manifest['files']),'installed files and selected evidence; no ROM, state or raw capture published')

@@ -1,0 +1,308 @@
+{
+  "scope": "Functional basic attacks, real controller selection and contact matrix. Original comparison is separately required before ticking validation.",
+  "characters": [
+    {
+      "id": "scorpion",
+      "name": "Scorpion",
+      "cases": 1430,
+      "passed": 1430,
+      "failures": []
+    },
+    {
+      "id": "ryu",
+      "name": "Ryu",
+      "cases": 1950,
+      "passed": 1950,
+      "failures": []
+    },
+    {
+      "id": "sf-1",
+      "name": "E. Honda",
+      "cases": 1950,
+      "passed": 1950,
+      "failures": []
+    },
+    {
+      "id": "sf-2",
+      "name": "Blanka",
+      "cases": 1950,
+      "passed": 1950,
+      "failures": []
+    },
+    {
+      "id": "sf-3",
+      "name": "Guile",
+      "cases": 1950,
+      "passed": 1950,
+      "failures": []
+    },
+    {
+      "id": "sf-4",
+      "name": "T. Hawk",
+      "cases": 1950,
+      "passed": 1950,
+      "failures": []
+    },
+    {
+      "id": "sf-5",
+      "name": "Fei Long",
+      "cases": 1950,
+      "passed": 1950,
+      "failures": []
+    },
+    {
+      "id": "sf-6",
+      "name": "Balrog",
+      "cases": 1950,
+      "passed": 1950,
+      "failures": []
+    },
+    {
+      "id": "sf-7",
+      "name": "Sagat",
+      "cases": 1950,
+      "passed": 1950,
+      "failures": []
+    },
+    {
+      "id": "sf-8",
+      "name": "Ken",
+      "cases": 1950,
+      "passed": 1950,
+      "failures": []
+    },
+    {
+      "id": "sf-9",
+      "name": "Chun-Li",
+      "cases": 1950,
+      "passed": 1950,
+      "failures": []
+    },
+    {
+      "id": "sf-10",
+      "name": "Zangief",
+      "cases": 1950,
+      "passed": 1950,
+      "failures": []
+    },
+    {
+      "id": "sf-11",
+      "name": "Dhalsim",
+      "cases": 1950,
+      "passed": 1950,
+      "failures": []
+    },
+    {
+      "id": "sf-12",
+      "name": "Cammy",
+      "cases": 1950,
+      "passed": 1950,
+      "failures": []
+    },
+    {
+      "id": "sf-13",
+      "name": "Dee Jay",
+      "cases": 1950,
+      "passed": 1950,
+      "failures": []
+    },
+    {
+      "id": "sf-14",
+      "name": "Vega",
+      "cases": 1950,
+      "passed": 1950,
+      "failures": []
+    },
+    {
+      "id": "sf-15",
+      "name": "M. Bison",
+      "cases": 1950,
+      "passed": 1950,
+      "failures": []
+    },
+    {
+      "id": "akuma",
+      "name": "Akuma",
+      "cases": 1950,
+      "passed": 1950,
+      "failures": []
+    },
+    {
+      "id": "mk-0",
+      "name": "Kano",
+      "cases": 1302,
+      "passed": 1302,
+      "failures": []
+    },
+    {
+      "id": "mk-1",
+      "name": "Sonya",
+      "cases": 1302,
+      "passed": 1302,
+      "failures": []
+    },
+    {
+      "id": "mk-2",
+      "name": "Jax",
+      "cases": 1302,
+      "passed": 1302,
+      "failures": []
+    },
+    {
+      "id": "mk-3",
+      "name": "Nightwolf",
+      "cases": 1238,
+      "passed": 1238,
+      "failures": []
+    },
+    {
+      "id": "mk-4",
+      "name": "Sub-Zero",
+      "cases": 1238,
+      "passed": 1238,
+      "failures": []
+    },
+    {
+      "id": "mk-5",
+      "name": "Stryker",
+      "cases": 1238,
+      "passed": 1238,
+      "failures": []
+    },
+    {
+      "id": "mk-6",
+      "name": "Sindel",
+      "cases": 1238,
+      "passed": 1238,
+      "failures": []
+    },
+    {
+      "id": "mk-7",
+      "name": "Sektor",
+      "cases": 1238,
+      "passed": 1238,
+      "failures": []
+    },
+    {
+      "id": "mk-8",
+      "name": "Cyrax",
+      "cases": 1238,
+      "passed": 1238,
+      "failures": []
+    },
+    {
+      "id": "mk-9",
+      "name": "Kung Lao",
+      "cases": 1238,
+      "passed": 1238,
+      "failures": []
+    },
+    {
+      "id": "mk-10",
+      "name": "Kabal",
+      "cases": 1238,
+      "passed": 1238,
+      "failures": []
+    },
+    {
+      "id": "mk-11",
+      "name": "Sheeva",
+      "cases": 1238,
+      "passed": 1238,
+      "failures": []
+    },
+    {
+      "id": "mk-12",
+      "name": "Shang Tsung",
+      "cases": 1238,
+      "passed": 1238,
+      "failures": []
+    },
+    {
+      "id": "mk-13",
+      "name": "Liu Kang",
+      "cases": 1238,
+      "passed": 1238,
+      "failures": []
+    },
+    {
+      "id": "mk-14",
+      "name": "Smoke",
+      "cases": 1238,
+      "passed": 1238,
+      "failures": []
+    },
+    {
+      "id": "mk-15",
+      "name": "Kitana",
+      "cases": 1238,
+      "passed": 1238,
+      "failures": []
+    },
+    {
+      "id": "mk-16",
+      "name": "Jade",
+      "cases": 1238,
+      "passed": 1238,
+      "failures": []
+    },
+    {
+      "id": "mk-17",
+      "name": "Mileena",
+      "cases": 1238,
+      "passed": 1238,
+      "failures": []
+    },
+    {
+      "id": "mk-19",
+      "name": "Reptile",
+      "cases": 1238,
+      "passed": 1238,
+      "failures": []
+    },
+    {
+      "id": "mk-20",
+      "name": "Ermac",
+      "cases": 1238,
+      "passed": 1238,
+      "failures": []
+    },
+    {
+      "id": "mk-21",
+      "name": "Classic Sub-Zero",
+      "cases": 1238,
+      "passed": 1238,
+      "failures": []
+    },
+    {
+      "id": "human-smoke",
+      "name": "Smoke Humano",
+      "cases": 1238,
+      "passed": 1238,
+      "failures": []
+    },
+    {
+      "id": "motaro",
+      "name": "Motaro",
+      "cases": 134,
+      "passed": 134,
+      "failures": []
+    },
+    {
+      "id": "shao-kahn",
+      "name": "Shao Kahn",
+      "cases": 201,
+      "passed": 201,
+      "failures": []
+    },
+    {
+      "id": "noob-saibot",
+      "name": "Noob Saibot",
+      "cases": 1238,
+      "passed": 1238,
+      "failures": []
+    }
+  ],
+  "failures": [],
+  "passed": 63581
+}

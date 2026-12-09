@@ -1,0 +1,2071 @@
+{
+  "passed": 344,
+  "total": 344,
+  "failures": [],
+  "rows": [
+    {
+      "id": "scorpion",
+      "count": 2,
+      "button": "punch",
+      "pass": true
+    },
+    {
+      "id": "scorpion",
+      "count": 2,
+      "button": "kick",
+      "pass": true
+    },
+    {
+      "id": "scorpion",
+      "count": 3,
+      "button": "punch",
+      "pass": true
+    },
+    {
+      "id": "scorpion",
+      "count": 3,
+      "button": "kick",
+      "pass": true
+    },
+    {
+      "id": "scorpion",
+      "count": 8,
+      "button": "punch",
+      "pass": true
+    },
+    {
+      "id": "scorpion",
+      "count": 8,
+      "button": "kick",
+      "pass": true
+    },
+    {
+      "id": "scorpion",
+      "count": 16,
+      "button": "punch",
+      "pass": true
+    },
+    {
+      "id": "scorpion",
+      "count": 16,
+      "button": "kick",
+      "pass": true
+    },
+    {
+      "id": "ryu",
+      "count": 2,
+      "button": "punch",
+      "pass": true
+    },
+    {
+      "id": "ryu",
+      "count": 2,
+      "button": "kick",
+      "pass": true
+    },
+    {
+      "id": "ryu",
+      "count": 3,
+      "button": "punch",
+      "pass": true
+    },
+    {
+      "id": "ryu",
+      "count": 3,
+      "button": "kick",
+      "pass": true
+    },
+    {
+      "id": "ryu",
+      "count": 8,
+      "button": "punch",
+      "pass": true
+    },
+    {
+      "id": "ryu",
+      "count": 8,
+      "button": "kick",
+      "pass": true
+    },
+    {
+      "id": "ryu",
+      "count": 16,
+      "button": "punch",
+      "pass": true
+    },
+    {
+      "id": "ryu",
+      "count": 16,
+      "button": "kick",
+      "pass": true
+    },
+    {
+      "id": "sf-1",
+      "count": 2,
+      "button": "punch",
+      "pass": true
+    },
+    {
+      "id": "sf-1",
+      "count": 2,
+      "button": "kick",
+      "pass": true
+    },
+    {
+      "id": "sf-1",
+      "count": 3,
+      "button": "punch",
+      "pass": true
+    },
+    {
+      "id": "sf-1",
+      "count": 3,
+      "button": "kick",
+      "pass": true
+    },
+    {
+      "id": "sf-1",
+      "count": 8,
+      "button": "punch",
+      "pass": true
+    },
+    {
+      "id": "sf-1",
+      "count": 8,
+      "button": "kick",
+      "pass": true
+    },
+    {
+      "id": "sf-1",
+      "count": 16,
+      "button": "punch",
+      "pass": true
+    },
+    {
+      "id": "sf-1",
+      "count": 16,
+      "button": "kick",
+      "pass": true
+    },
+    {
+      "id": "sf-2",
+      "count": 2,
+      "button": "punch",
+      "pass": true
+    },
+    {
+      "id": "sf-2",
+      "count": 2,
+      "button": "kick",
+      "pass": true
+    },
+    {
+      "id": "sf-2",
+      "count": 3,
+      "button": "punch",
+      "pass": true
+    },
+    {
+      "id": "sf-2",
+      "count": 3,
+      "button": "kick",
+      "pass": true
+    },
+    {
+      "id": "sf-2",
+      "count": 8,
+      "button": "punch",
+      "pass": true
+    },
+    {
+      "id": "sf-2",
+      "count": 8,
+      "button": "kick",
+      "pass": true
+    },
+    {
+      "id": "sf-2",
+      "count": 16,
+      "button": "punch",
+      "pass": true
+    },
+    {
+      "id": "sf-2",
+      "count": 16,
+      "button": "kick",
+      "pass": true
+    },
+    {
+      "id": "sf-3",
+      "count": 2,
+      "button": "punch",
+      "pass": true
+    },
+    {
+      "id": "sf-3",
+      "count": 2,
+      "button": "kick",
+      "pass": true
+    },
+    {
+      "id": "sf-3",
+      "count": 3,
+      "button": "punch",
+      "pass": true
+    },
+    {
+      "id": "sf-3",
+      "count": 3,
+      "button": "kick",
+      "pass": true
+    },
+    {
+      "id": "sf-3",
+      "count": 8,
+      "button": "punch",
+      "pass": true
+    },
+    {
+      "id": "sf-3",
+      "count": 8,
+      "button": "kick",
+      "pass": true
+    },
+    {
+      "id": "sf-3",
+      "count": 16,
+      "button": "punch",
+      "pass": true
+    },
+    {
+      "id": "sf-3",
+      "count": 16,
+      "button": "kick",
+      "pass": true
+    },
+    {
+      "id": "sf-4",
+      "count": 2,
+      "button": "punch",
+      "pass": true
+    },
+    {
+      "id": "sf-4",
+      "count": 2,
+      "button": "kick",
+      "pass": true
+    },
+    {
+      "id": "sf-4",
+      "count": 3,
+      "button": "punch",
+      "pass": true
+    },
+    {
+      "id": "sf-4",
+      "count": 3,
+      "button": "kick",
+      "pass": true
+    },
+    {
+      "id": "sf-4",
+      "count": 8,
+      "button": "punch",
+      "pass": true
+    },
+    {
+      "id": "sf-4",
+      "count": 8,
+      "button": "kick",
+      "pass": true
+    },
+    {
+      "id": "sf-4",
+      "count": 16,
+      "button": "punch",
+      "pass": true
+    },
+    {
+      "id": "sf-4",
+      "count": 16,
+      "button": "kick",
+      "pass": true
+    },
+    {
+      "id": "sf-5",
+      "count": 2,
+      "button": "punch",
+      "pass": true
+    },
+    {
+      "id": "sf-5",
+      "count": 2,
+      "button": "kick",
+      "pass": true
+    },
+    {
+      "id": "sf-5",
+      "count": 3,
+      "button": "punch",
+      "pass": true
+    },
+    {
+      "id": "sf-5",
+      "count": 3,
+      "button": "kick",
+      "pass": true
+    },
+    {
+      "id": "sf-5",
+      "count": 8,
+      "button": "punch",
+      "pass": true
+    },
+    {
+      "id": "sf-5",
+      "count": 8,
+      "button": "kick",
+      "pass": true
+    },
+    {
+      "id": "sf-5",
+      "count": 16,
+      "button": "punch",
+      "pass": true
+    },
+    {
+      "id": "sf-5",
+      "count": 16,
+      "button": "kick",
+      "pass": true
+    },
+    {
+      "id": "sf-6",
+      "count": 2,
+      "button": "punch",
+      "pass": true
+    },
+    {
+      "id": "sf-6",
+      "count": 2,
+      "button": "kick",
+      "pass": true
+    },
+    {
+      "id": "sf-6",
+      "count": 3,
+      "button": "punch",
+      "pass": true
+    },
+    {
+      "id": "sf-6",
+      "count": 3,
+      "button": "kick",
+      "pass": true
+    },
+    {
+      "id": "sf-6",
+      "count": 8,
+      "button": "punch",
+      "pass": true
+    },
+    {
+      "id": "sf-6",
+      "count": 8,
+      "button": "kick",
+      "pass": true
+    },
+    {
+      "id": "sf-6",
+      "count": 16,
+      "button": "punch",
+      "pass": true
+    },
+    {
+      "id": "sf-6",
+      "count": 16,
+      "button": "kick",
+      "pass": true
+    },
+    {
+      "id": "sf-7",
+      "count": 2,
+      "button": "punch",
+      "pass": true
+    },
+    {
+      "id": "sf-7",
+      "count": 2,
+      "button": "kick",
+      "pass": true
+    },
+    {
+      "id": "sf-7",
+      "count": 3,
+      "button": "punch",
+      "pass": true
+    },
+    {
+      "id": "sf-7",
+      "count": 3,
+      "button": "kick",
+      "pass": true
+    },
+    {
+      "id": "sf-7",
+      "count": 8,
+      "button": "punch",
+      "pass": true
+    },
+    {
+      "id": "sf-7",
+      "count": 8,
+      "button": "kick",
+      "pass": true
+    },
+    {
+      "id": "sf-7",
+      "count": 16,
+      "button": "punch",
+      "pass": true
+    },
+    {
+      "id": "sf-7",
+      "count": 16,
+      "button": "kick",
+      "pass": true
+    },
+    {
+      "id": "sf-8",
+      "count": 2,
+      "button": "punch",
+      "pass": true
+    },
+    {
+      "id": "sf-8",
+      "count": 2,
+      "button": "kick",
+      "pass": true
+    },
+    {
+      "id": "sf-8",
+      "count": 3,
+      "button": "punch",
+      "pass": true
+    },
+    {
+      "id": "sf-8",
+      "count": 3,
+      "button": "kick",
+      "pass": true
+    },
+    {
+      "id": "sf-8",
+      "count": 8,
+      "button": "punch",
+      "pass": true
+    },
+    {
+      "id": "sf-8",
+      "count": 8,
+      "button": "kick",
+      "pass": true
+    },
+    {
+      "id": "sf-8",
+      "count": 16,
+      "button": "punch",
+      "pass": true
+    },
+    {
+      "id": "sf-8",
+      "count": 16,
+      "button": "kick",
+      "pass": true
+    },
+    {
+      "id": "sf-9",
+      "count": 2,
+      "button": "punch",
+      "pass": true
+    },
+    {
+      "id": "sf-9",
+      "count": 2,
+      "button": "kick",
+      "pass": true
+    },
+    {
+      "id": "sf-9",
+      "count": 3,
+      "button": "punch",
+      "pass": true
+    },
+    {
+      "id": "sf-9",
+      "count": 3,
+      "button": "kick",
+      "pass": true
+    },
+    {
+      "id": "sf-9",
+      "count": 8,
+      "button": "punch",
+      "pass": true
+    },
+    {
+      "id": "sf-9",
+      "count": 8,
+      "button": "kick",
+      "pass": true
+    },
+    {
+      "id": "sf-9",
+      "count": 16,
+      "button": "punch",
+      "pass": true
+    },
+    {
+      "id": "sf-9",
+      "count": 16,
+      "button": "kick",
+      "pass": true
+    },
+    {
+      "id": "sf-10",
+      "count": 2,
+      "button": "punch",
+      "pass": true
+    },
+    {
+      "id": "sf-10",
+      "count": 2,
+      "button": "kick",
+      "pass": true
+    },
+    {
+      "id": "sf-10",
+      "count": 3,
+      "button": "punch",
+      "pass": true
+    },
+    {
+      "id": "sf-10",
+      "count": 3,
+      "button": "kick",
+      "pass": true
+    },
+    {
+      "id": "sf-10",
+      "count": 8,
+      "button": "punch",
+      "pass": true
+    },
+    {
+      "id": "sf-10",
+      "count": 8,
+      "button": "kick",
+      "pass": true
+    },
+    {
+      "id": "sf-10",
+      "count": 16,
+      "button": "punch",
+      "pass": true
+    },
+    {
+      "id": "sf-10",
+      "count": 16,
+      "button": "kick",
+      "pass": true
+    },
+    {
+      "id": "sf-11",
+      "count": 2,
+      "button": "punch",
+      "pass": true
+    },
+    {
+      "id": "sf-11",
+      "count": 2,
+      "button": "kick",
+      "pass": true
+    },
+    {
+      "id": "sf-11",
+      "count": 3,
+      "button": "punch",
+      "pass": true
+    },
+    {
+      "id": "sf-11",
+      "count": 3,
+      "button": "kick",
+      "pass": true
+    },
+    {
+      "id": "sf-11",
+      "count": 8,
+      "button": "punch",
+      "pass": true
+    },
+    {
+      "id": "sf-11",
+      "count": 8,
+      "button": "kick",
+      "pass": true
+    },
+    {
+      "id": "sf-11",
+      "count": 16,
+      "button": "punch",
+      "pass": true
+    },
+    {
+      "id": "sf-11",
+      "count": 16,
+      "button": "kick",
+      "pass": true
+    },
+    {
+      "id": "sf-12",
+      "count": 2,
+      "button": "punch",
+      "pass": true
+    },
+    {
+      "id": "sf-12",
+      "count": 2,
+      "button": "kick",
+      "pass": true
+    },
+    {
+      "id": "sf-12",
+      "count": 3,
+      "button": "punch",
+      "pass": true
+    },
+    {
+      "id": "sf-12",
+      "count": 3,
+      "button": "kick",
+      "pass": true
+    },
+    {
+      "id": "sf-12",
+      "count": 8,
+      "button": "punch",
+      "pass": true
+    },
+    {
+      "id": "sf-12",
+      "count": 8,
+      "button": "kick",
+      "pass": true
+    },
+    {
+      "id": "sf-12",
+      "count": 16,
+      "button": "punch",
+      "pass": true
+    },
+    {
+      "id": "sf-12",
+      "count": 16,
+      "button": "kick",
+      "pass": true
+    },
+    {
+      "id": "sf-13",
+      "count": 2,
+      "button": "punch",
+      "pass": true
+    },
+    {
+      "id": "sf-13",
+      "count": 2,
+      "button": "kick",
+      "pass": true
+    },
+    {
+      "id": "sf-13",
+      "count": 3,
+      "button": "punch",
+      "pass": true
+    },
+    {
+      "id": "sf-13",
+      "count": 3,
+      "button": "kick",
+      "pass": true
+    },
+    {
+      "id": "sf-13",
+      "count": 8,
+      "button": "punch",
+      "pass": true
+    },
+    {
+      "id": "sf-13",
+      "count": 8,
+      "button": "kick",
+      "pass": true
+    },
+    {
+      "id": "sf-13",
+      "count": 16,
+      "button": "punch",
+      "pass": true
+    },
+    {
+      "id": "sf-13",
+      "count": 16,
+      "button": "kick",
+      "pass": true
+    },
+    {
+      "id": "sf-14",
+      "count": 2,
+      "button": "punch",
+      "pass": true
+    },
+    {
+      "id": "sf-14",
+      "count": 2,
+      "button": "kick",
+      "pass": true
+    },
+    {
+      "id": "sf-14",
+      "count": 3,
+      "button": "punch",
+      "pass": true
+    },
+    {
+      "id": "sf-14",
+      "count": 3,
+      "button": "kick",
+      "pass": true
+    },
+    {
+      "id": "sf-14",
+      "count": 8,
+      "button": "punch",
+      "pass": true
+    },
+    {
+      "id": "sf-14",
+      "count": 8,
+      "button": "kick",
+      "pass": true
+    },
+    {
+      "id": "sf-14",
+      "count": 16,
+      "button": "punch",
+      "pass": true
+    },
+    {
+      "id": "sf-14",
+      "count": 16,
+      "button": "kick",
+      "pass": true
+    },
+    {
+      "id": "sf-15",
+      "count": 2,
+      "button": "punch",
+      "pass": true
+    },
+    {
+      "id": "sf-15",
+      "count": 2,
+      "button": "kick",
+      "pass": true
+    },
+    {
+      "id": "sf-15",
+      "count": 3,
+      "button": "punch",
+      "pass": true
+    },
+    {
+      "id": "sf-15",
+      "count": 3,
+      "button": "kick",
+      "pass": true
+    },
+    {
+      "id": "sf-15",
+      "count": 8,
+      "button": "punch",
+      "pass": true
+    },
+    {
+      "id": "sf-15",
+      "count": 8,
+      "button": "kick",
+      "pass": true
+    },
+    {
+      "id": "sf-15",
+      "count": 16,
+      "button": "punch",
+      "pass": true
+    },
+    {
+      "id": "sf-15",
+      "count": 16,
+      "button": "kick",
+      "pass": true
+    },
+    {
+      "id": "akuma",
+      "count": 2,
+      "button": "punch",
+      "pass": true
+    },
+    {
+      "id": "akuma",
+      "count": 2,
+      "button": "kick",
+      "pass": true
+    },
+    {
+      "id": "akuma",
+      "count": 3,
+      "button": "punch",
+      "pass": true
+    },
+    {
+      "id": "akuma",
+      "count": 3,
+      "button": "kick",
+      "pass": true
+    },
+    {
+      "id": "akuma",
+      "count": 8,
+      "button": "punch",
+      "pass": true
+    },
+    {
+      "id": "akuma",
+      "count": 8,
+      "button": "kick",
+      "pass": true
+    },
+    {
+      "id": "akuma",
+      "count": 16,
+      "button": "punch",
+      "pass": true
+    },
+    {
+      "id": "akuma",
+      "count": 16,
+      "button": "kick",
+      "pass": true
+    },
+    {
+      "id": "mk-0",
+      "count": 2,
+      "button": "punch",
+      "pass": true
+    },
+    {
+      "id": "mk-0",
+      "count": 2,
+      "button": "kick",
+      "pass": true
+    },
+    {
+      "id": "mk-0",
+      "count": 3,
+      "button": "punch",
+      "pass": true
+    },
+    {
+      "id": "mk-0",
+      "count": 3,
+      "button": "kick",
+      "pass": true
+    },
+    {
+      "id": "mk-0",
+      "count": 8,
+      "button": "punch",
+      "pass": true
+    },
+    {
+      "id": "mk-0",
+      "count": 8,
+      "button": "kick",
+      "pass": true
+    },
+    {
+      "id": "mk-0",
+      "count": 16,
+      "button": "punch",
+      "pass": true
+    },
+    {
+      "id": "mk-0",
+      "count": 16,
+      "button": "kick",
+      "pass": true
+    },
+    {
+      "id": "mk-1",
+      "count": 2,
+      "button": "punch",
+      "pass": true
+    },
+    {
+      "id": "mk-1",
+      "count": 2,
+      "button": "kick",
+      "pass": true
+    },
+    {
+      "id": "mk-1",
+      "count": 3,
+      "button": "punch",
+      "pass": true
+    },
+    {
+      "id": "mk-1",
+      "count": 3,
+      "button": "kick",
+      "pass": true
+    },
+    {
+      "id": "mk-1",
+      "count": 8,
+      "button": "punch",
+      "pass": true
+    },
+    {
+      "id": "mk-1",
+      "count": 8,
+      "button": "kick",
+      "pass": true
+    },
+    {
+      "id": "mk-1",
+      "count": 16,
+      "button": "punch",
+      "pass": true
+    },
+    {
+      "id": "mk-1",
+      "count": 16,
+      "button": "kick",
+      "pass": true
+    },
+    {
+      "id": "mk-2",
+      "count": 2,
+      "button": "punch",
+      "pass": true
+    },
+    {
+      "id": "mk-2",
+      "count": 2,
+      "button": "kick",
+      "pass": true
+    },
+    {
+      "id": "mk-2",
+      "count": 3,
+      "button": "punch",
+      "pass": true
+    },
+    {
+      "id": "mk-2",
+      "count": 3,
+      "button": "kick",
+      "pass": true
+    },
+    {
+      "id": "mk-2",
+      "count": 8,
+      "button": "punch",
+      "pass": true
+    },
+    {
+      "id": "mk-2",
+      "count": 8,
+      "button": "kick",
+      "pass": true
+    },
+    {
+      "id": "mk-2",
+      "count": 16,
+      "button": "punch",
+      "pass": true
+    },
+    {
+      "id": "mk-2",
+      "count": 16,
+      "button": "kick",
+      "pass": true
+    },
+    {
+      "id": "mk-3",
+      "count": 2,
+      "button": "punch",
+      "pass": true
+    },
+    {
+      "id": "mk-3",
+      "count": 2,
+      "button": "kick",
+      "pass": true
+    },
+    {
+      "id": "mk-3",
+      "count": 3,
+      "button": "punch",
+      "pass": true
+    },
+    {
+      "id": "mk-3",
+      "count": 3,
+      "button": "kick",
+      "pass": true
+    },
+    {
+      "id": "mk-3",
+      "count": 8,
+      "button": "punch",
+      "pass": true
+    },
+    {
+      "id": "mk-3",
+      "count": 8,
+      "button": "kick",
+      "pass": true
+    },
+    {
+      "id": "mk-3",
+      "count": 16,
+      "button": "punch",
+      "pass": true
+    },
+    {
+      "id": "mk-3",
+      "count": 16,
+      "button": "kick",
+      "pass": true
+    },
+    {
+      "id": "mk-4",
+      "count": 2,
+      "button": "punch",
+      "pass": true
+    },
+    {
+      "id": "mk-4",
+      "count": 2,
+      "button": "kick",
+      "pass": true
+    },
+    {
+      "id": "mk-4",
+      "count": 3,
+      "button": "punch",
+      "pass": true
+    },
+    {
+      "id": "mk-4",
+      "count": 3,
+      "button": "kick",
+      "pass": true
+    },
+    {
+      "id": "mk-4",
+      "count": 8,
+      "button": "punch",
+      "pass": true
+    },
+    {
+      "id": "mk-4",
+      "count": 8,
+      "button": "kick",
+      "pass": true
+    },
+    {
+      "id": "mk-4",
+      "count": 16,
+      "button": "punch",
+      "pass": true
+    },
+    {
+      "id": "mk-4",
+      "count": 16,
+      "button": "kick",
+      "pass": true
+    },
+    {
+      "id": "mk-5",
+      "count": 2,
+      "button": "punch",
+      "pass": true
+    },
+    {
+      "id": "mk-5",
+      "count": 2,
+      "button": "kick",
+      "pass": true
+    },
+    {
+      "id": "mk-5",
+      "count": 3,
+      "button": "punch",
+      "pass": true
+    },
+    {
+      "id": "mk-5",
+      "count": 3,
+      "button": "kick",
+      "pass": true
+    },
+    {
+      "id": "mk-5",
+      "count": 8,
+      "button": "punch",
+      "pass": true
+    },
+    {
+      "id": "mk-5",
+      "count": 8,
+      "button": "kick",
+      "pass": true
+    },
+    {
+      "id": "mk-5",
+      "count": 16,
+      "button": "punch",
+      "pass": true
+    },
+    {
+      "id": "mk-5",
+      "count": 16,
+      "button": "kick",
+      "pass": true
+    },
+    {
+      "id": "mk-6",
+      "count": 2,
+      "button": "punch",
+      "pass": true
+    },
+    {
+      "id": "mk-6",
+      "count": 2,
+      "button": "kick",
+      "pass": true
+    },
+    {
+      "id": "mk-6",
+      "count": 3,
+      "button": "punch",
+      "pass": true
+    },
+    {
+      "id": "mk-6",
+      "count": 3,
+      "button": "kick",
+      "pass": true
+    },
+    {
+      "id": "mk-6",
+      "count": 8,
+      "button": "punch",
+      "pass": true
+    },
+    {
+      "id": "mk-6",
+      "count": 8,
+      "button": "kick",
+      "pass": true
+    },
+    {
+      "id": "mk-6",
+      "count": 16,
+      "button": "punch",
+      "pass": true
+    },
+    {
+      "id": "mk-6",
+      "count": 16,
+      "button": "kick",
+      "pass": true
+    },
+    {
+      "id": "mk-7",
+      "count": 2,
+      "button": "punch",
+      "pass": true
+    },
+    {
+      "id": "mk-7",
+      "count": 2,
+      "button": "kick",
+      "pass": true
+    },
+    {
+      "id": "mk-7",
+      "count": 3,
+      "button": "punch",
+      "pass": true
+    },
+    {
+      "id": "mk-7",
+      "count": 3,
+      "button": "kick",
+      "pass": true
+    },
+    {
+      "id": "mk-7",
+      "count": 8,
+      "button": "punch",
+      "pass": true
+    },
+    {
+      "id": "mk-7",
+      "count": 8,
+      "button": "kick",
+      "pass": true
+    },
+    {
+      "id": "mk-7",
+      "count": 16,
+      "button": "punch",
+      "pass": true
+    },
+    {
+      "id": "mk-7",
+      "count": 16,
+      "button": "kick",
+      "pass": true
+    },
+    {
+      "id": "mk-8",
+      "count": 2,
+      "button": "punch",
+      "pass": true
+    },
+    {
+      "id": "mk-8",
+      "count": 2,
+      "button": "kick",
+      "pass": true
+    },
+    {
+      "id": "mk-8",
+      "count": 3,
+      "button": "punch",
+      "pass": true
+    },
+    {
+      "id": "mk-8",
+      "count": 3,
+      "button": "kick",
+      "pass": true
+    },
+    {
+      "id": "mk-8",
+      "count": 8,
+      "button": "punch",
+      "pass": true
+    },
+    {
+      "id": "mk-8",
+      "count": 8,
+      "button": "kick",
+      "pass": true
+    },
+    {
+      "id": "mk-8",
+      "count": 16,
+      "button": "punch",
+      "pass": true
+    },
+    {
+      "id": "mk-8",
+      "count": 16,
+      "button": "kick",
+      "pass": true
+    },
+    {
+      "id": "mk-9",
+      "count": 2,
+      "button": "punch",
+      "pass": true
+    },
+    {
+      "id": "mk-9",
+      "count": 2,
+      "button": "kick",
+      "pass": true
+    },
+    {
+      "id": "mk-9",
+      "count": 3,
+      "button": "punch",
+      "pass": true
+    },
+    {
+      "id": "mk-9",
+      "count": 3,
+      "button": "kick",
+      "pass": true
+    },
+    {
+      "id": "mk-9",
+      "count": 8,
+      "button": "punch",
+      "pass": true
+    },
+    {
+      "id": "mk-9",
+      "count": 8,
+      "button": "kick",
+      "pass": true
+    },
+    {
+      "id": "mk-9",
+      "count": 16,
+      "button": "punch",
+      "pass": true
+    },
+    {
+      "id": "mk-9",
+      "count": 16,
+      "button": "kick",
+      "pass": true
+    },
+    {
+      "id": "mk-10",
+      "count": 2,
+      "button": "punch",
+      "pass": true
+    },
+    {
+      "id": "mk-10",
+      "count": 2,
+      "button": "kick",
+      "pass": true
+    },
+    {
+      "id": "mk-10",
+      "count": 3,
+      "button": "punch",
+      "pass": true
+    },
+    {
+      "id": "mk-10",
+      "count": 3,
+      "button": "kick",
+      "pass": true
+    },
+    {
+      "id": "mk-10",
+      "count": 8,
+      "button": "punch",
+      "pass": true
+    },
+    {
+      "id": "mk-10",
+      "count": 8,
+      "button": "kick",
+      "pass": true
+    },
+    {
+      "id": "mk-10",
+      "count": 16,
+      "button": "punch",
+      "pass": true
+    },
+    {
+      "id": "mk-10",
+      "count": 16,
+      "button": "kick",
+      "pass": true
+    },
+    {
+      "id": "mk-11",
+      "count": 2,
+      "button": "punch",
+      "pass": true
+    },
+    {
+      "id": "mk-11",
+      "count": 2,
+      "button": "kick",
+      "pass": true
+    },
+    {
+      "id": "mk-11",
+      "count": 3,
+      "button": "punch",
+      "pass": true
+    },
+    {
+      "id": "mk-11",
+      "count": 3,
+      "button": "kick",
+      "pass": true
+    },
+    {
+      "id": "mk-11",
+      "count": 8,
+      "button": "punch",
+      "pass": true
+    },
+    {
+      "id": "mk-11",
+      "count": 8,
+      "button": "kick",
+      "pass": true
+    },
+    {
+      "id": "mk-11",
+      "count": 16,
+      "button": "punch",
+      "pass": true
+    },
+    {
+      "id": "mk-11",
+      "count": 16,
+      "button": "kick",
+      "pass": true
+    },
+    {
+      "id": "mk-12",
+      "count": 2,
+      "button": "punch",
+      "pass": true
+    },
+    {
+      "id": "mk-12",
+      "count": 2,
+      "button": "kick",
+      "pass": true
+    },
+    {
+      "id": "mk-12",
+      "count": 3,
+      "button": "punch",
+      "pass": true
+    },
+    {
+      "id": "mk-12",
+      "count": 3,
+      "button": "kick",
+      "pass": true
+    },
+    {
+      "id": "mk-12",
+      "count": 8,
+      "button": "punch",
+      "pass": true
+    },
+    {
+      "id": "mk-12",
+      "count": 8,
+      "button": "kick",
+      "pass": true
+    },
+    {
+      "id": "mk-12",
+      "count": 16,
+      "button": "punch",
+      "pass": true
+    },
+    {
+      "id": "mk-12",
+      "count": 16,
+      "button": "kick",
+      "pass": true
+    },
+    {
+      "id": "mk-13",
+      "count": 2,
+      "button": "punch",
+      "pass": true
+    },
+    {
+      "id": "mk-13",
+      "count": 2,
+      "button": "kick",
+      "pass": true
+    },
+    {
+      "id": "mk-13",
+      "count": 3,
+      "button": "punch",
+      "pass": true
+    },
+    {
+      "id": "mk-13",
+      "count": 3,
+      "button": "kick",
+      "pass": true
+    },
+    {
+      "id": "mk-13",
+      "count": 8,
+      "button": "punch",
+      "pass": true
+    },
+    {
+      "id": "mk-13",
+      "count": 8,
+      "button": "kick",
+      "pass": true
+    },
+    {
+      "id": "mk-13",
+      "count": 16,
+      "button": "punch",
+      "pass": true
+    },
+    {
+      "id": "mk-13",
+      "count": 16,
+      "button": "kick",
+      "pass": true
+    },
+    {
+      "id": "mk-14",
+      "count": 2,
+      "button": "punch",
+      "pass": true
+    },
+    {
+      "id": "mk-14",
+      "count": 2,
+      "button": "kick",
+      "pass": true
+    },
+    {
+      "id": "mk-14",
+      "count": 3,
+      "button": "punch",
+      "pass": true
+    },
+    {
+      "id": "mk-14",
+      "count": 3,
+      "button": "kick",
+      "pass": true
+    },
+    {
+      "id": "mk-14",
+      "count": 8,
+      "button": "punch",
+      "pass": true
+    },
+    {
+      "id": "mk-14",
+      "count": 8,
+      "button": "kick",
+      "pass": true
+    },
+    {
+      "id": "mk-14",
+      "count": 16,
+      "button": "punch",
+      "pass": true
+    },
+    {
+      "id": "mk-14",
+      "count": 16,
+      "button": "kick",
+      "pass": true
+    },
+    {
+      "id": "mk-15",
+      "count": 2,
+      "button": "punch",
+      "pass": true
+    },
+    {
+      "id": "mk-15",
+      "count": 2,
+      "button": "kick",
+      "pass": true
+    },
+    {
+      "id": "mk-15",
+      "count": 3,
+      "button": "punch",
+      "pass": true
+    },
+    {
+      "id": "mk-15",
+      "count": 3,
+      "button": "kick",
+      "pass": true
+    },
+    {
+      "id": "mk-15",
+      "count": 8,
+      "button": "punch",
+      "pass": true
+    },
+    {
+      "id": "mk-15",
+      "count": 8,
+      "button": "kick",
+      "pass": true
+    },
+    {
+      "id": "mk-15",
+      "count": 16,
+      "button": "punch",
+      "pass": true
+    },
+    {
+      "id": "mk-15",
+      "count": 16,
+      "button": "kick",
+      "pass": true
+    },
+    {
+      "id": "mk-16",
+      "count": 2,
+      "button": "punch",
+      "pass": true
+    },
+    {
+      "id": "mk-16",
+      "count": 2,
+      "button": "kick",
+      "pass": true
+    },
+    {
+      "id": "mk-16",
+      "count": 3,
+      "button": "punch",
+      "pass": true
+    },
+    {
+      "id": "mk-16",
+      "count": 3,
+      "button": "kick",
+      "pass": true
+    },
+    {
+      "id": "mk-16",
+      "count": 8,
+      "button": "punch",
+      "pass": true
+    },
+    {
+      "id": "mk-16",
+      "count": 8,
+      "button": "kick",
+      "pass": true
+    },
+    {
+      "id": "mk-16",
+      "count": 16,
+      "button": "punch",
+      "pass": true
+    },
+    {
+      "id": "mk-16",
+      "count": 16,
+      "button": "kick",
+      "pass": true
+    },
+    {
+      "id": "mk-17",
+      "count": 2,
+      "button": "punch",
+      "pass": true
+    },
+    {
+      "id": "mk-17",
+      "count": 2,
+      "button": "kick",
+      "pass": true
+    },
+    {
+      "id": "mk-17",
+      "count": 3,
+      "button": "punch",
+      "pass": true
+    },
+    {
+      "id": "mk-17",
+      "count": 3,
+      "button": "kick",
+      "pass": true
+    },
+    {
+      "id": "mk-17",
+      "count": 8,
+      "button": "punch",
+      "pass": true
+    },
+    {
+      "id": "mk-17",
+      "count": 8,
+      "button": "kick",
+      "pass": true
+    },
+    {
+      "id": "mk-17",
+      "count": 16,
+      "button": "punch",
+      "pass": true
+    },
+    {
+      "id": "mk-17",
+      "count": 16,
+      "button": "kick",
+      "pass": true
+    },
+    {
+      "id": "mk-19",
+      "count": 2,
+      "button": "punch",
+      "pass": true
+    },
+    {
+      "id": "mk-19",
+      "count": 2,
+      "button": "kick",
+      "pass": true
+    },
+    {
+      "id": "mk-19",
+      "count": 3,
+      "button": "punch",
+      "pass": true
+    },
+    {
+      "id": "mk-19",
+      "count": 3,
+      "button": "kick",
+      "pass": true
+    },
+    {
+      "id": "mk-19",
+      "count": 8,
+      "button": "punch",
+      "pass": true
+    },
+    {
+      "id": "mk-19",
+      "count": 8,
+      "button": "kick",
+      "pass": true
+    },
+    {
+      "id": "mk-19",
+      "count": 16,
+      "button": "punch",
+      "pass": true
+    },
+    {
+      "id": "mk-19",
+      "count": 16,
+      "button": "kick",
+      "pass": true
+    },
+    {
+      "id": "mk-20",
+      "count": 2,
+      "button": "punch",
+      "pass": true
+    },
+    {
+      "id": "mk-20",
+      "count": 2,
+      "button": "kick",
+      "pass": true
+    },
+    {
+      "id": "mk-20",
+      "count": 3,
+      "button": "punch",
+      "pass": true
+    },
+    {
+      "id": "mk-20",
+      "count": 3,
+      "button": "kick",
+      "pass": true
+    },
+    {
+      "id": "mk-20",
+      "count": 8,
+      "button": "punch",
+      "pass": true
+    },
+    {
+      "id": "mk-20",
+      "count": 8,
+      "button": "kick",
+      "pass": true
+    },
+    {
+      "id": "mk-20",
+      "count": 16,
+      "button": "punch",
+      "pass": true
+    },
+    {
+      "id": "mk-20",
+      "count": 16,
+      "button": "kick",
+      "pass": true
+    },
+    {
+      "id": "mk-21",
+      "count": 2,
+      "button": "punch",
+      "pass": true
+    },
+    {
+      "id": "mk-21",
+      "count": 2,
+      "button": "kick",
+      "pass": true
+    },
+    {
+      "id": "mk-21",
+      "count": 3,
+      "button": "punch",
+      "pass": true
+    },
+    {
+      "id": "mk-21",
+      "count": 3,
+      "button": "kick",
+      "pass": true
+    },
+    {
+      "id": "mk-21",
+      "count": 8,
+      "button": "punch",
+      "pass": true
+    },
+    {
+      "id": "mk-21",
+      "count": 8,
+      "button": "kick",
+      "pass": true
+    },
+    {
+      "id": "mk-21",
+      "count": 16,
+      "button": "punch",
+      "pass": true
+    },
+    {
+      "id": "mk-21",
+      "count": 16,
+      "button": "kick",
+      "pass": true
+    },
+    {
+      "id": "human-smoke",
+      "count": 2,
+      "button": "punch",
+      "pass": true
+    },
+    {
+      "id": "human-smoke",
+      "count": 2,
+      "button": "kick",
+      "pass": true
+    },
+    {
+      "id": "human-smoke",
+      "count": 3,
+      "button": "punch",
+      "pass": true
+    },
+    {
+      "id": "human-smoke",
+      "count": 3,
+      "button": "kick",
+      "pass": true
+    },
+    {
+      "id": "human-smoke",
+      "count": 8,
+      "button": "punch",
+      "pass": true
+    },
+    {
+      "id": "human-smoke",
+      "count": 8,
+      "button": "kick",
+      "pass": true
+    },
+    {
+      "id": "human-smoke",
+      "count": 16,
+      "button": "punch",
+      "pass": true
+    },
+    {
+      "id": "human-smoke",
+      "count": 16,
+      "button": "kick",
+      "pass": true
+    },
+    {
+      "id": "motaro",
+      "count": 2,
+      "button": "punch",
+      "pass": true
+    },
+    {
+      "id": "motaro",
+      "count": 2,
+      "button": "kick",
+      "pass": true
+    },
+    {
+      "id": "motaro",
+      "count": 3,
+      "button": "punch",
+      "pass": true
+    },
+    {
+      "id": "motaro",
+      "count": 3,
+      "button": "kick",
+      "pass": true
+    },
+    {
+      "id": "motaro",
+      "count": 8,
+      "button": "punch",
+      "pass": true
+    },
+    {
+      "id": "motaro",
+      "count": 8,
+      "button": "kick",
+      "pass": true
+    },
+    {
+      "id": "motaro",
+      "count": 16,
+      "button": "punch",
+      "pass": true
+    },
+    {
+      "id": "motaro",
+      "count": 16,
+      "button": "kick",
+      "pass": true
+    },
+    {
+      "id": "shao-kahn",
+      "count": 2,
+      "button": "punch",
+      "pass": true
+    },
+    {
+      "id": "shao-kahn",
+      "count": 2,
+      "button": "kick",
+      "pass": true
+    },
+    {
+      "id": "shao-kahn",
+      "count": 3,
+      "button": "punch",
+      "pass": true
+    },
+    {
+      "id": "shao-kahn",
+      "count": 3,
+      "button": "kick",
+      "pass": true
+    },
+    {
+      "id": "shao-kahn",
+      "count": 8,
+      "button": "punch",
+      "pass": true
+    },
+    {
+      "id": "shao-kahn",
+      "count": 8,
+      "button": "kick",
+      "pass": true
+    },
+    {
+      "id": "shao-kahn",
+      "count": 16,
+      "button": "punch",
+      "pass": true
+    },
+    {
+      "id": "shao-kahn",
+      "count": 16,
+      "button": "kick",
+      "pass": true
+    },
+    {
+      "id": "noob-saibot",
+      "count": 2,
+      "button": "punch",
+      "pass": true
+    },
+    {
+      "id": "noob-saibot",
+      "count": 2,
+      "button": "kick",
+      "pass": true
+    },
+    {
+      "id": "noob-saibot",
+      "count": 3,
+      "button": "punch",
+      "pass": true
+    },
+    {
+      "id": "noob-saibot",
+      "count": 3,
+      "button": "kick",
+      "pass": true
+    },
+    {
+      "id": "noob-saibot",
+      "count": 8,
+      "button": "punch",
+      "pass": true
+    },
+    {
+      "id": "noob-saibot",
+      "count": 8,
+      "button": "kick",
+      "pass": true
+    },
+    {
+      "id": "noob-saibot",
+      "count": 16,
+      "button": "punch",
+      "pass": true
+    },
+    {
+      "id": "noob-saibot",
+      "count": 16,
+      "button": "kick",
+      "pass": true
+    }
+  ]
+}

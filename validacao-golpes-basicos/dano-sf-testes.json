@@ -1,0 +1,6 @@
+{
+  "arithmetic": 225408,
+  "contacts": 4080,
+  "failures": [],
+  "scope": "Original ROM byte tables, all 32 random values, both health branches and low-health reduction; real combat application across MK/SF, both facings, snapshot RNG."
+}

@@ -1,0 +1,67 @@
+{
+  "moves": [
+    {
+      "id": "motaro",
+      "move": "punch",
+      "startup": 10,
+      "active": 3,
+      "recovery": 20,
+      "whiffDuration": 33,
+      "firstHitDuration": 38,
+      "nativeHitDuration": 38,
+      "poseFrames": 33,
+      "facingChanges": false
+    },
+    {
+      "id": "motaro",
+      "move": "kick",
+      "startup": 18,
+      "active": 4,
+      "recovery": 27,
+      "whiffDuration": 49,
+      "firstHitDuration": 55,
+      "nativeHitDuration": 55,
+      "poseFrames": 49,
+      "facingChanges": true
+    },
+    {
+      "id": "shao-kahn",
+      "move": "punch",
+      "startup": 12,
+      "active": 1,
+      "recovery": 17,
+      "whiffDuration": 30,
+      "firstHitDuration": 43,
+      "nativeHitDuration": 43,
+      "poseFrames": 30,
+      "facingChanges": false
+    },
+    {
+      "id": "shao-kahn",
+      "move": "kick",
+      "startup": 10,
+      "active": 2,
+      "recovery": 20,
+      "whiffDuration": 32,
+      "firstHitDuration": 44,
+      "nativeHitDuration": 44,
+      "poseFrames": 32,
+      "facingChanges": false
+    },
+    {
+      "id": "shao-kahn",
+      "move": "hammer",
+      "startup": 6,
+      "active": 2,
+      "recovery": 23,
+      "whiffDuration": 31,
+      "firstHitDuration": 43,
+      "nativeHitDuration": 43,
+      "poseFrames": 31,
+      "facingChanges": false
+    }
+  ],
+  "arcadeDisassembly": "chefes-rotinas-originais.json",
+  "historicalReference": "chefes-especiais-trabalho/MKBOSS.C",
+  "romSha256": "27827b4fc48eb8e2fd2f7291ca9ef84455a54c35776d48bddb9f28152a5053da"
+}

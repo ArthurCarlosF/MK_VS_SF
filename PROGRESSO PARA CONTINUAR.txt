@@ -1,21 +1,110 @@
-VALIDAÇÃO DAS CAMINHADAS — 27/11/2026
+RETOMADA — GOLPES BÁSICOS — 09/12/2026
 
-Concluída a rodada de caminhada dos 43 personagens: 26 MK e 17 SF.
-Os 12 SF que estavam pendentes foram aprovados: Ryu, Chun-Li, Guile, E. Honda, Blanka, Fei Long, T. Hawk, Dee Jay, Balrog, Vega, M. Bison e Akuma.
-As 86 caixas de caminhada para frente e para trás estão marcadas. Nesta rodada, somente os espaços das 24 caixas restantes foram trocados por X; o restante do plano foi preservado.
+GOLPES BÁSICOS DOS 43 PERSONAGENS — 09/12/2026
 
-Street Fighter: 442 comparações aprovadas, sem divergências de poses fora da janela aceita. São 13 percursos nos dois lados para os 17 personagens: avanço, recuo, soltura, inversão, agachamento, levantar, diagonais e botão de corrida sem criar corrida inexistente no SF.
-Os 12 pendentes têm 18 repetições nativas por percurso; Akuma recebeu ainda seis repetições independentes após sua correção final, totalizando 24. Os cinco SF anteriormente aprovados mantêm suas seis referências.
-O critério continua sendo posição dentro da faixa de variação medida no original, com tolerância de um pixel nativo e um quadro nativo; poses usam a mesma janela temporal. Isto não significa trajetórias idênticas quadro a quadro em todas as fases de Turbo.
-Uma contraprova original contra original demonstrou que a antiga amostra de seis repetições não cobria outras fases do próprio arcade: 95 de 156 casos ficaram fora, sendo 52 com diferença de posição. A amostra foi ampliada sem modificar ROM, rotinas, frequência de CPU ou tolerância. Os parâmetros foram mantidos fixos durante a captura ampliada; a correção posterior do temporizador de Akuma foi conferida com seis novas repetições.
-O deslocamento por atualização lógica e as sequências de sprites vêm das fontes nativas. O temporizador de Akuma foi medido diretamente em 611 intervalos de animação parada, evitando confundir o contador geral do jogo com o contador do personagem.
+A implementação recebeu correções e está instalada. A validação integral dos 43 NÃO está concluída. Nenhuma caixa nova foi marcada no plano.
 
-MK: preservadas as 644 comparações dos 23 personagens comuns e os seis grupos de caminhada dos três chefes, para ambos os lados.
-Chefes usam caminhadas observadas na inteligência artificial original; seus controles humanos são uma adaptação do crossover. Motaro e Shao Kahn não recebem agachamento ou corrida inventados. Noob usa a tabela ninja compartilhada da ROM com sua paleta; não houve captura de agachamento comandado por jogador no arcade.
+Conferências concluídas nesta etapa:
+- 63.581 situações funcionais dos 43, sem falhas, mais testes focados dos ajustes posteriores.
+- 1.495 comparações MK de dano e primeiro contato; 1.360 comparações SF de contato e primeiro contato.
+- 225.408 comparações do cálculo de dano SF com tabelas da ROM e 4.080 aplicações reais de contato.
+- 704 comparações da recuperação sem contato em 176 variações de MK.
+- 120 comparações dos cinco golpes básicos de Motaro/Shao Kahn.
+- 140 situações do agarrão abaixado de Zangief.
+- 19 golpes de Noob usam a tabela de animação compartilhada comprovada na ROM, com paleta e tabela de dano próprias.
+- Relógio aéreo ligado à física original para 96 variações de 16 SF; Ryu mantém sua calibração própria.
 
-Verificação no navegador: 43 personagens na bancada e 43 na instalação, sem erros de recursos. Regressão de combate: 3384 verificações aprovadas.
-A instalação tem cópia de segurança em expansao-trabalho/evidencias/caminhada-elenco-20261121/backup-instalacao-20261127, com hashes conferidos. A referência a expansao-trabalho corresponde à bancada em C:/Users/Pichau/Documents/ChatGPT/ALL_FIGHT.
+Esses números têm escopos diferentes e não equivalem a uma validação integral de fidelidade.
 
-Escopo: locomoção livre e suas transições. Esta rodada não certifica todos os golpes, finalizações, colisões entre corpos ou a validação completa dos personagens. As outras caixas permaneceram como estavam.
+PENDÊNCIAS REAIS PARA MARCAR AS CAIXAS:
+- Comparar integralmente as reações, o recuo, a pausa, a recuperação depois de contato e os efeitos visuais/sonoros de todos os golpes básicos, sem usar somente dano e primeiro contato como certificado.
+- Conferir todas as bordas das janelas ativas com entrada tardia do alvo, interrupções, cantos e transições entre estados; um primeiro contato correto não comprova a janela completa.
+- Repetir a matriz completa dos 43 com todos os últimos ajustes, e confrontar cada personagem com dois adversários do próprio universo e dois do outro nos aspectos ainda sem comparação visual/nativa completa.
+- Manter explícita a adaptação de controles humanos de chefes e Noob, que usam rotinas de IA no arcade; não tratá-los como personagens originalmente controláveis.
+- Marcar cada caixa de golpes básicos somente após concluir essas conferências para o personagem. As 43 caixas continuam sem novas marcações nesta rodada.
 
-Retomada: a caminhada para frente e para trás está concluída para o elenco inteiro. Continuar pelo próximo item ainda vazio no plano, sem desmarcar ou alterar os textos já existentes. Os traços nativos, provas e ferramentas desta rodada permanecem na bancada local; os resumos acompanham a publicação.
+Instalação: D:\Projetos\Mortal Kombat vs Street Fighter\expansao
+Backup: D:\Projetos\Mortal Kombat vs Street Fighter\backups\golpes-basicos-20261209-113154
+Bancada e evidências: C:\Users\Pichau\Documents\ChatGPT\ALL_FIGHT\expansao-trabalho\evidencias\basicos-43-20261206
+
+Relatório estruturado:
+{
+  "updatedAt": "2026-12-09T11:40:06.364658-03:00",
+  "task": "Golpes básicos dos 43 personagens",
+  "complete": false,
+  "originalFidelityValidated": false,
+  "mainPlanChanged": false,
+  "basicCheckboxesNewlyTicked": 0,
+  "mainPlanSha256": "22366a53f6f65d736fb41656132d8abc8a9e0ba5c795cb05a8a360f07b0b28cc",
+  "functional43": {
+    "characters": 43,
+    "passed": 63581,
+    "failures": 0,
+    "limit": "Full functional matrix predates the last airborne clock and whiff recovery refinements; affected changes additionally covered by native replays and focused tests below."
+  },
+  "nativeMkContacts": {
+    "passed": 1495,
+    "total": 1495,
+    "criterion": "Fresh independent native inputs on each fighter mirror. Total health loss must agree exactly in native units, first contact within one native frame. Position error is separately recorded, not certified by this first pass."
+  },
+  "nativeSfContacts": {
+    "passed": 1360,
+    "total": 1360,
+    "criterion": "Independent original input replay. Contact/no-contact and initial contact within two source frames; Turbo phase, all poses, recovery and random damage are separate evidence, not certified by this preliminary criterion."
+  },
+  "nativeSfArithmetic": {
+    "passed": 225408,
+    "realContacts": 4080,
+    "failures": 0
+  },
+  "nativeMkWhiffRecovery": {
+    "passed": 704,
+    "total": 704,
+    "failures": 0
+  },
+  "nativeBossBasics": {
+    "passed": 120,
+    "total": 120,
+    "failures": 0,
+    "aiOnlyControllerAdaptation": true
+  },
+  "nativeZangiefCrouchBite": {
+    "passed": 140,
+    "total": 140,
+    "failures": 0
+  },
+  "nativeSfForwardAirClock": {
+    "characters": 16,
+    "variants": 96,
+    "pendingBindings": 0
+  },
+  "browserSource": {
+    "status": "PASS",
+    "characters": 43
+  },
+  "browserInstallation": {
+    "status": "PASS",
+    "characters": 43
+  },
+  "multiplayer": {
+    "passed": 344,
+    "total": 344,
+    "failures": 0
+  },
+  "installation": {
+    "path": "D:\\Projetos\\Mortal Kombat vs Street Fighter\\expansao",
+    "changedFiles": 1190,
+    "backup": "D:\\Projetos\\Mortal Kombat vs Street Fighter\\backups\\golpes-basicos-20261209-113154"
+  },
+  "remaining": [
+    "Comparar integralmente as reações, o recuo, a pausa, a recuperação depois de contato e os efeitos visuais/sonoros de todos os golpes básicos, sem usar somente dano e primeiro contato como certificado.",
+    "Conferir todas as bordas das janelas ativas com entrada tardia do alvo, interrupções, cantos e transições entre estados; um primeiro contato correto não comprova a janela completa.",
+    "Repetir a matriz completa dos 43 com todos os últimos ajustes, e confrontar cada personagem com dois adversários do próprio universo e dois do outro nos aspectos ainda sem comparação visual/nativa completa.",
+    "Manter explícita a adaptação de controles humanos de chefes e Noob, que usam rotinas de IA no arcade; não tratá-los como personagens originalmente controláveis.",
+    "Marcar cada caixa de golpes básicos somente após concluir essas conferências para o personagem. As 43 caixas continuam sem novas marcações nesta rodada."
+  ]
+}
+
+Próxima ação: concluir a comparação das reações e janelas de contato dos golpes básicos, personagem por personagem. Não declarar as 43 caixas concluídas somente porque a bateria funcional e a de primeiros contatos passaram.
+
+As caminhadas já aprovadas permanecem documentadas em Validacao das caminhadas.txt. O plano só pode receber X nas caixas efetivamente validadas; preservar o restante do texto.

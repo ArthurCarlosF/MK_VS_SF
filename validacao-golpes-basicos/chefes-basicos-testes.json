@@ -1,0 +1,1207 @@
+{
+  "passed": 120,
+  "total": 120,
+  "failures": [],
+  "rows": [
+    {
+      "id": "motaro",
+      "move": "punch",
+      "rival": "scorpion",
+      "side": 1,
+      "scenario": "hit",
+      "pass": true,
+      "first": 10.197615114847828,
+      "ended": 38.130213038126556
+    },
+    {
+      "id": "motaro",
+      "move": "punch",
+      "rival": "scorpion",
+      "side": 1,
+      "scenario": "guard",
+      "pass": true,
+      "first": 10.197615114847828,
+      "ended": 38.130213038126556
+    },
+    {
+      "id": "motaro",
+      "move": "punch",
+      "rival": "scorpion",
+      "side": 1,
+      "scenario": "whiff",
+      "pass": true,
+      "first": null,
+      "ended": 33.03140548070267
+    },
+    {
+      "id": "motaro",
+      "move": "punch",
+      "rival": "scorpion",
+      "side": -1,
+      "scenario": "hit",
+      "pass": true,
+      "first": 10.197615114847828,
+      "ended": 38.130213038126556
+    },
+    {
+      "id": "motaro",
+      "move": "punch",
+      "rival": "scorpion",
+      "side": -1,
+      "scenario": "guard",
+      "pass": true,
+      "first": 10.197615114847828,
+      "ended": 38.130213038126556
+    },
+    {
+      "id": "motaro",
+      "move": "punch",
+      "rival": "scorpion",
+      "side": -1,
+      "scenario": "whiff",
+      "pass": true,
+      "first": null,
+      "ended": 33.03140548070267
+    },
+    {
+      "id": "motaro",
+      "move": "punch",
+      "rival": "mk-4",
+      "side": 1,
+      "scenario": "hit",
+      "pass": true,
+      "first": 10.197615114847828,
+      "ended": 38.130213038126556
+    },
+    {
+      "id": "motaro",
+      "move": "punch",
+      "rival": "mk-4",
+      "side": 1,
+      "scenario": "guard",
+      "pass": true,
+      "first": 10.197615114847828,
+      "ended": 38.130213038126556
+    },
+    {
+      "id": "motaro",
+      "move": "punch",
+      "rival": "mk-4",
+      "side": 1,
+      "scenario": "whiff",
+      "pass": true,
+      "first": null,
+      "ended": 33.03140548070267
+    },
+    {
+      "id": "motaro",
+      "move": "punch",
+      "rival": "mk-4",
+      "side": -1,
+      "scenario": "hit",
+      "pass": true,
+      "first": 10.197615114847828,
+      "ended": 38.130213038126556
+    },
+    {
+      "id": "motaro",
+      "move": "punch",
+      "rival": "mk-4",
+      "side": -1,
+      "scenario": "guard",
+      "pass": true,
+      "first": 10.197615114847828,
+      "ended": 38.130213038126556
+    },
+    {
+      "id": "motaro",
+      "move": "punch",
+      "rival": "mk-4",
+      "side": -1,
+      "scenario": "whiff",
+      "pass": true,
+      "first": null,
+      "ended": 33.03140548070267
+    },
+    {
+      "id": "motaro",
+      "move": "punch",
+      "rival": "ryu",
+      "side": 1,
+      "scenario": "hit",
+      "pass": true,
+      "first": 10.197615114847828,
+      "ended": 38.130213038126556
+    },
+    {
+      "id": "motaro",
+      "move": "punch",
+      "rival": "ryu",
+      "side": 1,
+      "scenario": "guard",
+      "pass": true,
+      "first": 10.197615114847828,
+      "ended": 38.130213038126556
+    },
+    {
+      "id": "motaro",
+      "move": "punch",
+      "rival": "ryu",
+      "side": 1,
+      "scenario": "whiff",
+      "pass": true,
+      "first": null,
+      "ended": 33.03140548070267
+    },
+    {
+      "id": "motaro",
+      "move": "punch",
+      "rival": "ryu",
+      "side": -1,
+      "scenario": "hit",
+      "pass": true,
+      "first": 10.197615114847828,
+      "ended": 38.130213038126556
+    },
+    {
+      "id": "motaro",
+      "move": "punch",
+      "rival": "ryu",
+      "side": -1,
+      "scenario": "guard",
+      "pass": true,
+      "first": 10.197615114847828,
+      "ended": 38.130213038126556
+    },
+    {
+      "id": "motaro",
+      "move": "punch",
+      "rival": "ryu",
+      "side": -1,
+      "scenario": "whiff",
+      "pass": true,
+      "first": null,
+      "ended": 33.03140548070267
+    },
+    {
+      "id": "motaro",
+      "move": "punch",
+      "rival": "sf-1",
+      "side": 1,
+      "scenario": "hit",
+      "pass": true,
+      "first": 10.197615114847828,
+      "ended": 38.130213038126556
+    },
+    {
+      "id": "motaro",
+      "move": "punch",
+      "rival": "sf-1",
+      "side": 1,
+      "scenario": "guard",
+      "pass": true,
+      "first": 10.197615114847828,
+      "ended": 38.130213038126556
+    },
+    {
+      "id": "motaro",
+      "move": "punch",
+      "rival": "sf-1",
+      "side": 1,
+      "scenario": "whiff",
+      "pass": true,
+      "first": null,
+      "ended": 33.03140548070267
+    },
+    {
+      "id": "motaro",
+      "move": "punch",
+      "rival": "sf-1",
+      "side": -1,
+      "scenario": "hit",
+      "pass": true,
+      "first": 10.197615114847828,
+      "ended": 38.130213038126556
+    },
+    {
+      "id": "motaro",
+      "move": "punch",
+      "rival": "sf-1",
+      "side": -1,
+      "scenario": "guard",
+      "pass": true,
+      "first": 10.197615114847828,
+      "ended": 38.130213038126556
+    },
+    {
+      "id": "motaro",
+      "move": "punch",
+      "rival": "sf-1",
+      "side": -1,
+      "scenario": "whiff",
+      "pass": true,
+      "first": null,
+      "ended": 33.03140548070267
+    },
+    {
+      "id": "motaro",
+      "move": "kick",
+      "rival": "scorpion",
+      "side": 1,
+      "scenario": "hit",
+      "pass": true,
+      "first": 18.178357378641763,
+      "ended": 55.42182127634672
+    },
+    {
+      "id": "motaro",
+      "move": "kick",
+      "rival": "scorpion",
+      "side": 1,
+      "scenario": "guard",
+      "pass": true,
+      "first": 18.178357378641763,
+      "ended": 55.42182127634672
+    },
+    {
+      "id": "motaro",
+      "move": "kick",
+      "rival": "scorpion",
+      "side": 1,
+      "scenario": "whiff",
+      "pass": true,
+      "first": null,
+      "ended": 49.214577293395884
+    },
+    {
+      "id": "motaro",
+      "move": "kick",
+      "rival": "scorpion",
+      "side": -1,
+      "scenario": "hit",
+      "pass": true,
+      "first": 18.178357378641763,
+      "ended": 55.42182127634672
+    },
+    {
+      "id": "motaro",
+      "move": "kick",
+      "rival": "scorpion",
+      "side": -1,
+      "scenario": "guard",
+      "pass": true,
+      "first": 18.178357378641763,
+      "ended": 55.42182127634672
+    },
+    {
+      "id": "motaro",
+      "move": "kick",
+      "rival": "scorpion",
+      "side": -1,
+      "scenario": "whiff",
+      "pass": true,
+      "first": null,
+      "ended": 49.214577293395884
+    },
+    {
+      "id": "motaro",
+      "move": "kick",
+      "rival": "mk-4",
+      "side": 1,
+      "scenario": "hit",
+      "pass": true,
+      "first": 18.178357378641763,
+      "ended": 55.42182127634672
+    },
+    {
+      "id": "motaro",
+      "move": "kick",
+      "rival": "mk-4",
+      "side": 1,
+      "scenario": "guard",
+      "pass": true,
+      "first": 18.178357378641763,
+      "ended": 55.42182127634672
+    },
+    {
+      "id": "motaro",
+      "move": "kick",
+      "rival": "mk-4",
+      "side": 1,
+      "scenario": "whiff",
+      "pass": true,
+      "first": null,
+      "ended": 49.214577293395884
+    },
+    {
+      "id": "motaro",
+      "move": "kick",
+      "rival": "mk-4",
+      "side": -1,
+      "scenario": "hit",
+      "pass": true,
+      "first": 18.178357378641763,
+      "ended": 55.42182127634672
+    },
+    {
+      "id": "motaro",
+      "move": "kick",
+      "rival": "mk-4",
+      "side": -1,
+      "scenario": "guard",
+      "pass": true,
+      "first": 18.178357378641763,
+      "ended": 55.42182127634672
+    },
+    {
+      "id": "motaro",
+      "move": "kick",
+      "rival": "mk-4",
+      "side": -1,
+      "scenario": "whiff",
+      "pass": true,
+      "first": null,
+      "ended": 49.214577293395884
+    },
+    {
+      "id": "motaro",
+      "move": "kick",
+      "rival": "ryu",
+      "side": 1,
+      "scenario": "hit",
+      "pass": true,
+      "first": 18.178357378641763,
+      "ended": 55.42182127634672
+    },
+    {
+      "id": "motaro",
+      "move": "kick",
+      "rival": "ryu",
+      "side": 1,
+      "scenario": "guard",
+      "pass": true,
+      "first": 18.178357378641763,
+      "ended": 55.42182127634672
+    },
+    {
+      "id": "motaro",
+      "move": "kick",
+      "rival": "ryu",
+      "side": 1,
+      "scenario": "whiff",
+      "pass": true,
+      "first": null,
+      "ended": 49.214577293395884
+    },
+    {
+      "id": "motaro",
+      "move": "kick",
+      "rival": "ryu",
+      "side": -1,
+      "scenario": "hit",
+      "pass": true,
+      "first": 18.178357378641763,
+      "ended": 55.42182127634672
+    },
+    {
+      "id": "motaro",
+      "move": "kick",
+      "rival": "ryu",
+      "side": -1,
+      "scenario": "guard",
+      "pass": true,
+      "first": 18.178357378641763,
+      "ended": 55.42182127634672
+    },
+    {
+      "id": "motaro",
+      "move": "kick",
+      "rival": "ryu",
+      "side": -1,
+      "scenario": "whiff",
+      "pass": true,
+      "first": null,
+      "ended": 49.214577293395884
+    },
+    {
+      "id": "motaro",
+      "move": "kick",
+      "rival": "sf-1",
+      "side": 1,
+      "scenario": "hit",
+      "pass": true,
+      "first": 18.178357378641763,
+      "ended": 55.42182127634672
+    },
+    {
+      "id": "motaro",
+      "move": "kick",
+      "rival": "sf-1",
+      "side": 1,
+      "scenario": "guard",
+      "pass": true,
+      "first": 18.178357378641763,
+      "ended": 55.42182127634672
+    },
+    {
+      "id": "motaro",
+      "move": "kick",
+      "rival": "sf-1",
+      "side": 1,
+      "scenario": "whiff",
+      "pass": true,
+      "first": null,
+      "ended": 49.214577293395884
+    },
+    {
+      "id": "motaro",
+      "move": "kick",
+      "rival": "sf-1",
+      "side": -1,
+      "scenario": "hit",
+      "pass": true,
+      "first": 18.178357378641763,
+      "ended": 55.42182127634672
+    },
+    {
+      "id": "motaro",
+      "move": "kick",
+      "rival": "sf-1",
+      "side": -1,
+      "scenario": "guard",
+      "pass": true,
+      "first": 18.178357378641763,
+      "ended": 55.42182127634672
+    },
+    {
+      "id": "motaro",
+      "move": "kick",
+      "rival": "sf-1",
+      "side": -1,
+      "scenario": "whiff",
+      "pass": true,
+      "first": null,
+      "ended": 49.214577293395884
+    },
+    {
+      "id": "shao-kahn",
+      "move": "punch",
+      "rival": "scorpion",
+      "side": 1,
+      "scenario": "hit",
+      "pass": true,
+      "first": 12.19280068079632,
+      "ended": 43.22902059555045
+    },
+    {
+      "id": "shao-kahn",
+      "move": "punch",
+      "rival": "scorpion",
+      "side": 1,
+      "scenario": "guard",
+      "pass": true,
+      "first": 12.19280068079632,
+      "ended": 43.22902059555045
+    },
+    {
+      "id": "shao-kahn",
+      "move": "punch",
+      "rival": "scorpion",
+      "side": 1,
+      "scenario": "whiff",
+      "pass": true,
+      "first": null,
+      "ended": 30.14947077433264
+    },
+    {
+      "id": "shao-kahn",
+      "move": "punch",
+      "rival": "scorpion",
+      "side": -1,
+      "scenario": "hit",
+      "pass": true,
+      "first": 12.19280068079632,
+      "ended": 43.22902059555045
+    },
+    {
+      "id": "shao-kahn",
+      "move": "punch",
+      "rival": "scorpion",
+      "side": -1,
+      "scenario": "guard",
+      "pass": true,
+      "first": 12.19280068079632,
+      "ended": 43.22902059555045
+    },
+    {
+      "id": "shao-kahn",
+      "move": "punch",
+      "rival": "scorpion",
+      "side": -1,
+      "scenario": "whiff",
+      "pass": true,
+      "first": null,
+      "ended": 30.14947077433264
+    },
+    {
+      "id": "shao-kahn",
+      "move": "punch",
+      "rival": "mk-4",
+      "side": 1,
+      "scenario": "hit",
+      "pass": true,
+      "first": 12.19280068079632,
+      "ended": 43.22902059555045
+    },
+    {
+      "id": "shao-kahn",
+      "move": "punch",
+      "rival": "mk-4",
+      "side": 1,
+      "scenario": "guard",
+      "pass": true,
+      "first": 12.19280068079632,
+      "ended": 43.22902059555045
+    },
+    {
+      "id": "shao-kahn",
+      "move": "punch",
+      "rival": "mk-4",
+      "side": 1,
+      "scenario": "whiff",
+      "pass": true,
+      "first": null,
+      "ended": 30.14947077433264
+    },
+    {
+      "id": "shao-kahn",
+      "move": "punch",
+      "rival": "mk-4",
+      "side": -1,
+      "scenario": "hit",
+      "pass": true,
+      "first": 12.19280068079632,
+      "ended": 43.22902059555045
+    },
+    {
+      "id": "shao-kahn",
+      "move": "punch",
+      "rival": "mk-4",
+      "side": -1,
+      "scenario": "guard",
+      "pass": true,
+      "first": 12.19280068079632,
+      "ended": 43.22902059555045
+    },
+    {
+      "id": "shao-kahn",
+      "move": "punch",
+      "rival": "mk-4",
+      "side": -1,
+      "scenario": "whiff",
+      "pass": true,
+      "first": null,
+      "ended": 30.14947077433264
+    },
+    {
+      "id": "shao-kahn",
+      "move": "punch",
+      "rival": "ryu",
+      "side": 1,
+      "scenario": "hit",
+      "pass": true,
+      "first": 12.19280068079632,
+      "ended": 43.22902059555045
+    },
+    {
+      "id": "shao-kahn",
+      "move": "punch",
+      "rival": "ryu",
+      "side": 1,
+      "scenario": "guard",
+      "pass": true,
+      "first": 12.19280068079632,
+      "ended": 43.22902059555045
+    },
+    {
+      "id": "shao-kahn",
+      "move": "punch",
+      "rival": "ryu",
+      "side": 1,
+      "scenario": "whiff",
+      "pass": true,
+      "first": null,
+      "ended": 30.14947077433264
+    },
+    {
+      "id": "shao-kahn",
+      "move": "punch",
+      "rival": "ryu",
+      "side": -1,
+      "scenario": "hit",
+      "pass": true,
+      "first": 12.19280068079632,
+      "ended": 43.22902059555045
+    },
+    {
+      "id": "shao-kahn",
+      "move": "punch",
+      "rival": "ryu",
+      "side": -1,
+      "scenario": "guard",
+      "pass": true,
+      "first": 12.19280068079632,
+      "ended": 43.22902059555045
+    },
+    {
+      "id": "shao-kahn",
+      "move": "punch",
+      "rival": "ryu",
+      "side": -1,
+      "scenario": "whiff",
+      "pass": true,
+      "first": null,
+      "ended": 30.14947077433264
+    },
+    {
+      "id": "shao-kahn",
+      "move": "punch",
+      "rival": "sf-1",
+      "side": 1,
+      "scenario": "hit",
+      "pass": true,
+      "first": 12.19280068079632,
+      "ended": 43.22902059555045
+    },
+    {
+      "id": "shao-kahn",
+      "move": "punch",
+      "rival": "sf-1",
+      "side": 1,
+      "scenario": "guard",
+      "pass": true,
+      "first": 12.19280068079632,
+      "ended": 43.22902059555045
+    },
+    {
+      "id": "shao-kahn",
+      "move": "punch",
+      "rival": "sf-1",
+      "side": 1,
+      "scenario": "whiff",
+      "pass": true,
+      "first": null,
+      "ended": 30.14947077433264
+    },
+    {
+      "id": "shao-kahn",
+      "move": "punch",
+      "rival": "sf-1",
+      "side": -1,
+      "scenario": "hit",
+      "pass": true,
+      "first": 12.19280068079632,
+      "ended": 43.22902059555045
+    },
+    {
+      "id": "shao-kahn",
+      "move": "punch",
+      "rival": "sf-1",
+      "side": -1,
+      "scenario": "guard",
+      "pass": true,
+      "first": 12.19280068079632,
+      "ended": 43.22902059555045
+    },
+    {
+      "id": "shao-kahn",
+      "move": "punch",
+      "rival": "sf-1",
+      "side": -1,
+      "scenario": "whiff",
+      "pass": true,
+      "first": null,
+      "ended": 30.14947077433264
+    },
+    {
+      "id": "shao-kahn",
+      "move": "kick",
+      "rival": "scorpion",
+      "side": 1,
+      "scenario": "hit",
+      "pass": true,
+      "first": 10.197615114847828,
+      "ended": 44.337457021077384
+    },
+    {
+      "id": "shao-kahn",
+      "move": "kick",
+      "rival": "scorpion",
+      "side": 1,
+      "scenario": "guard",
+      "pass": true,
+      "first": 10.197615114847828,
+      "ended": 44.337457021077384
+    },
+    {
+      "id": "shao-kahn",
+      "move": "kick",
+      "rival": "scorpion",
+      "side": 1,
+      "scenario": "whiff",
+      "pass": true,
+      "first": null,
+      "ended": 32.14465634028112
+    },
+    {
+      "id": "shao-kahn",
+      "move": "kick",
+      "rival": "scorpion",
+      "side": -1,
+      "scenario": "hit",
+      "pass": true,
+      "first": 10.197615114847828,
+      "ended": 44.337457021077384
+    },
+    {
+      "id": "shao-kahn",
+      "move": "kick",
+      "rival": "scorpion",
+      "side": -1,
+      "scenario": "guard",
+      "pass": true,
+      "first": 10.197615114847828,
+      "ended": 44.337457021077384
+    },
+    {
+      "id": "shao-kahn",
+      "move": "kick",
+      "rival": "scorpion",
+      "side": -1,
+      "scenario": "whiff",
+      "pass": true,
+      "first": null,
+      "ended": 32.14465634028112
+    },
+    {
+      "id": "shao-kahn",
+      "move": "kick",
+      "rival": "mk-4",
+      "side": 1,
+      "scenario": "hit",
+      "pass": true,
+      "first": 10.197615114847828,
+      "ended": 44.337457021077384
+    },
+    {
+      "id": "shao-kahn",
+      "move": "kick",
+      "rival": "mk-4",
+      "side": 1,
+      "scenario": "guard",
+      "pass": true,
+      "first": 10.197615114847828,
+      "ended": 44.337457021077384
+    },
+    {
+      "id": "shao-kahn",
+      "move": "kick",
+      "rival": "mk-4",
+      "side": 1,
+      "scenario": "whiff",
+      "pass": true,
+      "first": null,
+      "ended": 32.14465634028112
+    },
+    {
+      "id": "shao-kahn",
+      "move": "kick",
+      "rival": "mk-4",
+      "side": -1,
+      "scenario": "hit",
+      "pass": true,
+      "first": 10.197615114847828,
+      "ended": 44.337457021077384
+    },
+    {
+      "id": "shao-kahn",
+      "move": "kick",
+      "rival": "mk-4",
+      "side": -1,
+      "scenario": "guard",
+      "pass": true,
+      "first": 10.197615114847828,
+      "ended": 44.337457021077384
+    },
+    {
+      "id": "shao-kahn",
+      "move": "kick",
+      "rival": "mk-4",
+      "side": -1,
+      "scenario": "whiff",
+      "pass": true,
+      "first": null,
+      "ended": 32.14465634028112
+    },
+    {
+      "id": "shao-kahn",
+      "move": "kick",
+      "rival": "ryu",
+      "side": 1,
+      "scenario": "hit",
+      "pass": true,
+      "first": 10.197615114847828,
+      "ended": 44.337457021077384
+    },
+    {
+      "id": "shao-kahn",
+      "move": "kick",
+      "rival": "ryu",
+      "side": 1,
+      "scenario": "guard",
+      "pass": true,
+      "first": 10.197615114847828,
+      "ended": 44.337457021077384
+    },
+    {
+      "id": "shao-kahn",
+      "move": "kick",
+      "rival": "ryu",
+      "side": 1,
+      "scenario": "whiff",
+      "pass": true,
+      "first": null,
+      "ended": 32.14465634028112
+    },
+    {
+      "id": "shao-kahn",
+      "move": "kick",
+      "rival": "ryu",
+      "side": -1,
+      "scenario": "hit",
+      "pass": true,
+      "first": 10.197615114847828,
+      "ended": 44.337457021077384
+    },
+    {
+      "id": "shao-kahn",
+      "move": "kick",
+      "rival": "ryu",
+      "side": -1,
+      "scenario": "guard",
+      "pass": true,
+      "first": 10.197615114847828,
+      "ended": 44.337457021077384
+    },
+    {
+      "id": "shao-kahn",
+      "move": "kick",
+      "rival": "ryu",
+      "side": -1,
+      "scenario": "whiff",
+      "pass": true,
+      "first": null,
+      "ended": 32.14465634028112
+    },
+    {
+      "id": "shao-kahn",
+      "move": "kick",
+      "rival": "sf-1",
+      "side": 1,
+      "scenario": "hit",
+      "pass": true,
+      "first": 10.197615114847828,
+      "ended": 44.337457021077384
+    },
+    {
+      "id": "shao-kahn",
+      "move": "kick",
+      "rival": "sf-1",
+      "side": 1,
+      "scenario": "guard",
+      "pass": true,
+      "first": 10.197615114847828,
+      "ended": 44.337457021077384
+    },
+    {
+      "id": "shao-kahn",
+      "move": "kick",
+      "rival": "sf-1",
+      "side": 1,
+      "scenario": "whiff",
+      "pass": true,
+      "first": null,
+      "ended": 32.14465634028112
+    },
+    {
+      "id": "shao-kahn",
+      "move": "kick",
+      "rival": "sf-1",
+      "side": -1,
+      "scenario": "hit",
+      "pass": true,
+      "first": 10.197615114847828,
+      "ended": 44.337457021077384
+    },
+    {
+      "id": "shao-kahn",
+      "move": "kick",
+      "rival": "sf-1",
+      "side": -1,
+      "scenario": "guard",
+      "pass": true,
+      "first": 10.197615114847828,
+      "ended": 44.337457021077384
+    },
+    {
+      "id": "shao-kahn",
+      "move": "kick",
+      "rival": "sf-1",
+      "side": -1,
+      "scenario": "whiff",
+      "pass": true,
+      "first": null,
+      "ended": 32.14465634028112
+    },
+    {
+      "id": "shao-kahn",
+      "move": "hammer",
+      "rival": "scorpion",
+      "side": 1,
+      "scenario": "hit",
+      "pass": true,
+      "first": 6.207243982950846,
+      "ended": 43.22902059555045
+    },
+    {
+      "id": "shao-kahn",
+      "move": "hammer",
+      "rival": "scorpion",
+      "side": 1,
+      "scenario": "guard",
+      "pass": true,
+      "first": 6.207243982950846,
+      "ended": 43.22902059555045
+    },
+    {
+      "id": "shao-kahn",
+      "move": "hammer",
+      "rival": "scorpion",
+      "side": 1,
+      "scenario": "whiff",
+      "pass": true,
+      "first": null,
+      "ended": 31.036219914754188
+    },
+    {
+      "id": "shao-kahn",
+      "move": "hammer",
+      "rival": "scorpion",
+      "side": -1,
+      "scenario": "hit",
+      "pass": true,
+      "first": 6.207243982950846,
+      "ended": 43.22902059555045
+    },
+    {
+      "id": "shao-kahn",
+      "move": "hammer",
+      "rival": "scorpion",
+      "side": -1,
+      "scenario": "guard",
+      "pass": true,
+      "first": 6.207243982950846,
+      "ended": 43.22902059555045
+    },
+    {
+      "id": "shao-kahn",
+      "move": "hammer",
+      "rival": "scorpion",
+      "side": -1,
+      "scenario": "whiff",
+      "pass": true,
+      "first": null,
+      "ended": 31.036219914754188
+    },
+    {
+      "id": "shao-kahn",
+      "move": "hammer",
+      "rival": "mk-4",
+      "side": 1,
+      "scenario": "hit",
+      "pass": true,
+      "first": 6.207243982950846,
+      "ended": 43.22902059555045
+    },
+    {
+      "id": "shao-kahn",
+      "move": "hammer",
+      "rival": "mk-4",
+      "side": 1,
+      "scenario": "guard",
+      "pass": true,
+      "first": 6.207243982950846,
+      "ended": 43.22902059555045
+    },
+    {
+      "id": "shao-kahn",
+      "move": "hammer",
+      "rival": "mk-4",
+      "side": 1,
+      "scenario": "whiff",
+      "pass": true,
+      "first": null,
+      "ended": 31.036219914754188
+    },
+    {
+      "id": "shao-kahn",
+      "move": "hammer",
+      "rival": "mk-4",
+      "side": -1,
+      "scenario": "hit",
+      "pass": true,
+      "first": 6.207243982950846,
+      "ended": 43.22902059555045
+    },
+    {
+      "id": "shao-kahn",
+      "move": "hammer",
+      "rival": "mk-4",
+      "side": -1,
+      "scenario": "guard",
+      "pass": true,
+      "first": 6.207243982950846,
+      "ended": 43.22902059555045
+    },
+    {
+      "id": "shao-kahn",
+      "move": "hammer",
+      "rival": "mk-4",
+      "side": -1,
+      "scenario": "whiff",
+      "pass": true,
+      "first": null,
+      "ended": 31.036219914754188
+    },
+    {
+      "id": "shao-kahn",
+      "move": "hammer",
+      "rival": "ryu",
+      "side": 1,
+      "scenario": "hit",
+      "pass": true,
+      "first": 6.207243982950846,
+      "ended": 43.22902059555045
+    },
+    {
+      "id": "shao-kahn",
+      "move": "hammer",
+      "rival": "ryu",
+      "side": 1,
+      "scenario": "guard",
+      "pass": true,
+      "first": 6.207243982950846,
+      "ended": 43.22902059555045
+    },
+    {
+      "id": "shao-kahn",
+      "move": "hammer",
+      "rival": "ryu",
+      "side": 1,
+      "scenario": "whiff",
+      "pass": true,
+      "first": null,
+      "ended": 31.036219914754188
+    },
+    {
+      "id": "shao-kahn",
+      "move": "hammer",
+      "rival": "ryu",
+      "side": -1,
+      "scenario": "hit",
+      "pass": true,
+      "first": 6.207243982950846,
+      "ended": 43.22902059555045
+    },
+    {
+      "id": "shao-kahn",
+      "move": "hammer",
+      "rival": "ryu",
+      "side": -1,
+      "scenario": "guard",
+      "pass": true,
+      "first": 6.207243982950846,
+      "ended": 43.22902059555045
+    },
+    {
+      "id": "shao-kahn",
+      "move": "hammer",
+      "rival": "ryu",
+      "side": -1,
+      "scenario": "whiff",
+      "pass": true,
+      "first": null,
+      "ended": 31.036219914754188
+    },
+    {
+      "id": "shao-kahn",
+      "move": "hammer",
+      "rival": "sf-1",
+      "side": 1,
+      "scenario": "hit",
+      "pass": true,
+      "first": 6.207243982950846,
+      "ended": 43.22902059555045
+    },
+    {
+      "id": "shao-kahn",
+      "move": "hammer",
+      "rival": "sf-1",
+      "side": 1,
+      "scenario": "guard",
+      "pass": true,
+      "first": 6.207243982950846,
+      "ended": 43.22902059555045
+    },
+    {
+      "id": "shao-kahn",
+      "move": "hammer",
+      "rival": "sf-1",
+      "side": 1,
+      "scenario": "whiff",
+      "pass": true,
+      "first": null,
+      "ended": 31.036219914754188
+    },
+    {
+      "id": "shao-kahn",
+      "move": "hammer",
+      "rival": "sf-1",
+      "side": -1,
+      "scenario": "hit",
+      "pass": true,
+      "first": 6.207243982950846,
+      "ended": 43.22902059555045
+    },
+    {
+      "id": "shao-kahn",
+      "move": "hammer",
+      "rival": "sf-1",
+      "side": -1,
+      "scenario": "guard",
+      "pass": true,
+      "first": 6.207243982950846,
+      "ended": 43.22902059555045
+    },
+    {
+      "id": "shao-kahn",
+      "move": "hammer",
+      "rival": "sf-1",
+      "side": -1,
+      "scenario": "whiff",
+      "pass": true,
+      "first": null,
+      "ended": 31.036219914754188
+    }
+  ]
+}

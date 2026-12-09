@@ -1,0 +1,381 @@
+[
+  {
+    "label": "kahn",
+    "rows": [
+      {
+        "address": "0xffb163c0",
+        "assembly": "GETPC  A7"
+      },
+      {
+        "address": "0xffb163d0",
+        "assembly": "ADDI   60h,A7"
+      },
+      {
+        "address": "0xffb163f0",
+        "assembly": "MOVE   A7,-*A12,1"
+      },
+      {
+        "address": "0xffb16400",
+        "assembly": "JA     FFAFEFE0h"
+      },
+      {
+        "address": "0xffb16430",
+        "assembly": "JRNC   FFB1A090h"
+      },
+      {
+        "address": "0xffb16450",
+        "assembly": "MOVI   Eh,A0"
+      },
+      {
+        "address": "0xffb16470",
+        "assembly": "CALLA  FF9697F0h"
+      },
+      {
+        "address": "0xffb164a0",
+        "assembly": "JR     FFB1A090h"
+      },
+      {
+        "address": "0xffb164c0",
+        "assembly": "CALLA  FF9D92A0h"
+      },
+      {
+        "address": "0xffb164f0",
+        "assembly": "CLR    A0"
+      },
+      {
+        "address": "0xffb16500",
+        "assembly": "CALLA  FFB56560h"
+      },
+      {
+        "address": "0xffb16530",
+        "assembly": "MOVI   11h,A9"
+      },
+      {
+        "address": "0xffb16550",
+        "assembly": "MOVK   1h,A11"
+      },
+      {
+        "address": "0xffb16560",
+        "assembly": "MOVK   2h,A0"
+      },
+      {
+        "address": "0xffb16570",
+        "assembly": "MOVK   2h,A10"
+      },
+      {
+        "address": "0xffb16580",
+        "assembly": "CLR    A1"
+      },
+      {
+        "address": "0xffb16590",
+        "assembly": "GETPC  A7"
+      },
+      {
+        "address": "0xffb165a0",
+        "assembly": "ADDI   60h,A7"
+      },
+      {
+        "address": "0xffb165c0",
+        "assembly": "MOVE   A7,-*A12,1"
+      },
+      {
+        "address": "0xffb165d0",
+        "assembly": "JA     FFAFEFE0h"
+      },
+      {
+        "address": "0xffb16600",
+        "assembly": "JRNC   FFB1A090h"
+      },
+      {
+        "address": "0xffb16620",
+        "assembly": "MOVI   Eh,A0"
+      },
+      {
+        "address": "0xffb16640",
+        "assembly": "CALLA  FF9697F0h"
+      },
+      {
+        "address": "0xffb16670",
+        "assembly": "JR     FFB1A090h"
+      },
+      {
+        "address": "0xffb16690",
+        "assembly": "CALLA  FF9D92A0h"
+      },
+      {
+        "address": "0xffb166c0",
+        "assembly": "CLR    A0"
+      },
+      {
+        "address": "0xffb166d0",
+        "assembly": "CALLA  FFB56560h"
+      },
+      {
+        "address": "0xffb16700",
+        "assembly": "MOVI   Eh,A9"
+      },
+      {
+        "address": "0xffb16720",
+        "assembly": "CLR    A11"
+      },
+      {
+        "address": "0xffb16730",
+        "assembly": "MOVK   3h,A0"
+      },
+      {
+        "address": "0xffb16740",
+        "assembly": "MOVK   1h,A10"
+      },
+      {
+        "address": "0xffb16750",
+        "assembly": "CLR    A1"
+      },
+      {
+        "address": "0xffb16760",
+        "assembly": "GETPC  A7"
+      },
+      {
+        "address": "0xffb16770",
+        "assembly": "ADDI   60h,A7"
+      },
+      {
+        "address": "0xffb16790",
+        "assembly": "MOVE   A7,-*A12,1"
+      },
+      {
+        "address": "0xffb167a0",
+        "assembly": "JA     FFAFEFE0h"
+      },
+      {
+        "address": "0xffb167d0",
+        "assembly": "JRNC   FFB1A090h"
+      },
+      {
+        "address": "0xffb167f0",
+        "assembly": "MOVI   Eh,A0"
+      },
+      {
+        "address": "0xffb16810",
+        "assembly": "CALLA  FF9697F0h"
+      },
+      {
+        "address": "0xffb16840",
+        "assembly": "JR     FFB1A090h"
+      },
+      {
+        "address": "0xffb16860",
+        "assembly": "CALLA  FF9D92A0h"
+      },
+      {
+        "address": "0xffb16890",
+        "assembly": "CLR    A0"
+      },
+      {
+        "address": "0xffb168a0",
+        "assembly": "CALLA  FFB56560h"
+      }
+    ]
+  },
+  {
+    "label": "motaroKick",
+    "rows": [
+      {
+        "address": "0xffb19170",
+        "assembly": "CALLA  FF9697F0h"
+      },
+      {
+        "address": "0xffb191a0",
+        "assembly": "DSJS   A10,FFB19100h"
+      },
+      {
+        "address": "0xffb191b0",
+        "assembly": "MOVK   3h,A0"
+      },
+      {
+        "address": "0xffb191c0",
+        "assembly": "GETPC  A7"
+      },
+      {
+        "address": "0xffb191d0",
+        "assembly": "ADDI   60h,A7"
+      },
+      {
+        "address": "0xffb191f0",
+        "assembly": "MOVE   A7,-*A12,1"
+      },
+      {
+        "address": "0xffb19200",
+        "assembly": "JA     FF9BB540h"
+      },
+      {
+        "address": "0xffb19230",
+        "assembly": "CALLA  FF9B1650h"
+      },
+      {
+        "address": "0xffb19260",
+        "assembly": "JRC    FFB19310h"
+      },
+      {
+        "address": "0xffb19270",
+        "assembly": "MOVI   30011h,A9"
+      },
+      {
+        "address": "0xffb192a0",
+        "assembly": "GETPC  A7"
+      },
+      {
+        "address": "0xffb192b0",
+        "assembly": "ADDI   60h,A7"
+      },
+      {
+        "address": "0xffb192d0",
+        "assembly": "MOVE   A7,-*A12,1"
+      },
+      {
+        "address": "0xffb192e0",
+        "assembly": "JA     FF9BB100h"
+      },
+      {
+        "address": "0xffb19310",
+        "assembly": "CLR    A9"
+      },
+      {
+        "address": "0xffb19320",
+        "assembly": "CALLA  FF9BB240h"
+      },
+      {
+        "address": "0xffb19350",
+        "assembly": "JR     FFB20B00h"
+      },
+      {
+        "address": "0xffb19370",
+        "assembly": "MOVI   Ah,A0"
+      },
+      {
+        "address": "0xffb19390",
+        "assembly": "CALLA  FF9697F0h"
+      },
+      {
+        "address": "0xffb193c0",
+        "assembly": "JR     FFB191B0h"
+      },
+      {
+        "address": "0xffb193d0",
+        "assembly": "CALLA  FF9B1400h"
+      },
+      {
+        "address": "0xffb19400",
+        "assembly": "JRC    FFB19EB0h"
+      },
+      {
+        "address": "0xffb19420",
+        "assembly": "MOVK   2h,A0"
+      },
+      {
+        "address": "0xffb19430",
+        "assembly": "CALLR  FFB20C80h"
+      },
+      {
+        "address": "0xffb19450",
+        "assembly": "CALLA  FF826B30h"
+      },
+      {
+        "address": "0xffb19480",
+        "assembly": "CALLA  FFA27E50h"
+      },
+      {
+        "address": "0xffb194b0",
+        "assembly": "CALLA  FF9B8DB0h"
+      }
+    ]
+  },
+  {
+    "label": "motaroPunch",
+    "rows": [
+      {
+        "address": "0xffb19f50",
+        "assembly": "DW     FFB1h"
+      },
+      {
+        "address": "0xffb19f60",
+        "assembly": "MOVE   A0,A7"
+      },
+      {
+        "address": "0xffb19f70",
+        "assembly": "MOVE   *A7+,A9,0"
+      },
+      {
+        "address": "0xffb19f80",
+        "assembly": "MOVE   *A7+,A11,0"
+      },
+      {
+        "address": "0xffb19f90",
+        "assembly": "MOVE   *A7,A0,0"
+      },
+      {
+        "address": "0xffb19fa0",
+        "assembly": "MOVK   3h,A10"
+      },
+      {
+        "address": "0xffb19fb0",
+        "assembly": "CLR    A1"
+      },
+      {
+        "address": "0xffb19fc0",
+        "assembly": "GETPC  A7"
+      },
+      {
+        "address": "0xffb19fd0",
+        "assembly": "ADDI   60h,A7"
+      },
+      {
+        "address": "0xffb19ff0",
+        "assembly": "MOVE   A7,-*A12,1"
+      },
+      {
+        "address": "0xffb1a000",
+        "assembly": "JA     FFAFEFE0h"
+      },
+      {
+        "address": "0xffb1a030",
+        "assembly": "JRNC   FFB1A090h"
+      },
+      {
+        "address": "0xffb1a040",
+        "assembly": "MOVI   8h,A0"
+      },
+      {
+        "address": "0xffb1a060",
+        "assembly": "CALLA  FF9697F0h"
+      },
+      {
+        "address": "0xffb1a090",
+        "assembly": "MOVI   8h,A0"
+      },
+      {
+        "address": "0xffb1a0b0",
+        "assembly": "CALLA  FF9697F0h"
+      },
+      {
+        "address": "0xffb1a0e0",
+        "assembly": "MOVK   3h,A0"
+      },
+      {
+        "address": "0xffb1a0f0",
+        "assembly": "GETPC  A7"
+      },
+      {
+        "address": "0xffb1a100",
+        "assembly": "ADDI   60h,A7"
+      },
+      {
+        "address": "0xffb1a120",
+        "assembly": "MOVE   A7,-*A12,1"
+      },
+      {
+        "address": "0xffb1a130",
+        "assembly": "JA     FF9BB540h"
+      }
+    ]
+  }
+]

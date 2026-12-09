@@ -1,0 +1,1985 @@
+{
+  "results": [
+    {
+      "rival": "sf-10",
+      "side": 1,
+      "button": "punch2",
+      "condition": "idle",
+      "pass": true,
+      "contacts": [
+        {
+          "sample": 31.804443359375,
+          "damage": 26
+        },
+        {
+          "sample": 75.78402519226074,
+          "damage": 3.9999999999999907
+        },
+        {
+          "sample": 120.75749588012695,
+          "damage": 3.9999999999999907
+        },
+        {
+          "sample": 164.9855499267578,
+          "damage": 3.9999999999999907
+        }
+      ]
+    },
+    {
+      "rival": "sf-10",
+      "side": 1,
+      "button": "punch2",
+      "condition": "guard",
+      "pass": true,
+      "contacts": [
+        {
+          "sample": 31.804443359375,
+          "damage": 26
+        },
+        {
+          "sample": 75.78402519226074,
+          "damage": 3.9999999999999907
+        },
+        {
+          "sample": 120.75749588012695,
+          "damage": 3.9999999999999907
+        },
+        {
+          "sample": 164.9855499267578,
+          "damage": 3.9999999999999907
+        }
+      ]
+    },
+    {
+      "rival": "sf-10",
+      "side": 1,
+      "button": "punch2",
+      "condition": "far",
+      "pass": true,
+      "contacts": []
+    },
+    {
+      "rival": "sf-10",
+      "side": 1,
+      "button": "punch2",
+      "condition": "air",
+      "pass": true,
+      "contacts": [
+        {
+          "sample": 6.957221984863281,
+          "damage": 18.999999999999996
+        }
+      ]
+    },
+    {
+      "rival": "sf-10",
+      "side": 1,
+      "button": "punch2",
+      "condition": "invulnerable",
+      "pass": true,
+      "contacts": []
+    },
+    {
+      "rival": "sf-10",
+      "side": 1,
+      "button": "punch2",
+      "condition": "recovering",
+      "pass": true,
+      "contacts": [
+        {
+          "sample": 6.957221984863281,
+          "damage": 18.999999999999996
+        }
+      ]
+    },
+    {
+      "rival": "sf-10",
+      "side": 1,
+      "button": "punch2",
+      "condition": "escape",
+      "pass": true,
+      "contacts": []
+    },
+    {
+      "rival": "sf-10",
+      "side": 1,
+      "button": "punch3",
+      "condition": "idle",
+      "pass": true,
+      "contacts": [
+        {
+          "sample": 31.804443359375,
+          "damage": 26
+        },
+        {
+          "sample": 75.78402519226074,
+          "damage": 3.9999999999999907
+        },
+        {
+          "sample": 120.75749588012695,
+          "damage": 3.9999999999999907
+        },
+        {
+          "sample": 164.9855499267578,
+          "damage": 3.9999999999999907
+        }
+      ]
+    },
+    {
+      "rival": "sf-10",
+      "side": 1,
+      "button": "punch3",
+      "condition": "guard",
+      "pass": true,
+      "contacts": [
+        {
+          "sample": 31.804443359375,
+          "damage": 26
+        },
+        {
+          "sample": 75.78402519226074,
+          "damage": 3.9999999999999907
+        },
+        {
+          "sample": 120.75749588012695,
+          "damage": 3.9999999999999907
+        },
+        {
+          "sample": 164.9855499267578,
+          "damage": 3.9999999999999907
+        }
+      ]
+    },
+    {
+      "rival": "sf-10",
+      "side": 1,
+      "button": "punch3",
+      "condition": "far",
+      "pass": true,
+      "contacts": []
+    },
+    {
+      "rival": "sf-10",
+      "side": 1,
+      "button": "punch3",
+      "condition": "air",
+      "pass": true,
+      "contacts": [
+        {
+          "sample": 6.957221984863281,
+          "damage": 23.000000000000007
+        }
+      ]
+    },
+    {
+      "rival": "sf-10",
+      "side": 1,
+      "button": "punch3",
+      "condition": "invulnerable",
+      "pass": true,
+      "contacts": []
+    },
+    {
+      "rival": "sf-10",
+      "side": 1,
+      "button": "punch3",
+      "condition": "recovering",
+      "pass": true,
+      "contacts": [
+        {
+          "sample": 6.957221984863281,
+          "damage": 23.000000000000007
+        }
+      ]
+    },
+    {
+      "rival": "sf-10",
+      "side": 1,
+      "button": "punch3",
+      "condition": "escape",
+      "pass": true,
+      "contacts": []
+    },
+    {
+      "rival": "sf-10",
+      "side": -1,
+      "button": "punch2",
+      "condition": "idle",
+      "pass": true,
+      "contacts": [
+        {
+          "sample": 31.804443359375,
+          "damage": 26
+        },
+        {
+          "sample": 75.78402519226074,
+          "damage": 3.9999999999999907
+        },
+        {
+          "sample": 120.75749588012695,
+          "damage": 3.9999999999999907
+        },
+        {
+          "sample": 164.9855499267578,
+          "damage": 3.9999999999999907
+        }
+      ]
+    },
+    {
+      "rival": "sf-10",
+      "side": -1,
+      "button": "punch2",
+      "condition": "guard",
+      "pass": true,
+      "contacts": [
+        {
+          "sample": 31.804443359375,
+          "damage": 26
+        },
+        {
+          "sample": 75.78402519226074,
+          "damage": 3.9999999999999907
+        },
+        {
+          "sample": 120.75749588012695,
+          "damage": 3.9999999999999907
+        },
+        {
+          "sample": 164.9855499267578,
+          "damage": 3.9999999999999907
+        }
+      ]
+    },
+    {
+      "rival": "sf-10",
+      "side": -1,
+      "button": "punch2",
+      "condition": "far",
+      "pass": true,
+      "contacts": []
+    },
+    {
+      "rival": "sf-10",
+      "side": -1,
+      "button": "punch2",
+      "condition": "air",
+      "pass": true,
+      "contacts": [
+        {
+          "sample": 6.957221984863281,
+          "damage": 18.999999999999996
+        }
+      ]
+    },
+    {
+      "rival": "sf-10",
+      "side": -1,
+      "button": "punch2",
+      "condition": "invulnerable",
+      "pass": true,
+      "contacts": []
+    },
+    {
+      "rival": "sf-10",
+      "side": -1,
+      "button": "punch2",
+      "condition": "recovering",
+      "pass": true,
+      "contacts": [
+        {
+          "sample": 6.957221984863281,
+          "damage": 18.999999999999996
+        }
+      ]
+    },
+    {
+      "rival": "sf-10",
+      "side": -1,
+      "button": "punch2",
+      "condition": "escape",
+      "pass": true,
+      "contacts": []
+    },
+    {
+      "rival": "sf-10",
+      "side": -1,
+      "button": "punch3",
+      "condition": "idle",
+      "pass": true,
+      "contacts": [
+        {
+          "sample": 31.804443359375,
+          "damage": 26
+        },
+        {
+          "sample": 75.78402519226074,
+          "damage": 3.9999999999999907
+        },
+        {
+          "sample": 120.75749588012695,
+          "damage": 3.9999999999999907
+        },
+        {
+          "sample": 164.9855499267578,
+          "damage": 3.9999999999999907
+        }
+      ]
+    },
+    {
+      "rival": "sf-10",
+      "side": -1,
+      "button": "punch3",
+      "condition": "guard",
+      "pass": true,
+      "contacts": [
+        {
+          "sample": 31.804443359375,
+          "damage": 26
+        },
+        {
+          "sample": 75.78402519226074,
+          "damage": 3.9999999999999907
+        },
+        {
+          "sample": 120.75749588012695,
+          "damage": 3.9999999999999907
+        },
+        {
+          "sample": 164.9855499267578,
+          "damage": 3.9999999999999907
+        }
+      ]
+    },
+    {
+      "rival": "sf-10",
+      "side": -1,
+      "button": "punch3",
+      "condition": "far",
+      "pass": true,
+      "contacts": []
+    },
+    {
+      "rival": "sf-10",
+      "side": -1,
+      "button": "punch3",
+      "condition": "air",
+      "pass": true,
+      "contacts": [
+        {
+          "sample": 6.957221984863281,
+          "damage": 23.000000000000007
+        }
+      ]
+    },
+    {
+      "rival": "sf-10",
+      "side": -1,
+      "button": "punch3",
+      "condition": "invulnerable",
+      "pass": true,
+      "contacts": []
+    },
+    {
+      "rival": "sf-10",
+      "side": -1,
+      "button": "punch3",
+      "condition": "recovering",
+      "pass": true,
+      "contacts": [
+        {
+          "sample": 6.957221984863281,
+          "damage": 23.000000000000007
+        }
+      ]
+    },
+    {
+      "rival": "sf-10",
+      "side": -1,
+      "button": "punch3",
+      "condition": "escape",
+      "pass": true,
+      "contacts": []
+    },
+    {
+      "rival": "ryu",
+      "side": 1,
+      "button": "punch2",
+      "condition": "idle",
+      "pass": true,
+      "contacts": [
+        {
+          "sample": 31.804443359375,
+          "damage": 26
+        },
+        {
+          "sample": 75.78402519226074,
+          "damage": 3.9999999999999907
+        },
+        {
+          "sample": 120.75749588012695,
+          "damage": 3.9999999999999907
+        },
+        {
+          "sample": 164.9855499267578,
+          "damage": 3.9999999999999907
+        }
+      ]
+    },
+    {
+      "rival": "ryu",
+      "side": 1,
+      "button": "punch2",
+      "condition": "guard",
+      "pass": true,
+      "contacts": [
+        {
+          "sample": 31.804443359375,
+          "damage": 26
+        },
+        {
+          "sample": 75.78402519226074,
+          "damage": 3.9999999999999907
+        },
+        {
+          "sample": 120.75749588012695,
+          "damage": 3.9999999999999907
+        },
+        {
+          "sample": 164.9855499267578,
+          "damage": 3.9999999999999907
+        }
+      ]
+    },
+    {
+      "rival": "ryu",
+      "side": 1,
+      "button": "punch2",
+      "condition": "far",
+      "pass": true,
+      "contacts": []
+    },
+    {
+      "rival": "ryu",
+      "side": 1,
+      "button": "punch2",
+      "condition": "air",
+      "pass": true,
+      "contacts": []
+    },
+    {
+      "rival": "ryu",
+      "side": 1,
+      "button": "punch2",
+      "condition": "invulnerable",
+      "pass": true,
+      "contacts": []
+    },
+    {
+      "rival": "ryu",
+      "side": 1,
+      "button": "punch2",
+      "condition": "recovering",
+      "pass": true,
+      "contacts": [
+        {
+          "sample": 6.957221984863281,
+          "damage": 23.000000000000007
+        }
+      ]
+    },
+    {
+      "rival": "ryu",
+      "side": 1,
+      "button": "punch2",
+      "condition": "escape",
+      "pass": true,
+      "contacts": []
+    },
+    {
+      "rival": "ryu",
+      "side": 1,
+      "button": "punch3",
+      "condition": "idle",
+      "pass": true,
+      "contacts": [
+        {
+          "sample": 31.804443359375,
+          "damage": 26
+        },
+        {
+          "sample": 75.78402519226074,
+          "damage": 3.9999999999999907
+        },
+        {
+          "sample": 120.75749588012695,
+          "damage": 3.9999999999999907
+        },
+        {
+          "sample": 164.9855499267578,
+          "damage": 3.9999999999999907
+        }
+      ]
+    },
+    {
+      "rival": "ryu",
+      "side": 1,
+      "button": "punch3",
+      "condition": "guard",
+      "pass": true,
+      "contacts": [
+        {
+          "sample": 31.804443359375,
+          "damage": 26
+        },
+        {
+          "sample": 75.78402519226074,
+          "damage": 3.9999999999999907
+        },
+        {
+          "sample": 120.75749588012695,
+          "damage": 3.9999999999999907
+        },
+        {
+          "sample": 164.9855499267578,
+          "damage": 3.9999999999999907
+        }
+      ]
+    },
+    {
+      "rival": "ryu",
+      "side": 1,
+      "button": "punch3",
+      "condition": "far",
+      "pass": true,
+      "contacts": []
+    },
+    {
+      "rival": "ryu",
+      "side": 1,
+      "button": "punch3",
+      "condition": "air",
+      "pass": true,
+      "contacts": []
+    },
+    {
+      "rival": "ryu",
+      "side": 1,
+      "button": "punch3",
+      "condition": "invulnerable",
+      "pass": true,
+      "contacts": []
+    },
+    {
+      "rival": "ryu",
+      "side": 1,
+      "button": "punch3",
+      "condition": "recovering",
+      "pass": true,
+      "contacts": [
+        {
+          "sample": 6.957221984863281,
+          "damage": 27.999999999999996
+        }
+      ]
+    },
+    {
+      "rival": "ryu",
+      "side": 1,
+      "button": "punch3",
+      "condition": "escape",
+      "pass": true,
+      "contacts": []
+    },
+    {
+      "rival": "ryu",
+      "side": -1,
+      "button": "punch2",
+      "condition": "idle",
+      "pass": true,
+      "contacts": [
+        {
+          "sample": 31.804443359375,
+          "damage": 26
+        },
+        {
+          "sample": 75.78402519226074,
+          "damage": 3.9999999999999907
+        },
+        {
+          "sample": 120.75749588012695,
+          "damage": 3.9999999999999907
+        },
+        {
+          "sample": 164.9855499267578,
+          "damage": 3.9999999999999907
+        }
+      ]
+    },
+    {
+      "rival": "ryu",
+      "side": -1,
+      "button": "punch2",
+      "condition": "guard",
+      "pass": true,
+      "contacts": [
+        {
+          "sample": 31.804443359375,
+          "damage": 26
+        },
+        {
+          "sample": 75.78402519226074,
+          "damage": 3.9999999999999907
+        },
+        {
+          "sample": 120.75749588012695,
+          "damage": 3.9999999999999907
+        },
+        {
+          "sample": 164.9855499267578,
+          "damage": 3.9999999999999907
+        }
+      ]
+    },
+    {
+      "rival": "ryu",
+      "side": -1,
+      "button": "punch2",
+      "condition": "far",
+      "pass": true,
+      "contacts": []
+    },
+    {
+      "rival": "ryu",
+      "side": -1,
+      "button": "punch2",
+      "condition": "air",
+      "pass": true,
+      "contacts": []
+    },
+    {
+      "rival": "ryu",
+      "side": -1,
+      "button": "punch2",
+      "condition": "invulnerable",
+      "pass": true,
+      "contacts": []
+    },
+    {
+      "rival": "ryu",
+      "side": -1,
+      "button": "punch2",
+      "condition": "recovering",
+      "pass": true,
+      "contacts": [
+        {
+          "sample": 6.957221984863281,
+          "damage": 23.000000000000007
+        }
+      ]
+    },
+    {
+      "rival": "ryu",
+      "side": -1,
+      "button": "punch2",
+      "condition": "escape",
+      "pass": true,
+      "contacts": []
+    },
+    {
+      "rival": "ryu",
+      "side": -1,
+      "button": "punch3",
+      "condition": "idle",
+      "pass": true,
+      "contacts": [
+        {
+          "sample": 31.804443359375,
+          "damage": 26
+        },
+        {
+          "sample": 75.78402519226074,
+          "damage": 3.9999999999999907
+        },
+        {
+          "sample": 120.75749588012695,
+          "damage": 3.9999999999999907
+        },
+        {
+          "sample": 164.9855499267578,
+          "damage": 3.9999999999999907
+        }
+      ]
+    },
+    {
+      "rival": "ryu",
+      "side": -1,
+      "button": "punch3",
+      "condition": "guard",
+      "pass": true,
+      "contacts": [
+        {
+          "sample": 31.804443359375,
+          "damage": 26
+        },
+        {
+          "sample": 75.78402519226074,
+          "damage": 3.9999999999999907
+        },
+        {
+          "sample": 120.75749588012695,
+          "damage": 3.9999999999999907
+        },
+        {
+          "sample": 164.9855499267578,
+          "damage": 3.9999999999999907
+        }
+      ]
+    },
+    {
+      "rival": "ryu",
+      "side": -1,
+      "button": "punch3",
+      "condition": "far",
+      "pass": true,
+      "contacts": []
+    },
+    {
+      "rival": "ryu",
+      "side": -1,
+      "button": "punch3",
+      "condition": "air",
+      "pass": true,
+      "contacts": []
+    },
+    {
+      "rival": "ryu",
+      "side": -1,
+      "button": "punch3",
+      "condition": "invulnerable",
+      "pass": true,
+      "contacts": []
+    },
+    {
+      "rival": "ryu",
+      "side": -1,
+      "button": "punch3",
+      "condition": "recovering",
+      "pass": true,
+      "contacts": [
+        {
+          "sample": 6.957221984863281,
+          "damage": 27.999999999999996
+        }
+      ]
+    },
+    {
+      "rival": "ryu",
+      "side": -1,
+      "button": "punch3",
+      "condition": "escape",
+      "pass": true,
+      "contacts": []
+    },
+    {
+      "rival": "sf-1",
+      "side": 1,
+      "button": "punch2",
+      "condition": "idle",
+      "pass": true,
+      "contacts": [
+        {
+          "sample": 31.804443359375,
+          "damage": 26
+        },
+        {
+          "sample": 75.78402519226074,
+          "damage": 3.9999999999999907
+        },
+        {
+          "sample": 120.75749588012695,
+          "damage": 3.9999999999999907
+        },
+        {
+          "sample": 164.9855499267578,
+          "damage": 3.9999999999999907
+        }
+      ]
+    },
+    {
+      "rival": "sf-1",
+      "side": 1,
+      "button": "punch2",
+      "condition": "guard",
+      "pass": true,
+      "contacts": [
+        {
+          "sample": 31.804443359375,
+          "damage": 26
+        },
+        {
+          "sample": 75.78402519226074,
+          "damage": 3.9999999999999907
+        },
+        {
+          "sample": 120.75749588012695,
+          "damage": 3.9999999999999907
+        },
+        {
+          "sample": 164.9855499267578,
+          "damage": 3.9999999999999907
+        }
+      ]
+    },
+    {
+      "rival": "sf-1",
+      "side": 1,
+      "button": "punch2",
+      "condition": "far",
+      "pass": true,
+      "contacts": []
+    },
+    {
+      "rival": "sf-1",
+      "side": 1,
+      "button": "punch2",
+      "condition": "air",
+      "pass": true,
+      "contacts": [
+        {
+          "sample": 6.957221984863281,
+          "damage": 21.99999999999999
+        }
+      ]
+    },
+    {
+      "rival": "sf-1",
+      "side": 1,
+      "button": "punch2",
+      "condition": "invulnerable",
+      "pass": true,
+      "contacts": []
+    },
+    {
+      "rival": "sf-1",
+      "side": 1,
+      "button": "punch2",
+      "condition": "recovering",
+      "pass": true,
+      "contacts": [
+        {
+          "sample": 6.957221984863281,
+          "damage": 21.99999999999999
+        }
+      ]
+    },
+    {
+      "rival": "sf-1",
+      "side": 1,
+      "button": "punch2",
+      "condition": "escape",
+      "pass": true,
+      "contacts": []
+    },
+    {
+      "rival": "sf-1",
+      "side": 1,
+      "button": "punch3",
+      "condition": "idle",
+      "pass": true,
+      "contacts": [
+        {
+          "sample": 31.804443359375,
+          "damage": 26
+        },
+        {
+          "sample": 75.78402519226074,
+          "damage": 3.9999999999999907
+        },
+        {
+          "sample": 120.75749588012695,
+          "damage": 3.9999999999999907
+        },
+        {
+          "sample": 164.9855499267578,
+          "damage": 3.9999999999999907
+        }
+      ]
+    },
+    {
+      "rival": "sf-1",
+      "side": 1,
+      "button": "punch3",
+      "condition": "guard",
+      "pass": true,
+      "contacts": [
+        {
+          "sample": 31.804443359375,
+          "damage": 26
+        },
+        {
+          "sample": 75.78402519226074,
+          "damage": 3.9999999999999907
+        },
+        {
+          "sample": 120.75749588012695,
+          "damage": 3.9999999999999907
+        },
+        {
+          "sample": 164.9855499267578,
+          "damage": 3.9999999999999907
+        }
+      ]
+    },
+    {
+      "rival": "sf-1",
+      "side": 1,
+      "button": "punch3",
+      "condition": "far",
+      "pass": true,
+      "contacts": []
+    },
+    {
+      "rival": "sf-1",
+      "side": 1,
+      "button": "punch3",
+      "condition": "air",
+      "pass": true,
+      "contacts": [
+        {
+          "sample": 6.957221984863281,
+          "damage": 26
+        }
+      ]
+    },
+    {
+      "rival": "sf-1",
+      "side": 1,
+      "button": "punch3",
+      "condition": "invulnerable",
+      "pass": true,
+      "contacts": []
+    },
+    {
+      "rival": "sf-1",
+      "side": 1,
+      "button": "punch3",
+      "condition": "recovering",
+      "pass": true,
+      "contacts": [
+        {
+          "sample": 6.957221984863281,
+          "damage": 26
+        }
+      ]
+    },
+    {
+      "rival": "sf-1",
+      "side": 1,
+      "button": "punch3",
+      "condition": "escape",
+      "pass": true,
+      "contacts": []
+    },
+    {
+      "rival": "sf-1",
+      "side": -1,
+      "button": "punch2",
+      "condition": "idle",
+      "pass": true,
+      "contacts": [
+        {
+          "sample": 31.804443359375,
+          "damage": 26
+        },
+        {
+          "sample": 75.78402519226074,
+          "damage": 3.9999999999999907
+        },
+        {
+          "sample": 120.75749588012695,
+          "damage": 3.9999999999999907
+        },
+        {
+          "sample": 164.9855499267578,
+          "damage": 3.9999999999999907
+        }
+      ]
+    },
+    {
+      "rival": "sf-1",
+      "side": -1,
+      "button": "punch2",
+      "condition": "guard",
+      "pass": true,
+      "contacts": [
+        {
+          "sample": 31.804443359375,
+          "damage": 26
+        },
+        {
+          "sample": 75.78402519226074,
+          "damage": 3.9999999999999907
+        },
+        {
+          "sample": 120.75749588012695,
+          "damage": 3.9999999999999907
+        },
+        {
+          "sample": 164.9855499267578,
+          "damage": 3.9999999999999907
+        }
+      ]
+    },
+    {
+      "rival": "sf-1",
+      "side": -1,
+      "button": "punch2",
+      "condition": "far",
+      "pass": true,
+      "contacts": []
+    },
+    {
+      "rival": "sf-1",
+      "side": -1,
+      "button": "punch2",
+      "condition": "air",
+      "pass": true,
+      "contacts": [
+        {
+          "sample": 6.957221984863281,
+          "damage": 21.99999999999999
+        }
+      ]
+    },
+    {
+      "rival": "sf-1",
+      "side": -1,
+      "button": "punch2",
+      "condition": "invulnerable",
+      "pass": true,
+      "contacts": []
+    },
+    {
+      "rival": "sf-1",
+      "side": -1,
+      "button": "punch2",
+      "condition": "recovering",
+      "pass": true,
+      "contacts": [
+        {
+          "sample": 6.957221984863281,
+          "damage": 21.99999999999999
+        }
+      ]
+    },
+    {
+      "rival": "sf-1",
+      "side": -1,
+      "button": "punch2",
+      "condition": "escape",
+      "pass": true,
+      "contacts": []
+    },
+    {
+      "rival": "sf-1",
+      "side": -1,
+      "button": "punch3",
+      "condition": "idle",
+      "pass": true,
+      "contacts": [
+        {
+          "sample": 31.804443359375,
+          "damage": 26
+        },
+        {
+          "sample": 75.78402519226074,
+          "damage": 3.9999999999999907
+        },
+        {
+          "sample": 120.75749588012695,
+          "damage": 3.9999999999999907
+        },
+        {
+          "sample": 164.9855499267578,
+          "damage": 3.9999999999999907
+        }
+      ]
+    },
+    {
+      "rival": "sf-1",
+      "side": -1,
+      "button": "punch3",
+      "condition": "guard",
+      "pass": true,
+      "contacts": [
+        {
+          "sample": 31.804443359375,
+          "damage": 26
+        },
+        {
+          "sample": 75.78402519226074,
+          "damage": 3.9999999999999907
+        },
+        {
+          "sample": 120.75749588012695,
+          "damage": 3.9999999999999907
+        },
+        {
+          "sample": 164.9855499267578,
+          "damage": 3.9999999999999907
+        }
+      ]
+    },
+    {
+      "rival": "sf-1",
+      "side": -1,
+      "button": "punch3",
+      "condition": "far",
+      "pass": true,
+      "contacts": []
+    },
+    {
+      "rival": "sf-1",
+      "side": -1,
+      "button": "punch3",
+      "condition": "air",
+      "pass": true,
+      "contacts": [
+        {
+          "sample": 6.957221984863281,
+          "damage": 26
+        }
+      ]
+    },
+    {
+      "rival": "sf-1",
+      "side": -1,
+      "button": "punch3",
+      "condition": "invulnerable",
+      "pass": true,
+      "contacts": []
+    },
+    {
+      "rival": "sf-1",
+      "side": -1,
+      "button": "punch3",
+      "condition": "recovering",
+      "pass": true,
+      "contacts": [
+        {
+          "sample": 6.957221984863281,
+          "damage": 26
+        }
+      ]
+    },
+    {
+      "rival": "sf-1",
+      "side": -1,
+      "button": "punch3",
+      "condition": "escape",
+      "pass": true,
+      "contacts": []
+    },
+    {
+      "rival": "scorpion",
+      "side": 1,
+      "button": "punch2",
+      "condition": "idle",
+      "pass": true,
+      "contacts": [
+        {
+          "sample": 31.804443359375,
+          "damage": 26
+        },
+        {
+          "sample": 75.78402519226074,
+          "damage": 3.9999999999999907
+        },
+        {
+          "sample": 120.75749588012695,
+          "damage": 3.9999999999999907
+        },
+        {
+          "sample": 164.9855499267578,
+          "damage": 3.9999999999999907
+        }
+      ]
+    },
+    {
+      "rival": "scorpion",
+      "side": 1,
+      "button": "punch2",
+      "condition": "guard",
+      "pass": true,
+      "contacts": [
+        {
+          "sample": 31.804443359375,
+          "damage": 26
+        },
+        {
+          "sample": 75.78402519226074,
+          "damage": 3.9999999999999907
+        },
+        {
+          "sample": 120.75749588012695,
+          "damage": 3.9999999999999907
+        },
+        {
+          "sample": 164.9855499267578,
+          "damage": 3.9999999999999907
+        }
+      ]
+    },
+    {
+      "rival": "scorpion",
+      "side": 1,
+      "button": "punch2",
+      "condition": "far",
+      "pass": true,
+      "contacts": []
+    },
+    {
+      "rival": "scorpion",
+      "side": 1,
+      "button": "punch2",
+      "condition": "air",
+      "pass": true,
+      "contacts": [
+        {
+          "sample": 6.957221984863281,
+          "damage": 23.000000000000007
+        }
+      ]
+    },
+    {
+      "rival": "scorpion",
+      "side": 1,
+      "button": "punch2",
+      "condition": "invulnerable",
+      "pass": true,
+      "contacts": []
+    },
+    {
+      "rival": "scorpion",
+      "side": 1,
+      "button": "punch2",
+      "condition": "recovering",
+      "pass": true,
+      "contacts": [
+        {
+          "sample": 6.957221984863281,
+          "damage": 23.000000000000007
+        }
+      ]
+    },
+    {
+      "rival": "scorpion",
+      "side": 1,
+      "button": "punch2",
+      "condition": "escape",
+      "pass": true,
+      "contacts": []
+    },
+    {
+      "rival": "scorpion",
+      "side": 1,
+      "button": "punch3",
+      "condition": "idle",
+      "pass": true,
+      "contacts": [
+        {
+          "sample": 31.804443359375,
+          "damage": 26
+        },
+        {
+          "sample": 75.78402519226074,
+          "damage": 3.9999999999999907
+        },
+        {
+          "sample": 120.75749588012695,
+          "damage": 3.9999999999999907
+        },
+        {
+          "sample": 164.9855499267578,
+          "damage": 3.9999999999999907
+        }
+      ]
+    },
+    {
+      "rival": "scorpion",
+      "side": 1,
+      "button": "punch3",
+      "condition": "guard",
+      "pass": true,
+      "contacts": [
+        {
+          "sample": 31.804443359375,
+          "damage": 26
+        },
+        {
+          "sample": 75.78402519226074,
+          "damage": 3.9999999999999907
+        },
+        {
+          "sample": 120.75749588012695,
+          "damage": 3.9999999999999907
+        },
+        {
+          "sample": 164.9855499267578,
+          "damage": 3.9999999999999907
+        }
+      ]
+    },
+    {
+      "rival": "scorpion",
+      "side": 1,
+      "button": "punch3",
+      "condition": "far",
+      "pass": true,
+      "contacts": []
+    },
+    {
+      "rival": "scorpion",
+      "side": 1,
+      "button": "punch3",
+      "condition": "air",
+      "pass": true,
+      "contacts": [
+        {
+          "sample": 6.957221984863281,
+          "damage": 27.999999999999996
+        }
+      ]
+    },
+    {
+      "rival": "scorpion",
+      "side": 1,
+      "button": "punch3",
+      "condition": "invulnerable",
+      "pass": true,
+      "contacts": []
+    },
+    {
+      "rival": "scorpion",
+      "side": 1,
+      "button": "punch3",
+      "condition": "recovering",
+      "pass": true,
+      "contacts": [
+        {
+          "sample": 6.957221984863281,
+          "damage": 27.999999999999996
+        }
+      ]
+    },
+    {
+      "rival": "scorpion",
+      "side": 1,
+      "button": "punch3",
+      "condition": "escape",
+      "pass": true,
+      "contacts": []
+    },
+    {
+      "rival": "scorpion",
+      "side": -1,
+      "button": "punch2",
+      "condition": "idle",
+      "pass": true,
+      "contacts": [
+        {
+          "sample": 31.804443359375,
+          "damage": 26
+        },
+        {
+          "sample": 75.78402519226074,
+          "damage": 3.9999999999999907
+        },
+        {
+          "sample": 120.75749588012695,
+          "damage": 3.9999999999999907
+        },
+        {
+          "sample": 164.9855499267578,
+          "damage": 3.9999999999999907
+        }
+      ]
+    },
+    {
+      "rival": "scorpion",
+      "side": -1,
+      "button": "punch2",
+      "condition": "guard",
+      "pass": true,
+      "contacts": [
+        {
+          "sample": 31.804443359375,
+          "damage": 26
+        },
+        {
+          "sample": 75.78402519226074,
+          "damage": 3.9999999999999907
+        },
+        {
+          "sample": 120.75749588012695,
+          "damage": 3.9999999999999907
+        },
+        {
+          "sample": 164.9855499267578,
+          "damage": 3.9999999999999907
+        }
+      ]
+    },
+    {
+      "rival": "scorpion",
+      "side": -1,
+      "button": "punch2",
+      "condition": "far",
+      "pass": true,
+      "contacts": []
+    },
+    {
+      "rival": "scorpion",
+      "side": -1,
+      "button": "punch2",
+      "condition": "air",
+      "pass": true,
+      "contacts": [
+        {
+          "sample": 6.957221984863281,
+          "damage": 23.000000000000007
+        }
+      ]
+    },
+    {
+      "rival": "scorpion",
+      "side": -1,
+      "button": "punch2",
+      "condition": "invulnerable",
+      "pass": true,
+      "contacts": []
+    },
+    {
+      "rival": "scorpion",
+      "side": -1,
+      "button": "punch2",
+      "condition": "recovering",
+      "pass": true,
+      "contacts": [
+        {
+          "sample": 6.957221984863281,
+          "damage": 23.000000000000007
+        }
+      ]
+    },
+    {
+      "rival": "scorpion",
+      "side": -1,
+      "button": "punch2",
+      "condition": "escape",
+      "pass": true,
+      "contacts": []
+    },
+    {
+      "rival": "scorpion",
+      "side": -1,
+      "button": "punch3",
+      "condition": "idle",
+      "pass": true,
+      "contacts": [
+        {
+          "sample": 31.804443359375,
+          "damage": 26
+        },
+        {
+          "sample": 75.78402519226074,
+          "damage": 3.9999999999999907
+        },
+        {
+          "sample": 120.75749588012695,
+          "damage": 3.9999999999999907
+        },
+        {
+          "sample": 164.9855499267578,
+          "damage": 3.9999999999999907
+        }
+      ]
+    },
+    {
+      "rival": "scorpion",
+      "side": -1,
+      "button": "punch3",
+      "condition": "guard",
+      "pass": true,
+      "contacts": [
+        {
+          "sample": 31.804443359375,
+          "damage": 26
+        },
+        {
+          "sample": 75.78402519226074,
+          "damage": 3.9999999999999907
+        },
+        {
+          "sample": 120.75749588012695,
+          "damage": 3.9999999999999907
+        },
+        {
+          "sample": 164.9855499267578,
+          "damage": 3.9999999999999907
+        }
+      ]
+    },
+    {
+      "rival": "scorpion",
+      "side": -1,
+      "button": "punch3",
+      "condition": "far",
+      "pass": true,
+      "contacts": []
+    },
+    {
+      "rival": "scorpion",
+      "side": -1,
+      "button": "punch3",
+      "condition": "air",
+      "pass": true,
+      "contacts": [
+        {
+          "sample": 6.957221984863281,
+          "damage": 27.999999999999996
+        }
+      ]
+    },
+    {
+      "rival": "scorpion",
+      "side": -1,
+      "button": "punch3",
+      "condition": "invulnerable",
+      "pass": true,
+      "contacts": []
+    },
+    {
+      "rival": "scorpion",
+      "side": -1,
+      "button": "punch3",
+      "condition": "recovering",
+      "pass": true,
+      "contacts": [
+        {
+          "sample": 6.957221984863281,
+          "damage": 27.999999999999996
+        }
+      ]
+    },
+    {
+      "rival": "scorpion",
+      "side": -1,
+      "button": "punch3",
+      "condition": "escape",
+      "pass": true,
+      "contacts": []
+    },
+    {
+      "rival": "mk-4",
+      "side": 1,
+      "button": "punch2",
+      "condition": "idle",
+      "pass": true,
+      "contacts": [
+        {
+          "sample": 31.804443359375,
+          "damage": 26
+        },
+        {
+          "sample": 75.78402519226074,
+          "damage": 3.9999999999999907
+        },
+        {
+          "sample": 120.75749588012695,
+          "damage": 3.9999999999999907
+        },
+        {
+          "sample": 164.9855499267578,
+          "damage": 3.9999999999999907
+        }
+      ]
+    },
+    {
+      "rival": "mk-4",
+      "side": 1,
+      "button": "punch2",
+      "condition": "guard",
+      "pass": true,
+      "contacts": [
+        {
+          "sample": 31.804443359375,
+          "damage": 26
+        },
+        {
+          "sample": 75.78402519226074,
+          "damage": 3.9999999999999907
+        },
+        {
+          "sample": 120.75749588012695,
+          "damage": 3.9999999999999907
+        },
+        {
+          "sample": 164.9855499267578,
+          "damage": 3.9999999999999907
+        }
+      ]
+    },
+    {
+      "rival": "mk-4",
+      "side": 1,
+      "button": "punch2",
+      "condition": "far",
+      "pass": true,
+      "contacts": []
+    },
+    {
+      "rival": "mk-4",
+      "side": 1,
+      "button": "punch2",
+      "condition": "air",
+      "pass": true,
+      "contacts": [
+        {
+          "sample": 6.957221984863281,
+          "damage": 23.000000000000007
+        }
+      ]
+    },
+    {
+      "rival": "mk-4",
+      "side": 1,
+      "button": "punch2",
+      "condition": "invulnerable",
+      "pass": true,
+      "contacts": []
+    },
+    {
+      "rival": "mk-4",
+      "side": 1,
+      "button": "punch2",
+      "condition": "recovering",
+      "pass": true,
+      "contacts": [
+        {
+          "sample": 6.957221984863281,
+          "damage": 23.000000000000007
+        }
+      ]
+    },
+    {
+      "rival": "mk-4",
+      "side": 1,
+      "button": "punch2",
+      "condition": "escape",
+      "pass": true,
+      "contacts": []
+    },
+    {
+      "rival": "mk-4",
+      "side": 1,
+      "button": "punch3",
+      "condition": "idle",
+      "pass": true,
+      "contacts": [
+        {
+          "sample": 31.804443359375,
+          "damage": 26
+        },
+        {
+          "sample": 75.78402519226074,
+          "damage": 3.9999999999999907
+        },
+        {
+          "sample": 120.75749588012695,
+          "damage": 3.9999999999999907
+        },
+        {
+          "sample": 164.9855499267578,
+          "damage": 3.9999999999999907
+        }
+      ]
+    },
+    {
+      "rival": "mk-4",
+      "side": 1,
+      "button": "punch3",
+      "condition": "guard",
+      "pass": true,
+      "contacts": [
+        {
+          "sample": 31.804443359375,
+          "damage": 26
+        },
+        {
+          "sample": 75.78402519226074,
+          "damage": 3.9999999999999907
+        },
+        {
+          "sample": 120.75749588012695,
+          "damage": 3.9999999999999907
+        },
+        {
+          "sample": 164.9855499267578,
+          "damage": 3.9999999999999907
+        }
+      ]
+    },
+    {
+      "rival": "mk-4",
+      "side": 1,
+      "button": "punch3",
+      "condition": "far",
+      "pass": true,
+      "contacts": []
+    },
+    {
+      "rival": "mk-4",
+      "side": 1,
+      "button": "punch3",
+      "condition": "air",
+      "pass": true,
+      "contacts": [
+        {
+          "sample": 6.957221984863281,
+          "damage": 27.999999999999996
+        }
+      ]
+    },
+    {
+      "rival": "mk-4",
+      "side": 1,
+      "button": "punch3",
+      "condition": "invulnerable",
+      "pass": true,
+      "contacts": []
+    },
+    {
+      "rival": "mk-4",
+      "side": 1,
+      "button": "punch3",
+      "condition": "recovering",
+      "pass": true,
+      "contacts": [
+        {
+          "sample": 6.957221984863281,
+          "damage": 27.999999999999996
+        }
+      ]
+    },
+    {
+      "rival": "mk-4",
+      "side": 1,
+      "button": "punch3",
+      "condition": "escape",
+      "pass": true,
+      "contacts": []
+    },
+    {
+      "rival": "mk-4",
+      "side": -1,
+      "button": "punch2",
+      "condition": "idle",
+      "pass": true,
+      "contacts": [
+        {
+          "sample": 31.804443359375,
+          "damage": 26
+        },
+        {
+          "sample": 75.78402519226074,
+          "damage": 3.9999999999999907
+        },
+        {
+          "sample": 120.75749588012695,
+          "damage": 3.9999999999999907
+        },
+        {
+          "sample": 164.9855499267578,
+          "damage": 3.9999999999999907
+        }
+      ]
+    },
+    {
+      "rival": "mk-4",
+      "side": -1,
+      "button": "punch2",
+      "condition": "guard",
+      "pass": true,
+      "contacts": [
+        {
+          "sample": 31.804443359375,
+          "damage": 26
+        },
+        {
+          "sample": 75.78402519226074,
+          "damage": 3.9999999999999907
+        },
+        {
+          "sample": 120.75749588012695,
+          "damage": 3.9999999999999907
+        },
+        {
+          "sample": 164.9855499267578,
+          "damage": 3.9999999999999907
+        }
+      ]
+    },
+    {
+      "rival": "mk-4",
+      "side": -1,
+      "button": "punch2",
+      "condition": "far",
+      "pass": true,
+      "contacts": []
+    },
+    {
+      "rival": "mk-4",
+      "side": -1,
+      "button": "punch2",
+      "condition": "air",
+      "pass": true,
+      "contacts": [
+        {
+          "sample": 6.957221984863281,
+          "damage": 23.000000000000007
+        }
+      ]
+    },
+    {
+      "rival": "mk-4",
+      "side": -1,
+      "button": "punch2",
+      "condition": "invulnerable",
+      "pass": true,
+      "contacts": []
+    },
+    {
+      "rival": "mk-4",
+      "side": -1,
+      "button": "punch2",
+      "condition": "recovering",
+      "pass": true,
+      "contacts": [
+        {
+          "sample": 6.957221984863281,
+          "damage": 23.000000000000007
+        }
+      ]
+    },
+    {
+      "rival": "mk-4",
+      "side": -1,
+      "button": "punch2",
+      "condition": "escape",
+      "pass": true,
+      "contacts": []
+    },
+    {
+      "rival": "mk-4",
+      "side": -1,
+      "button": "punch3",
+      "condition": "idle",
+      "pass": true,
+      "contacts": [
+        {
+          "sample": 31.804443359375,
+          "damage": 26
+        },
+        {
+          "sample": 75.78402519226074,
+          "damage": 3.9999999999999907
+        },
+        {
+          "sample": 120.75749588012695,
+          "damage": 3.9999999999999907
+        },
+        {
+          "sample": 164.9855499267578,
+          "damage": 3.9999999999999907
+        }
+      ]
+    },
+    {
+      "rival": "mk-4",
+      "side": -1,
+      "button": "punch3",
+      "condition": "guard",
+      "pass": true,
+      "contacts": [
+        {
+          "sample": 31.804443359375,
+          "damage": 26
+        },
+        {
+          "sample": 75.78402519226074,
+          "damage": 3.9999999999999907
+        },
+        {
+          "sample": 120.75749588012695,
+          "damage": 3.9999999999999907
+        },
+        {
+          "sample": 164.9855499267578,
+          "damage": 3.9999999999999907
+        }
+      ]
+    },
+    {
+      "rival": "mk-4",
+      "side": -1,
+      "button": "punch3",
+      "condition": "far",
+      "pass": true,
+      "contacts": []
+    },
+    {
+      "rival": "mk-4",
+      "side": -1,
+      "button": "punch3",
+      "condition": "air",
+      "pass": true,
+      "contacts": [
+        {
+          "sample": 6.957221984863281,
+          "damage": 27.999999999999996
+        }
+      ]
+    },
+    {
+      "rival": "mk-4",
+      "side": -1,
+      "button": "punch3",
+      "condition": "invulnerable",
+      "pass": true,
+      "contacts": []
+    },
+    {
+      "rival": "mk-4",
+      "side": -1,
+      "button": "punch3",
+      "condition": "recovering",
+      "pass": true,
+      "contacts": [
+        {
+          "sample": 6.957221984863281,
+          "damage": 27.999999999999996
+        }
+      ]
+    },
+    {
+      "rival": "mk-4",
+      "side": -1,
+      "button": "punch3",
+      "condition": "escape",
+      "pass": true,
+      "contacts": []
+    }
+  ],
+  "failures": []
+}

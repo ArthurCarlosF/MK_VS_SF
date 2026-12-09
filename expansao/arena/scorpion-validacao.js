@@ -65,7 +65,7 @@
    if(!inherited.length||!move.nativeStrike||B[p.id].universe!=='mk'||p.reaction||p.action&&this.definition(p).moves[p.action.name]?.calibration?.hurtTimeline)return inherited;
    // In both native opponent captures, LP passes over a ducking defender
    // holding Block; that input does not raise its vulnerable head into LP.
-   const duckLP=attacker.id==='scorpion'&&move.nativeStrike.index===3&&p.input.down&&p.input.block;
+   const duckLP=attacker.id==='scorpion'&&move.nativeStrike.index===3&&p.input.down&&p.input.block&&p.nativeBasicBlockCrouched!==false;
    const f=duckLP?this.clip(p,'crouch').frames.at(-1):this.clip(p,p.state).frames[p.frame],a=B[p.id].assets[f.asset],scale=B[p.id].scale||1;
    const rect={x:f.x*scale,y:-(f.y+a.height)*scale,w:a.width*scale,h:a.height*scale};
    // Native bit 0 shrinks the multipart bounds horizontally by 3/8 per side.

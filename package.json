@@ -2,13 +2,13 @@
   "name": "mk-vs-sf",
   "version": "0.9.3",
   "private": true,
-  "description": "Protótipo experimental UMK3 arcade x Super Street Fighter II Turbo, com salas na rede local",
+  "description": "ProtÃƒÆ’Ã‚Â³tipo experimental UMK3 arcade x Super Street Fighter II Turbo, com salas na rede local",
   "engines": {
     "node": ">=24 <25"
   },
   "scripts": {
     "start": "node expansao/rede/server.cjs",
-    "test": "node validacao-locomocao/verificar-recursos.cjs && node expansao/testar-especiais-ryu.cjs && node expansao/rede/testar-rede.cjs"
+    "test": "node validacao-golpes-basicos/verificar-recursos.cjs && node validacao-locomocao/verificar-recursos.cjs && node expansao/testar-especiais-ryu.cjs && node expansao/rede/testar-rede.cjs"
   },
   "dependencies": {
     "faye-websocket": "0.11.4"

@@ -1,0 +1,1180 @@
+{
+  "audit": [
+    {
+      "id": "sf-1",
+      "move": "air_directional_lp",
+      "segments": 7,
+      "physics": {
+        "launchVelocity8_8": 1664.0,
+        "gravity8_8": 76.0,
+        "curveMaximumError": 0
+      },
+      "inputPhaseAnchors": {}
+    },
+    {
+      "id": "sf-1",
+      "move": "air_directional_mp",
+      "segments": 6,
+      "physics": {
+        "launchVelocity8_8": 1664.0,
+        "gravity8_8": 76.0,
+        "curveMaximumError": 0
+      },
+      "inputPhaseAnchors": {}
+    },
+    {
+      "id": "sf-1",
+      "move": "air_directional_hp",
+      "segments": 6,
+      "physics": {
+        "launchVelocity8_8": 1664.0,
+        "gravity8_8": 76.0,
+        "curveMaximumError": 0
+      },
+      "inputPhaseAnchors": {}
+    },
+    {
+      "id": "sf-1",
+      "move": "air_directional_lk",
+      "segments": 3,
+      "physics": {
+        "launchVelocity8_8": 1664.0,
+        "gravity8_8": 76.0,
+        "curveMaximumError": 0
+      },
+      "inputPhaseAnchors": {}
+    },
+    {
+      "id": "sf-1",
+      "move": "air_directional_mk",
+      "segments": 6,
+      "physics": {
+        "launchVelocity8_8": 1664.0,
+        "gravity8_8": 76.0,
+        "curveMaximumError": 0
+      },
+      "inputPhaseAnchors": {}
+    },
+    {
+      "id": "sf-1",
+      "move": "air_directional_hk",
+      "segments": 7,
+      "physics": {
+        "launchVelocity8_8": 1664.0,
+        "gravity8_8": 76.0,
+        "curveMaximumError": 0
+      },
+      "inputPhaseAnchors": {}
+    },
+    {
+      "id": "sf-2",
+      "move": "air_directional_lp",
+      "segments": 3,
+      "physics": {
+        "launchVelocity8_8": 2816.0,
+        "gravity8_8": 144.0,
+        "curveMaximumError": 0
+      },
+      "inputPhaseAnchors": {}
+    },
+    {
+      "id": "sf-2",
+      "move": "air_directional_mp",
+      "segments": 6,
+      "physics": {
+        "launchVelocity8_8": 2816.0,
+        "gravity8_8": 144.0,
+        "curveMaximumError": 0
+      },
+      "inputPhaseAnchors": {
+        "12": {
+          "offset": 0,
+          "observedOffsets": {
+            "0": 4,
+            "1": 1
+          }
+        },
+        "13": {
+          "offset": 0,
+          "observedOffsets": {
+            "0": 2
+          }
+        },
+        "11": {
+          "offset": 1,
+          "observedOffsets": {
+            "1": 1
+          }
+        }
+      }
+    },
+    {
+      "id": "sf-2",
+      "move": "air_directional_hp",
+      "segments": 5,
+      "physics": {
+        "launchVelocity8_8": 2816.0,
+        "gravity8_8": 144.0,
+        "curveMaximumError": 0
+      },
+      "inputPhaseAnchors": {}
+    },
+    {
+      "id": "sf-2",
+      "move": "air_directional_lk",
+      "segments": 3,
+      "physics": {
+        "launchVelocity8_8": 2816.0,
+        "gravity8_8": 144.0,
+        "curveMaximumError": 0
+      },
+      "inputPhaseAnchors": {}
+    },
+    {
+      "id": "sf-2",
+      "move": "air_directional_mk",
+      "segments": 5,
+      "physics": {
+        "launchVelocity8_8": 2816.0,
+        "gravity8_8": 144.0,
+        "curveMaximumError": 0
+      },
+      "inputPhaseAnchors": {
+        "12": {
+          "offset": 0,
+          "observedOffsets": {
+            "0": 4,
+            "1": 1
+          }
+        },
+        "13": {
+          "offset": 0,
+          "observedOffsets": {
+            "0": 2
+          }
+        },
+        "11": {
+          "offset": 1,
+          "observedOffsets": {
+            "1": 1
+          }
+        }
+      }
+    },
+    {
+      "id": "sf-2",
+      "move": "air_directional_hk",
+      "segments": 5,
+      "physics": {
+        "launchVelocity8_8": 2816.0,
+        "gravity8_8": 144.0,
+        "curveMaximumError": 0
+      },
+      "inputPhaseAnchors": {}
+    },
+    {
+      "id": "sf-3",
+      "move": "air_directional_lp",
+      "segments": 3,
+      "physics": {
+        "launchVelocity8_8": 1728.0,
+        "gravity8_8": 72.0,
+        "curveMaximumError": 0
+      },
+      "inputPhaseAnchors": {}
+    },
+    {
+      "id": "sf-3",
+      "move": "air_directional_mp",
+      "segments": 4,
+      "physics": {
+        "launchVelocity8_8": 1728.0,
+        "gravity8_8": 72.0,
+        "curveMaximumError": 0
+      },
+      "inputPhaseAnchors": {}
+    },
+    {
+      "id": "sf-3",
+      "move": "air_directional_hp",
+      "segments": 5,
+      "physics": {
+        "launchVelocity8_8": 1728.0,
+        "gravity8_8": 72.0,
+        "curveMaximumError": 0
+      },
+      "inputPhaseAnchors": {}
+    },
+    {
+      "id": "sf-3",
+      "move": "air_directional_lk",
+      "segments": 3,
+      "physics": {
+        "launchVelocity8_8": 1728.0,
+        "gravity8_8": 72.0,
+        "curveMaximumError": 0
+      },
+      "inputPhaseAnchors": {}
+    },
+    {
+      "id": "sf-3",
+      "move": "air_directional_mk",
+      "segments": 4,
+      "physics": {
+        "launchVelocity8_8": 1728.0,
+        "gravity8_8": 72.0,
+        "curveMaximumError": 0
+      },
+      "inputPhaseAnchors": {}
+    },
+    {
+      "id": "sf-3",
+      "move": "air_directional_hk",
+      "segments": 7,
+      "physics": {
+        "launchVelocity8_8": 1728.0,
+        "gravity8_8": 72.0,
+        "curveMaximumError": 0
+      },
+      "inputPhaseAnchors": {}
+    },
+    {
+      "id": "sf-4",
+      "move": "air_directional_lp",
+      "segments": 2,
+      "physics": {
+        "launchVelocity8_8": 1792.0,
+        "gravity8_8": 85.0,
+        "curveMaximumError": 0
+      },
+      "inputPhaseAnchors": {}
+    },
+    {
+      "id": "sf-4",
+      "move": "air_directional_mp",
+      "segments": 4,
+      "physics": {
+        "launchVelocity8_8": 1792.0,
+        "gravity8_8": 85.0,
+        "curveMaximumError": 0
+      },
+      "inputPhaseAnchors": {
+        "15": {
+          "offset": 0,
+          "observedOffsets": {
+            "0": 1
+          }
+        },
+        "14": {
+          "offset": 0,
+          "observedOffsets": {
+            "0": 4,
+            "1": 1
+          }
+        },
+        "13": {
+          "offset": 1,
+          "observedOffsets": {
+            "1": 1
+          }
+        },
+        "12": {
+          "offset": 1,
+          "observedOffsets": {
+            "1": 1
+          }
+        }
+      }
+    },
+    {
+      "id": "sf-4",
+      "move": "air_directional_hp",
+      "segments": 4,
+      "physics": {
+        "launchVelocity8_8": 1792.0,
+        "gravity8_8": 85.0,
+        "curveMaximumError": 0
+      },
+      "inputPhaseAnchors": {}
+    },
+    {
+      "id": "sf-4",
+      "move": "air_directional_lk",
+      "segments": 3,
+      "physics": {
+        "launchVelocity8_8": 1792.0,
+        "gravity8_8": 85.0,
+        "curveMaximumError": 0
+      },
+      "inputPhaseAnchors": {}
+    },
+    {
+      "id": "sf-4",
+      "move": "air_directional_mk",
+      "segments": 4,
+      "physics": {
+        "launchVelocity8_8": 1792.0,
+        "gravity8_8": 85.0,
+        "curveMaximumError": 0
+      },
+      "inputPhaseAnchors": {
+        "15": {
+          "offset": 0,
+          "observedOffsets": {
+            "0": 1
+          }
+        },
+        "14": {
+          "offset": 0,
+          "observedOffsets": {
+            "0": 4,
+            "1": 1
+          }
+        },
+        "13": {
+          "offset": 1,
+          "observedOffsets": {
+            "1": 1
+          }
+        },
+        "12": {
+          "offset": 1,
+          "observedOffsets": {
+            "1": 1
+          }
+        }
+      }
+    },
+    {
+      "id": "sf-4",
+      "move": "air_directional_hk",
+      "segments": 5,
+      "physics": {
+        "launchVelocity8_8": 1792.0,
+        "gravity8_8": 85.0,
+        "curveMaximumError": 0
+      },
+      "inputPhaseAnchors": {}
+    },
+    {
+      "id": "sf-5",
+      "move": "air_directional_lp",
+      "segments": 3,
+      "physics": {
+        "launchVelocity8_8": 2028.0,
+        "gravity8_8": 96.0,
+        "curveMaximumError": 0
+      },
+      "inputPhaseAnchors": {}
+    },
+    {
+      "id": "sf-5",
+      "move": "air_directional_mp",
+      "segments": 5,
+      "physics": {
+        "launchVelocity8_8": 2028.0,
+        "gravity8_8": 96.0,
+        "curveMaximumError": 0
+      },
+      "inputPhaseAnchors": {}
+    },
+    {
+      "id": "sf-5",
+      "move": "air_directional_hp",
+      "segments": 5,
+      "physics": {
+        "launchVelocity8_8": 2028.0,
+        "gravity8_8": 96.0,
+        "curveMaximumError": 0
+      },
+      "inputPhaseAnchors": {}
+    },
+    {
+      "id": "sf-5",
+      "move": "air_directional_lk",
+      "segments": 3,
+      "physics": {
+        "launchVelocity8_8": 2028.0,
+        "gravity8_8": 96.0,
+        "curveMaximumError": 0
+      },
+      "inputPhaseAnchors": {}
+    },
+    {
+      "id": "sf-5",
+      "move": "air_directional_mk",
+      "segments": 4,
+      "physics": {
+        "launchVelocity8_8": 2028.0,
+        "gravity8_8": 96.0,
+        "curveMaximumError": 0
+      },
+      "inputPhaseAnchors": {}
+    },
+    {
+      "id": "sf-5",
+      "move": "air_directional_hk",
+      "segments": 5,
+      "physics": {
+        "launchVelocity8_8": 2028.0,
+        "gravity8_8": 96.0,
+        "curveMaximumError": 0
+      },
+      "inputPhaseAnchors": {}
+    },
+    {
+      "id": "sf-6",
+      "move": "air_directional_lp",
+      "segments": 3,
+      "physics": {
+        "launchVelocity8_8": 1792.0,
+        "gravity8_8": 80.0,
+        "curveMaximumError": 0
+      },
+      "inputPhaseAnchors": {}
+    },
+    {
+      "id": "sf-6",
+      "move": "air_directional_mp",
+      "segments": 5,
+      "physics": {
+        "launchVelocity8_8": 1792.0,
+        "gravity8_8": 80.0,
+        "curveMaximumError": 0
+      },
+      "inputPhaseAnchors": {}
+    },
+    {
+      "id": "sf-6",
+      "move": "air_directional_hp",
+      "segments": 4,
+      "physics": {
+        "launchVelocity8_8": 1792.0,
+        "gravity8_8": 80.0,
+        "curveMaximumError": 0
+      },
+      "inputPhaseAnchors": {}
+    },
+    {
+      "id": "sf-6",
+      "move": "air_directional_lk",
+      "segments": 2,
+      "physics": {
+        "launchVelocity8_8": 1792.0,
+        "gravity8_8": 80.0,
+        "curveMaximumError": 0
+      },
+      "inputPhaseAnchors": {}
+    },
+    {
+      "id": "sf-6",
+      "move": "air_directional_mk",
+      "segments": 4,
+      "physics": {
+        "launchVelocity8_8": 1792.0,
+        "gravity8_8": 80.0,
+        "curveMaximumError": 0
+      },
+      "inputPhaseAnchors": {}
+    },
+    {
+      "id": "sf-6",
+      "move": "air_directional_hk",
+      "segments": 4,
+      "physics": {
+        "launchVelocity8_8": 1792.0,
+        "gravity8_8": 80.0,
+        "curveMaximumError": 0
+      },
+      "inputPhaseAnchors": {}
+    },
+    {
+      "id": "sf-7",
+      "move": "air_directional_lp",
+      "segments": 3,
+      "physics": {
+        "launchVelocity8_8": 1824.0,
+        "gravity8_8": 88.0,
+        "curveMaximumError": 0
+      },
+      "inputPhaseAnchors": {}
+    },
+    {
+      "id": "sf-7",
+      "move": "air_directional_mp",
+      "segments": 5,
+      "physics": {
+        "launchVelocity8_8": 1824.0,
+        "gravity8_8": 88.0,
+        "curveMaximumError": 0
+      },
+      "inputPhaseAnchors": {}
+    },
+    {
+      "id": "sf-7",
+      "move": "air_directional_hp",
+      "segments": 5,
+      "physics": {
+        "launchVelocity8_8": 1824.0,
+        "gravity8_8": 88.0,
+        "curveMaximumError": 0
+      },
+      "inputPhaseAnchors": {}
+    },
+    {
+      "id": "sf-7",
+      "move": "air_directional_lk",
+      "segments": 2,
+      "physics": {
+        "launchVelocity8_8": 1824.0,
+        "gravity8_8": 88.0,
+        "curveMaximumError": 0
+      },
+      "inputPhaseAnchors": {}
+    },
+    {
+      "id": "sf-7",
+      "move": "air_directional_mk",
+      "segments": 3,
+      "physics": {
+        "launchVelocity8_8": 1824.0,
+        "gravity8_8": 88.0,
+        "curveMaximumError": 0
+      },
+      "inputPhaseAnchors": {}
+    },
+    {
+      "id": "sf-7",
+      "move": "air_directional_hk",
+      "segments": 6,
+      "physics": {
+        "launchVelocity8_8": 1824.0,
+        "gravity8_8": 88.0,
+        "curveMaximumError": 0
+      },
+      "inputPhaseAnchors": {}
+    },
+    {
+      "id": "sf-8",
+      "move": "air_directional_lp",
+      "segments": 2,
+      "physics": {
+        "launchVelocity8_8": 1792.0,
+        "gravity8_8": 80.0,
+        "curveMaximumError": 0
+      },
+      "inputPhaseAnchors": {}
+    },
+    {
+      "id": "sf-8",
+      "move": "air_directional_mp",
+      "segments": 7,
+      "physics": {
+        "launchVelocity8_8": 1792.0,
+        "gravity8_8": 80.0,
+        "curveMaximumError": 0
+      },
+      "inputPhaseAnchors": {}
+    },
+    {
+      "id": "sf-8",
+      "move": "air_directional_hp",
+      "segments": 7,
+      "physics": {
+        "launchVelocity8_8": 1792.0,
+        "gravity8_8": 80.0,
+        "curveMaximumError": 0
+      },
+      "inputPhaseAnchors": {}
+    },
+    {
+      "id": "sf-8",
+      "move": "air_directional_lk",
+      "segments": 4,
+      "physics": {
+        "launchVelocity8_8": 1792.0,
+        "gravity8_8": 80.0,
+        "curveMaximumError": 0
+      },
+      "inputPhaseAnchors": {}
+    },
+    {
+      "id": "sf-8",
+      "move": "air_directional_mk",
+      "segments": 9,
+      "physics": {
+        "launchVelocity8_8": 1792.0,
+        "gravity8_8": 80.0,
+        "curveMaximumError": 0
+      },
+      "inputPhaseAnchors": {}
+    },
+    {
+      "id": "sf-8",
+      "move": "air_directional_hk",
+      "segments": 7,
+      "physics": {
+        "launchVelocity8_8": 1792.0,
+        "gravity8_8": 80.0,
+        "curveMaximumError": 0
+      },
+      "inputPhaseAnchors": {}
+    },
+    {
+      "id": "sf-9",
+      "move": "air_directional_lp",
+      "segments": 3,
+      "physics": {
+        "launchVelocity8_8": 2560.0,
+        "gravity8_8": 112.0,
+        "curveMaximumError": 0
+      },
+      "inputPhaseAnchors": {}
+    },
+    {
+      "id": "sf-9",
+      "move": "air_directional_mp",
+      "segments": 5,
+      "physics": {
+        "launchVelocity8_8": 2560.0,
+        "gravity8_8": 112.0,
+        "curveMaximumError": 0
+      },
+      "inputPhaseAnchors": {}
+    },
+    {
+      "id": "sf-9",
+      "move": "air_directional_hp",
+      "segments": 6,
+      "physics": {
+        "launchVelocity8_8": 2560.0,
+        "gravity8_8": 112.0,
+        "curveMaximumError": 0
+      },
+      "inputPhaseAnchors": {}
+    },
+    {
+      "id": "sf-9",
+      "move": "air_directional_lk",
+      "segments": 3,
+      "physics": {
+        "launchVelocity8_8": 2560.0,
+        "gravity8_8": 112.0,
+        "curveMaximumError": 0
+      },
+      "inputPhaseAnchors": {}
+    },
+    {
+      "id": "sf-9",
+      "move": "air_directional_mk",
+      "segments": 5,
+      "physics": {
+        "launchVelocity8_8": 2560.0,
+        "gravity8_8": 112.0,
+        "curveMaximumError": 0
+      },
+      "inputPhaseAnchors": {}
+    },
+    {
+      "id": "sf-9",
+      "move": "air_directional_hk",
+      "segments": 7,
+      "physics": {
+        "launchVelocity8_8": 2560.0,
+        "gravity8_8": 112.0,
+        "curveMaximumError": 0
+      },
+      "inputPhaseAnchors": {}
+    },
+    {
+      "id": "sf-10",
+      "move": "air_directional_lp",
+      "segments": 4,
+      "physics": {
+        "launchVelocity8_8": 1792.0,
+        "gravity8_8": 88.0,
+        "curveMaximumError": 0
+      },
+      "inputPhaseAnchors": {}
+    },
+    {
+      "id": "sf-10",
+      "move": "air_directional_mp",
+      "segments": 4,
+      "physics": {
+        "launchVelocity8_8": 1792.0,
+        "gravity8_8": 88.0,
+        "curveMaximumError": 0
+      },
+      "inputPhaseAnchors": {}
+    },
+    {
+      "id": "sf-10",
+      "move": "air_directional_hp",
+      "segments": 7,
+      "physics": {
+        "launchVelocity8_8": 1792.0,
+        "gravity8_8": 88.0,
+        "curveMaximumError": 0
+      },
+      "inputPhaseAnchors": {}
+    },
+    {
+      "id": "sf-10",
+      "move": "air_directional_lk",
+      "segments": 3,
+      "physics": {
+        "launchVelocity8_8": 1792.0,
+        "gravity8_8": 88.0,
+        "curveMaximumError": 0
+      },
+      "inputPhaseAnchors": {}
+    },
+    {
+      "id": "sf-10",
+      "move": "air_directional_mk",
+      "segments": 3,
+      "physics": {
+        "launchVelocity8_8": 1792.0,
+        "gravity8_8": 88.0,
+        "curveMaximumError": 0
+      },
+      "inputPhaseAnchors": {}
+    },
+    {
+      "id": "sf-10",
+      "move": "air_directional_hk",
+      "segments": 4,
+      "physics": {
+        "launchVelocity8_8": 1792.0,
+        "gravity8_8": 88.0,
+        "curveMaximumError": 0
+      },
+      "inputPhaseAnchors": {}
+    },
+    {
+      "id": "sf-11",
+      "move": "air_directional_lp",
+      "segments": 5,
+      "physics": {
+        "launchVelocity8_8": 1536.0,
+        "gravity8_8": 48.0,
+        "curveMaximumError": 0
+      },
+      "inputPhaseAnchors": {}
+    },
+    {
+      "id": "sf-11",
+      "move": "air_directional_mp",
+      "segments": 7,
+      "physics": {
+        "launchVelocity8_8": 1536.0,
+        "gravity8_8": 48.0,
+        "curveMaximumError": 0
+      },
+      "inputPhaseAnchors": {}
+    },
+    {
+      "id": "sf-11",
+      "move": "air_directional_hp",
+      "segments": 5,
+      "physics": {
+        "launchVelocity8_8": 1536.0,
+        "gravity8_8": 48.0,
+        "curveMaximumError": 0
+      },
+      "inputPhaseAnchors": {}
+    },
+    {
+      "id": "sf-11",
+      "move": "air_directional_lk",
+      "segments": 5,
+      "physics": {
+        "launchVelocity8_8": 1536.0,
+        "gravity8_8": 48.0,
+        "curveMaximumError": 0
+      },
+      "inputPhaseAnchors": {}
+    },
+    {
+      "id": "sf-11",
+      "move": "air_directional_mk",
+      "segments": 5,
+      "physics": {
+        "launchVelocity8_8": 1536.0,
+        "gravity8_8": 48.0,
+        "curveMaximumError": 0
+      },
+      "inputPhaseAnchors": {}
+    },
+    {
+      "id": "sf-11",
+      "move": "air_directional_hk",
+      "segments": 8,
+      "physics": {
+        "launchVelocity8_8": 1536.0,
+        "gravity8_8": 48.0,
+        "curveMaximumError": 0
+      },
+      "inputPhaseAnchors": {}
+    },
+    {
+      "id": "sf-12",
+      "move": "air_directional_lp",
+      "segments": 2,
+      "physics": {
+        "launchVelocity8_8": 1872.0,
+        "gravity8_8": 80.0,
+        "curveMaximumError": 0
+      },
+      "inputPhaseAnchors": {}
+    },
+    {
+      "id": "sf-12",
+      "move": "air_directional_mp",
+      "segments": 4,
+      "physics": {
+        "launchVelocity8_8": 1872.0,
+        "gravity8_8": 80.0,
+        "curveMaximumError": 0
+      },
+      "inputPhaseAnchors": {}
+    },
+    {
+      "id": "sf-12",
+      "move": "air_directional_hp",
+      "segments": 6,
+      "physics": {
+        "launchVelocity8_8": 1872.0,
+        "gravity8_8": 80.0,
+        "curveMaximumError": 0
+      },
+      "inputPhaseAnchors": {}
+    },
+    {
+      "id": "sf-12",
+      "move": "air_directional_lk",
+      "segments": 2,
+      "physics": {
+        "launchVelocity8_8": 1872.0,
+        "gravity8_8": 80.0,
+        "curveMaximumError": 0
+      },
+      "inputPhaseAnchors": {}
+    },
+    {
+      "id": "sf-12",
+      "move": "air_directional_mk",
+      "segments": 7,
+      "physics": {
+        "launchVelocity8_8": 1872.0,
+        "gravity8_8": 80.0,
+        "curveMaximumError": 0
+      },
+      "inputPhaseAnchors": {}
+    },
+    {
+      "id": "sf-12",
+      "move": "air_directional_hk",
+      "segments": 7,
+      "physics": {
+        "launchVelocity8_8": 1872.0,
+        "gravity8_8": 80.0,
+        "curveMaximumError": 0
+      },
+      "inputPhaseAnchors": {}
+    },
+    {
+      "id": "sf-13",
+      "move": "air_directional_lp",
+      "segments": 2,
+      "physics": {
+        "launchVelocity8_8": 1792.0,
+        "gravity8_8": 80.0,
+        "curveMaximumError": 0
+      },
+      "inputPhaseAnchors": {}
+    },
+    {
+      "id": "sf-13",
+      "move": "air_directional_mp",
+      "segments": 6,
+      "physics": {
+        "launchVelocity8_8": 1792.0,
+        "gravity8_8": 80.0,
+        "curveMaximumError": 0
+      },
+      "inputPhaseAnchors": {}
+    },
+    {
+      "id": "sf-13",
+      "move": "air_directional_hp",
+      "segments": 4,
+      "physics": {
+        "launchVelocity8_8": 1792.0,
+        "gravity8_8": 80.0,
+        "curveMaximumError": 0
+      },
+      "inputPhaseAnchors": {}
+    },
+    {
+      "id": "sf-13",
+      "move": "air_directional_lk",
+      "segments": 2,
+      "physics": {
+        "launchVelocity8_8": 1792.0,
+        "gravity8_8": 80.0,
+        "curveMaximumError": 0
+      },
+      "inputPhaseAnchors": {}
+    },
+    {
+      "id": "sf-13",
+      "move": "air_directional_mk",
+      "segments": 5,
+      "physics": {
+        "launchVelocity8_8": 1792.0,
+        "gravity8_8": 80.0,
+        "curveMaximumError": 0
+      },
+      "inputPhaseAnchors": {}
+    },
+    {
+      "id": "sf-13",
+      "move": "air_directional_hk",
+      "segments": 8,
+      "physics": {
+        "launchVelocity8_8": 1792.0,
+        "gravity8_8": 80.0,
+        "curveMaximumError": 0
+      },
+      "inputPhaseAnchors": {}
+    },
+    {
+      "id": "sf-14",
+      "move": "air_directional_lp",
+      "segments": 4,
+      "physics": {
+        "launchVelocity8_8": 3072.0,
+        "gravity8_8": 168.0,
+        "curveMaximumError": 0
+      },
+      "inputPhaseAnchors": {}
+    },
+    {
+      "id": "sf-14",
+      "move": "air_directional_mp",
+      "segments": 4,
+      "physics": {
+        "launchVelocity8_8": 3072.0,
+        "gravity8_8": 168.0,
+        "curveMaximumError": 0
+      },
+      "inputPhaseAnchors": {
+        "12": {
+          "offset": 0,
+          "observedOffsets": {
+            "0": 3
+          }
+        },
+        "13": {
+          "offset": -1,
+          "observedOffsets": {
+            "-1": 5
+          }
+        }
+      }
+    },
+    {
+      "id": "sf-14",
+      "move": "air_directional_hp",
+      "segments": 4,
+      "physics": {
+        "launchVelocity8_8": 3072.0,
+        "gravity8_8": 168.0,
+        "curveMaximumError": 0
+      },
+      "inputPhaseAnchors": {}
+    },
+    {
+      "id": "sf-14",
+      "move": "air_directional_lk",
+      "segments": 2,
+      "physics": {
+        "launchVelocity8_8": 3072.0,
+        "gravity8_8": 168.0,
+        "curveMaximumError": 0
+      },
+      "inputPhaseAnchors": {}
+    },
+    {
+      "id": "sf-14",
+      "move": "air_directional_mk",
+      "segments": 6,
+      "physics": {
+        "launchVelocity8_8": 3072.0,
+        "gravity8_8": 168.0,
+        "curveMaximumError": 0
+      },
+      "inputPhaseAnchors": {
+        "12": {
+          "offset": 0,
+          "observedOffsets": {
+            "0": 3
+          }
+        },
+        "13": {
+          "offset": -1,
+          "observedOffsets": {
+            "-1": 5
+          }
+        }
+      }
+    },
+    {
+      "id": "sf-14",
+      "move": "air_directional_hk",
+      "segments": 4,
+      "physics": {
+        "launchVelocity8_8": 3072.0,
+        "gravity8_8": 168.0,
+        "curveMaximumError": 0
+      },
+      "inputPhaseAnchors": {}
+    },
+    {
+      "id": "sf-15",
+      "move": "air_directional_lp",
+      "segments": 2,
+      "physics": {
+        "launchVelocity8_8": 2304.0,
+        "gravity8_8": 96.0,
+        "curveMaximumError": 0
+      },
+      "inputPhaseAnchors": {}
+    },
+    {
+      "id": "sf-15",
+      "move": "air_directional_mp",
+      "segments": 5,
+      "physics": {
+        "launchVelocity8_8": 2304.0,
+        "gravity8_8": 96.0,
+        "curveMaximumError": 0
+      },
+      "inputPhaseAnchors": {}
+    },
+    {
+      "id": "sf-15",
+      "move": "air_directional_hp",
+      "segments": 5,
+      "physics": {
+        "launchVelocity8_8": 2304.0,
+        "gravity8_8": 96.0,
+        "curveMaximumError": 0
+      },
+      "inputPhaseAnchors": {}
+    },
+    {
+      "id": "sf-15",
+      "move": "air_directional_lk",
+      "segments": 2,
+      "physics": {
+        "launchVelocity8_8": 2304.0,
+        "gravity8_8": 96.0,
+        "curveMaximumError": 0
+      },
+      "inputPhaseAnchors": {}
+    },
+    {
+      "id": "sf-15",
+      "move": "air_directional_mk",
+      "segments": 4,
+      "physics": {
+        "launchVelocity8_8": 2304.0,
+        "gravity8_8": 96.0,
+        "curveMaximumError": 0
+      },
+      "inputPhaseAnchors": {}
+    },
+    {
+      "id": "sf-15",
+      "move": "air_directional_hk",
+      "segments": 4,
+      "physics": {
+        "launchVelocity8_8": 2304.0,
+        "gravity8_8": 96.0,
+        "curveMaximumError": 0
+      },
+      "inputPhaseAnchors": {}
+    },
+    {
+      "id": "akuma",
+      "move": "air_directional_lp",
+      "segments": 2,
+      "physics": {
+        "launchVelocity8_8": 1792.0,
+        "gravity8_8": 80.0,
+        "curveMaximumError": 0
+      },
+      "inputPhaseAnchors": {}
+    },
+    {
+      "id": "akuma",
+      "move": "air_directional_mp",
+      "segments": 4,
+      "physics": {
+        "launchVelocity8_8": 1792.0,
+        "gravity8_8": 80.0,
+        "curveMaximumError": 0
+      },
+      "inputPhaseAnchors": {}
+    },
+    {
+      "id": "akuma",
+      "move": "air_directional_hp",
+      "segments": 7,
+      "physics": {
+        "launchVelocity8_8": 1792.0,
+        "gravity8_8": 80.0,
+        "curveMaximumError": 0
+      },
+      "inputPhaseAnchors": {}
+    },
+    {
+      "id": "akuma",
+      "move": "air_directional_lk",
+      "segments": 3,
+      "physics": {
+        "launchVelocity8_8": 1792.0,
+        "gravity8_8": 80.0,
+        "curveMaximumError": 0
+      },
+      "inputPhaseAnchors": {}
+    },
+    {
+      "id": "akuma",
+      "move": "air_directional_mk",
+      "segments": 6,
+      "physics": {
+        "launchVelocity8_8": 1792.0,
+        "gravity8_8": 80.0,
+        "curveMaximumError": 0
+      },
+      "inputPhaseAnchors": {}
+    },
+    {
+      "id": "akuma",
+      "move": "air_directional_hk",
+      "segments": 7,
+      "physics": {
+        "launchVelocity8_8": 1792.0,
+        "gravity8_8": 80.0,
+        "curveMaximumError": 0
+      },
+      "inputPhaseAnchors": {}
+    }
+  ],
+  "characters": 16,
+  "moves": 96
+}

@@ -1,0 +1,2 @@
+Ferramentas da bancada local, preservadas para auditoria. Não são a rotina portátil npm test.
+As capturas/exportações dependem das ROMs, ferramentas nativas e evidências locais não publicadas. O carregador aceita MK_ROOT para localizar expansao/. Caminhos de evidência e de fontes originais precisam ser configurados para outro ambiente. Os relatórios portáteis estão em validacao-golpes-basicos/.

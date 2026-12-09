@@ -1,0 +1,106 @@
+{
+  "moves": [
+    {
+      "id": "sf-12",
+      "button": "punch3",
+      "move": "stand_near_whiff_hp",
+      "frames": 17,
+      "firstActive": 5
+    },
+    {
+      "id": "akuma",
+      "button": "kick",
+      "move": "stand_near_whiff_lk",
+      "frames": 14,
+      "firstActive": 7
+    },
+    {
+      "id": "akuma",
+      "button": "kick2",
+      "move": "stand_near_whiff_mk",
+      "frames": 17,
+      "firstActive": 6
+    }
+  ],
+  "ranges": {
+    "sf-1": {
+      "punch": 88.75,
+      "punch2": 90,
+      "punch3": 90
+    },
+    "sf-2": {
+      "punch": 93.75,
+      "punch2": 93.75,
+      "kick": 93.75,
+      "kick2": 93.75
+    },
+    "sf-3": {
+      "punch2": 88.75,
+      "punch3": 88.75,
+      "kick2": 88.75,
+      "kick3": 88.75
+    },
+    "sf-4": {
+      "punch2": 92.5,
+      "punch3": 92.5,
+      "kick": 92.5,
+      "kick2": 92.5,
+      "kick3": 92.5
+    },
+    "sf-5": {
+      "punch": 90.0,
+      "punch3": 90.0,
+      "kick2": 90.0,
+      "kick3": 90.0
+    },
+    "sf-6": {
+      "punch2": 88.75,
+      "kick3": 88.75
+    },
+    "sf-7": {
+      "punch": 91.25,
+      "punch3": 91.25
+    },
+    "sf-8": {
+      "punch3": 92.5
+    },
+    "sf-9": {
+      "punch3": 91.25,
+      "kick2": 91.25,
+      "kick3": 90.0
+    },
+    "sf-10": {
+      "punch": 92.5,
+      "kick": 92.5,
+      "kick2": 92.5,
+      "kick3": 92.5
+    },
+    "sf-12": {
+      "punch2": 88.75,
+      "punch3": 50.0
+    },
+    "sf-13": {
+      "punch": 92.5,
+      "punch3": 92.5
+    },
+    "sf-14": {
+      "punch": 85.0,
+      "punch2": 85.0,
+      "punch3": 85.0,
+      "kick": 85.0,
+      "kick2": 85.0,
+      "kick3": 85.0
+    },
+    "sf-15": {
+      "punch": 91.25,
+      "punch3": 91.25,
+      "kick3": 91.25
+    },
+    "akuma": {
+      "punch3": 90,
+      "kick": 90,
+      "kick2": 90,
+      "kick3": 90
+    }
+  }
+}

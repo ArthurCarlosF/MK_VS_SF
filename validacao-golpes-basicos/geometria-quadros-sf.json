@@ -1,0 +1,3366 @@
+{
+  "romSha256": "f756db6d7845618c9f9b6fef95cf18969f336eb03bdf671b996ad8af27899c2d",
+  "bindings": [
+    {
+      "id": "sf-1",
+      "move": "stand_far_lp",
+      "knownPoseFrames": 14,
+      "frames": 14,
+      "table": "0x198e04"
+    },
+    {
+      "id": "sf-1",
+      "move": "stand_near_whiff_lp",
+      "knownPoseFrames": 9,
+      "frames": 9,
+      "table": "0x198e04"
+    },
+    {
+      "id": "sf-1",
+      "move": "crouch_whiff_lp",
+      "knownPoseFrames": 14,
+      "frames": 14,
+      "table": "0x198e04"
+    },
+    {
+      "id": "sf-1",
+      "move": "air_vertical_lp",
+      "knownPoseFrames": 26,
+      "frames": 26,
+      "table": "0x198e04"
+    },
+    {
+      "id": "sf-1",
+      "move": "air_directional_lp",
+      "knownPoseFrames": 26,
+      "frames": 26,
+      "table": "0x198e04"
+    },
+    {
+      "id": "sf-1",
+      "move": "stand_far_mp",
+      "knownPoseFrames": 15,
+      "frames": 15,
+      "table": "0x198e04"
+    },
+    {
+      "id": "sf-1",
+      "move": "stand_near_whiff_mp",
+      "knownPoseFrames": 11,
+      "frames": 11,
+      "table": "0x198e04"
+    },
+    {
+      "id": "sf-1",
+      "move": "crouch_whiff_mp",
+      "knownPoseFrames": 21,
+      "frames": 21,
+      "table": "0x198e04"
+    },
+    {
+      "id": "sf-1",
+      "move": "air_vertical_mp",
+      "knownPoseFrames": 26,
+      "frames": 26,
+      "table": "0x198e04"
+    },
+    {
+      "id": "sf-1",
+      "move": "air_directional_mp",
+      "knownPoseFrames": 26,
+      "frames": 26,
+      "table": "0x198e04"
+    },
+    {
+      "id": "sf-1",
+      "move": "stand_far_hp",
+      "knownPoseFrames": 25,
+      "frames": 25,
+      "table": "0x198e04"
+    },
+    {
+      "id": "sf-1",
+      "move": "stand_near_whiff_hp",
+      "knownPoseFrames": 28,
+      "frames": 28,
+      "table": "0x198e04"
+    },
+    {
+      "id": "sf-1",
+      "move": "crouch_whiff_hp",
+      "knownPoseFrames": 28,
+      "frames": 28,
+      "table": "0x198e04"
+    },
+    {
+      "id": "sf-1",
+      "move": "air_vertical_hp",
+      "knownPoseFrames": 26,
+      "frames": 26,
+      "table": "0x198e04"
+    },
+    {
+      "id": "sf-1",
+      "move": "air_directional_hp",
+      "knownPoseFrames": 26,
+      "frames": 26,
+      "table": "0x198e04"
+    },
+    {
+      "id": "sf-1",
+      "move": "stand_far_lk",
+      "knownPoseFrames": 18,
+      "frames": 18,
+      "table": "0x198e04"
+    },
+    {
+      "id": "sf-1",
+      "move": "stand_near_whiff_lk",
+      "knownPoseFrames": 11,
+      "frames": 11,
+      "table": "0x198e04"
+    },
+    {
+      "id": "sf-1",
+      "move": "crouch_whiff_lk",
+      "knownPoseFrames": 10,
+      "frames": 10,
+      "table": "0x198e04"
+    },
+    {
+      "id": "sf-1",
+      "move": "air_vertical_lk",
+      "knownPoseFrames": 26,
+      "frames": 26,
+      "table": "0x198e04"
+    },
+    {
+      "id": "sf-1",
+      "move": "air_directional_lk",
+      "knownPoseFrames": 37,
+      "frames": 37,
+      "table": "0x198e04"
+    },
+    {
+      "id": "sf-1",
+      "move": "stand_far_mk",
+      "knownPoseFrames": 22,
+      "frames": 22,
+      "table": "0x198e04"
+    },
+    {
+      "id": "sf-1",
+      "move": "stand_near_whiff_mk",
+      "knownPoseFrames": 14,
+      "frames": 14,
+      "table": "0x198e04"
+    },
+    {
+      "id": "sf-1",
+      "move": "crouch_whiff_mk",
+      "knownPoseFrames": 17,
+      "frames": 17,
+      "table": "0x198e04"
+    },
+    {
+      "id": "sf-1",
+      "move": "air_vertical_mk",
+      "knownPoseFrames": 25,
+      "frames": 25,
+      "table": "0x198e04"
+    },
+    {
+      "id": "sf-1",
+      "move": "air_directional_mk",
+      "knownPoseFrames": 26,
+      "frames": 26,
+      "table": "0x198e04"
+    },
+    {
+      "id": "sf-1",
+      "move": "stand_far_hk",
+      "knownPoseFrames": 29,
+      "frames": 29,
+      "table": "0x198e04"
+    },
+    {
+      "id": "sf-1",
+      "move": "stand_near_whiff_hk",
+      "knownPoseFrames": 28,
+      "frames": 28,
+      "table": "0x198e04"
+    },
+    {
+      "id": "sf-1",
+      "move": "crouch_whiff_hk",
+      "knownPoseFrames": 27,
+      "frames": 27,
+      "table": "0x198e04"
+    },
+    {
+      "id": "sf-1",
+      "move": "air_vertical_hk",
+      "knownPoseFrames": 25,
+      "frames": 25,
+      "table": "0x198e04"
+    },
+    {
+      "id": "sf-1",
+      "move": "air_directional_hk",
+      "knownPoseFrames": 26,
+      "frames": 26,
+      "table": "0x198e04"
+    },
+    {
+      "id": "sf-2",
+      "move": "stand_far_lp",
+      "knownPoseFrames": 16,
+      "frames": 16,
+      "table": "0x1994f6"
+    },
+    {
+      "id": "sf-2",
+      "move": "stand_near_whiff_lp",
+      "knownPoseFrames": 14,
+      "frames": 14,
+      "table": "0x1994f6"
+    },
+    {
+      "id": "sf-2",
+      "move": "crouch_whiff_lp",
+      "knownPoseFrames": 16,
+      "frames": 16,
+      "table": "0x1994f6"
+    },
+    {
+      "id": "sf-2",
+      "move": "air_vertical_lp",
+      "knownPoseFrames": 20,
+      "frames": 20,
+      "table": "0x1994f6"
+    },
+    {
+      "id": "sf-2",
+      "move": "air_directional_lp",
+      "knownPoseFrames": 30,
+      "frames": 30,
+      "table": "0x1994f6"
+    },
+    {
+      "id": "sf-2",
+      "move": "stand_far_mp",
+      "knownPoseFrames": 13,
+      "frames": 13,
+      "table": "0x1994f6"
+    },
+    {
+      "id": "sf-2",
+      "move": "stand_near_whiff_mp",
+      "knownPoseFrames": 9,
+      "frames": 9,
+      "table": "0x1994f6"
+    },
+    {
+      "id": "sf-2",
+      "move": "crouch_whiff_mp",
+      "knownPoseFrames": 22,
+      "frames": 22,
+      "table": "0x1994f6"
+    },
+    {
+      "id": "sf-2",
+      "move": "air_vertical_mp",
+      "knownPoseFrames": 20,
+      "frames": 20,
+      "table": "0x1994f6"
+    },
+    {
+      "id": "sf-2",
+      "move": "air_directional_mp",
+      "knownPoseFrames": 19,
+      "frames": 19,
+      "table": "0x1994f6"
+    },
+    {
+      "id": "sf-2",
+      "move": "stand_far_hp",
+      "knownPoseFrames": 26,
+      "frames": 26,
+      "table": "0x1994f6"
+    },
+    {
+      "id": "sf-2",
+      "move": "stand_near_whiff_hp",
+      "knownPoseFrames": 27,
+      "frames": 27,
+      "table": "0x1994f6"
+    },
+    {
+      "id": "sf-2",
+      "move": "crouch_whiff_hp",
+      "knownPoseFrames": 39,
+      "frames": 39,
+      "table": "0x1994f6"
+    },
+    {
+      "id": "sf-2",
+      "move": "air_vertical_hp",
+      "knownPoseFrames": 20,
+      "frames": 20,
+      "table": "0x1994f6"
+    },
+    {
+      "id": "sf-2",
+      "move": "air_directional_hp",
+      "knownPoseFrames": 19,
+      "frames": 19,
+      "table": "0x1994f6"
+    },
+    {
+      "id": "sf-2",
+      "move": "stand_far_lk",
+      "knownPoseFrames": 15,
+      "frames": 15,
+      "table": "0x1994f6"
+    },
+    {
+      "id": "sf-2",
+      "move": "stand_near_whiff_lk",
+      "knownPoseFrames": 25,
+      "frames": 25,
+      "table": "0x1994f6"
+    },
+    {
+      "id": "sf-2",
+      "move": "crouch_whiff_lk",
+      "knownPoseFrames": 13,
+      "frames": 13,
+      "table": "0x1994f6"
+    },
+    {
+      "id": "sf-2",
+      "move": "air_vertical_lk",
+      "knownPoseFrames": 20,
+      "frames": 20,
+      "table": "0x1994f6"
+    },
+    {
+      "id": "sf-2",
+      "move": "air_directional_lk",
+      "knownPoseFrames": 30,
+      "frames": 30,
+      "table": "0x1994f6"
+    },
+    {
+      "id": "sf-2",
+      "move": "stand_far_mk",
+      "knownPoseFrames": 15,
+      "frames": 15,
+      "table": "0x1994f6"
+    },
+    {
+      "id": "sf-2",
+      "move": "stand_near_whiff_mk",
+      "knownPoseFrames": 25,
+      "frames": 25,
+      "table": "0x1994f6"
+    },
+    {
+      "id": "sf-2",
+      "move": "crouch_whiff_mk",
+      "knownPoseFrames": 13,
+      "frames": 13,
+      "table": "0x1994f6"
+    },
+    {
+      "id": "sf-2",
+      "move": "air_vertical_mk",
+      "knownPoseFrames": 20,
+      "frames": 20,
+      "table": "0x1994f6"
+    },
+    {
+      "id": "sf-2",
+      "move": "air_directional_mk",
+      "knownPoseFrames": 31,
+      "frames": 31,
+      "table": "0x1994f6"
+    },
+    {
+      "id": "sf-2",
+      "move": "stand_far_hk",
+      "knownPoseFrames": 31,
+      "frames": 31,
+      "table": "0x1994f6"
+    },
+    {
+      "id": "sf-2",
+      "move": "stand_near_whiff_hk",
+      "knownPoseFrames": 32,
+      "frames": 32,
+      "table": "0x1994f6"
+    },
+    {
+      "id": "sf-2",
+      "move": "crouch_whiff_hk",
+      "knownPoseFrames": 25,
+      "frames": 25,
+      "table": "0x1994f6"
+    },
+    {
+      "id": "sf-2",
+      "move": "air_vertical_hk",
+      "knownPoseFrames": 20,
+      "frames": 20,
+      "table": "0x1994f6"
+    },
+    {
+      "id": "sf-2",
+      "move": "air_directional_hk",
+      "knownPoseFrames": 20,
+      "frames": 20,
+      "table": "0x1994f6"
+    },
+    {
+      "id": "sf-3",
+      "move": "stand_far_lp",
+      "knownPoseFrames": 12,
+      "frames": 12,
+      "table": "0x199bb0"
+    },
+    {
+      "id": "sf-3",
+      "move": "stand_near_whiff_lp",
+      "knownPoseFrames": 11,
+      "frames": 11,
+      "table": "0x199bb0"
+    },
+    {
+      "id": "sf-3",
+      "move": "crouch_whiff_lp",
+      "knownPoseFrames": 12,
+      "frames": 12,
+      "table": "0x199bb0"
+    },
+    {
+      "id": "sf-3",
+      "move": "air_vertical_lp",
+      "knownPoseFrames": 25,
+      "frames": 25,
+      "table": "0x199bb0"
+    },
+    {
+      "id": "sf-3",
+      "move": "air_directional_lp",
+      "knownPoseFrames": 35,
+      "frames": 35,
+      "table": "0x199bb0"
+    },
+    {
+      "id": "sf-3",
+      "move": "stand_far_mp",
+      "knownPoseFrames": 17,
+      "frames": 17,
+      "table": "0x199bb0"
+    },
+    {
+      "id": "sf-3",
+      "move": "stand_near_whiff_mp",
+      "knownPoseFrames": 16,
+      "frames": 16,
+      "table": "0x199bb0"
+    },
+    {
+      "id": "sf-3",
+      "move": "crouch_whiff_mp",
+      "knownPoseFrames": 14,
+      "frames": 14,
+      "table": "0x199bb0"
+    },
+    {
+      "id": "sf-3",
+      "move": "air_vertical_mp",
+      "knownPoseFrames": 25,
+      "frames": 25,
+      "table": "0x199bb0"
+    },
+    {
+      "id": "sf-3",
+      "move": "air_directional_mp",
+      "knownPoseFrames": 24,
+      "frames": 24,
+      "table": "0x199bb0"
+    },
+    {
+      "id": "sf-3",
+      "move": "stand_far_hp",
+      "knownPoseFrames": 20,
+      "frames": 20,
+      "table": "0x199bb0"
+    },
+    {
+      "id": "sf-3",
+      "move": "stand_near_whiff_hp",
+      "knownPoseFrames": 29,
+      "frames": 29,
+      "table": "0x199bb0"
+    },
+    {
+      "id": "sf-3",
+      "move": "crouch_whiff_hp",
+      "knownPoseFrames": 26,
+      "frames": 26,
+      "table": "0x199bb0"
+    },
+    {
+      "id": "sf-3",
+      "move": "air_vertical_hp",
+      "knownPoseFrames": 25,
+      "frames": 25,
+      "table": "0x199bb0"
+    },
+    {
+      "id": "sf-3",
+      "move": "air_directional_hp",
+      "knownPoseFrames": 24,
+      "frames": 24,
+      "table": "0x199bb0"
+    },
+    {
+      "id": "sf-3",
+      "move": "stand_far_lk",
+      "knownPoseFrames": 13,
+      "frames": 13,
+      "table": "0x199bb0"
+    },
+    {
+      "id": "sf-3",
+      "move": "stand_near_whiff_lk",
+      "knownPoseFrames": 13,
+      "frames": 13,
+      "table": "0x199bb0"
+    },
+    {
+      "id": "sf-3",
+      "move": "crouch_whiff_lk",
+      "knownPoseFrames": 15,
+      "frames": 15,
+      "table": "0x199bb0"
+    },
+    {
+      "id": "sf-3",
+      "move": "air_vertical_lk",
+      "knownPoseFrames": 25,
+      "frames": 25,
+      "table": "0x199bb0"
+    },
+    {
+      "id": "sf-3",
+      "move": "air_directional_lk",
+      "knownPoseFrames": 35,
+      "frames": 35,
+      "table": "0x199bb0"
+    },
+    {
+      "id": "sf-3",
+      "move": "stand_far_mk",
+      "knownPoseFrames": 23,
+      "frames": 23,
+      "table": "0x199bb0"
+    },
+    {
+      "id": "sf-3",
+      "move": "stand_near_whiff_mk",
+      "knownPoseFrames": 14,
+      "frames": 14,
+      "table": "0x199bb0"
+    },
+    {
+      "id": "sf-3",
+      "move": "crouch_whiff_mk",
+      "knownPoseFrames": 18,
+      "frames": 18,
+      "table": "0x199bb0"
+    },
+    {
+      "id": "sf-3",
+      "move": "air_vertical_mk",
+      "knownPoseFrames": 25,
+      "frames": 25,
+      "table": "0x199bb0"
+    },
+    {
+      "id": "sf-3",
+      "move": "air_directional_mk",
+      "knownPoseFrames": 35,
+      "frames": 35,
+      "table": "0x199bb0"
+    },
+    {
+      "id": "sf-3",
+      "move": "stand_far_hk",
+      "knownPoseFrames": 27,
+      "frames": 27,
+      "table": "0x199bb0"
+    },
+    {
+      "id": "sf-3",
+      "move": "stand_near_whiff_hk",
+      "knownPoseFrames": 25,
+      "frames": 25,
+      "table": "0x199bb0"
+    },
+    {
+      "id": "sf-3",
+      "move": "crouch_whiff_hk",
+      "knownPoseFrames": 44,
+      "frames": 44,
+      "table": "0x199bb0"
+    },
+    {
+      "id": "sf-3",
+      "move": "air_vertical_hk",
+      "knownPoseFrames": 25,
+      "frames": 25,
+      "table": "0x199bb0"
+    },
+    {
+      "id": "sf-3",
+      "move": "air_directional_hk",
+      "knownPoseFrames": 24,
+      "frames": 24,
+      "table": "0x199bb0"
+    },
+    {
+      "id": "sf-4",
+      "move": "stand_far_lp",
+      "knownPoseFrames": 10,
+      "frames": 10,
+      "table": "0x19de06"
+    },
+    {
+      "id": "sf-4",
+      "move": "stand_near_whiff_lp",
+      "knownPoseFrames": 10,
+      "frames": 10,
+      "table": "0x19de06"
+    },
+    {
+      "id": "sf-4",
+      "move": "crouch_whiff_lp",
+      "knownPoseFrames": 10,
+      "frames": 10,
+      "table": "0x19de06"
+    },
+    {
+      "id": "sf-4",
+      "move": "air_vertical_lp",
+      "knownPoseFrames": 20,
+      "frames": 20,
+      "table": "0x19de06"
+    },
+    {
+      "id": "sf-4",
+      "move": "air_directional_lp",
+      "knownPoseFrames": 31,
+      "frames": 31,
+      "table": "0x19de06"
+    },
+    {
+      "id": "sf-4",
+      "move": "stand_far_mp",
+      "knownPoseFrames": 17,
+      "frames": 17,
+      "table": "0x19de06"
+    },
+    {
+      "id": "sf-4",
+      "move": "stand_near_whiff_mp",
+      "knownPoseFrames": 15,
+      "frames": 15,
+      "table": "0x19de06"
+    },
+    {
+      "id": "sf-4",
+      "move": "crouch_whiff_mp",
+      "knownPoseFrames": 17,
+      "frames": 17,
+      "table": "0x19de06"
+    },
+    {
+      "id": "sf-4",
+      "move": "air_vertical_mp",
+      "knownPoseFrames": 21,
+      "frames": 21,
+      "table": "0x19de06"
+    },
+    {
+      "id": "sf-4",
+      "move": "air_directional_mp",
+      "knownPoseFrames": 19,
+      "frames": 19,
+      "table": "0x19de06"
+    },
+    {
+      "id": "sf-4",
+      "move": "stand_far_hp",
+      "knownPoseFrames": 26,
+      "frames": 26,
+      "table": "0x19de06"
+    },
+    {
+      "id": "sf-4",
+      "move": "stand_near_whiff_hp",
+      "knownPoseFrames": 23,
+      "frames": 23,
+      "table": "0x19de06"
+    },
+    {
+      "id": "sf-4",
+      "move": "crouch_whiff_hp",
+      "knownPoseFrames": 25,
+      "frames": 25,
+      "table": "0x19de06"
+    },
+    {
+      "id": "sf-4",
+      "move": "air_vertical_hp",
+      "knownPoseFrames": 20,
+      "frames": 20,
+      "table": "0x19de06"
+    },
+    {
+      "id": "sf-4",
+      "move": "air_directional_hp",
+      "knownPoseFrames": 19,
+      "frames": 19,
+      "table": "0x19de06"
+    },
+    {
+      "id": "sf-4",
+      "move": "stand_far_lk",
+      "knownPoseFrames": 12,
+      "frames": 12,
+      "table": "0x19de06"
+    },
+    {
+      "id": "sf-4",
+      "move": "stand_near_whiff_lk",
+      "knownPoseFrames": 10,
+      "frames": 10,
+      "table": "0x19de06"
+    },
+    {
+      "id": "sf-4",
+      "move": "crouch_whiff_lk",
+      "knownPoseFrames": 11,
+      "frames": 11,
+      "table": "0x19de06"
+    },
+    {
+      "id": "sf-4",
+      "move": "air_vertical_lk",
+      "knownPoseFrames": 20,
+      "frames": 20,
+      "table": "0x19de06"
+    },
+    {
+      "id": "sf-4",
+      "move": "air_directional_lk",
+      "knownPoseFrames": 29,
+      "frames": 29,
+      "table": "0x19de06"
+    },
+    {
+      "id": "sf-4",
+      "move": "stand_far_mk",
+      "knownPoseFrames": 16,
+      "frames": 16,
+      "table": "0x19de06"
+    },
+    {
+      "id": "sf-4",
+      "move": "stand_near_whiff_mk",
+      "knownPoseFrames": 16,
+      "frames": 16,
+      "table": "0x19de06"
+    },
+    {
+      "id": "sf-4",
+      "move": "crouch_whiff_mk",
+      "knownPoseFrames": 15,
+      "frames": 15,
+      "table": "0x19de06"
+    },
+    {
+      "id": "sf-4",
+      "move": "air_vertical_mk",
+      "knownPoseFrames": 20,
+      "frames": 20,
+      "table": "0x19de06"
+    },
+    {
+      "id": "sf-4",
+      "move": "air_directional_mk",
+      "knownPoseFrames": 19,
+      "frames": 19,
+      "table": "0x19de06"
+    },
+    {
+      "id": "sf-4",
+      "move": "stand_far_hk",
+      "knownPoseFrames": 30,
+      "frames": 30,
+      "table": "0x19de06"
+    },
+    {
+      "id": "sf-4",
+      "move": "stand_near_whiff_hk",
+      "knownPoseFrames": 23,
+      "frames": 23,
+      "table": "0x19de06"
+    },
+    {
+      "id": "sf-4",
+      "move": "crouch_whiff_hk",
+      "knownPoseFrames": 41,
+      "frames": 41,
+      "table": "0x19de06"
+    },
+    {
+      "id": "sf-4",
+      "move": "air_vertical_hk",
+      "knownPoseFrames": 20,
+      "frames": 20,
+      "table": "0x19de06"
+    },
+    {
+      "id": "sf-4",
+      "move": "air_directional_hk",
+      "knownPoseFrames": 19,
+      "frames": 19,
+      "table": "0x19de06"
+    },
+    {
+      "id": "sf-5",
+      "move": "stand_far_lp",
+      "knownPoseFrames": 11,
+      "frames": 11,
+      "table": "0x19e6e4"
+    },
+    {
+      "id": "sf-5",
+      "move": "stand_near_whiff_lp",
+      "knownPoseFrames": 12,
+      "frames": 12,
+      "table": "0x19e6e4"
+    },
+    {
+      "id": "sf-5",
+      "move": "crouch_whiff_lp",
+      "knownPoseFrames": 10,
+      "frames": 10,
+      "table": "0x19e6e4"
+    },
+    {
+      "id": "sf-5",
+      "move": "air_vertical_lp",
+      "knownPoseFrames": 21,
+      "frames": 21,
+      "table": "0x19e6e4"
+    },
+    {
+      "id": "sf-5",
+      "move": "air_directional_lp",
+      "knownPoseFrames": 29,
+      "frames": 29,
+      "table": "0x19e6e4"
+    },
+    {
+      "id": "sf-5",
+      "move": "stand_far_mp",
+      "knownPoseFrames": 13,
+      "frames": 13,
+      "table": "0x19e6e4"
+    },
+    {
+      "id": "sf-5",
+      "move": "stand_near_whiff_mp",
+      "knownPoseFrames": 12,
+      "frames": 12,
+      "table": "0x19e6e4"
+    },
+    {
+      "id": "sf-5",
+      "move": "crouch_whiff_mp",
+      "knownPoseFrames": 15,
+      "frames": 15,
+      "table": "0x19e6e4"
+    },
+    {
+      "id": "sf-5",
+      "move": "air_vertical_mp",
+      "knownPoseFrames": 21,
+      "frames": 21,
+      "table": "0x19e6e4"
+    },
+    {
+      "id": "sf-5",
+      "move": "air_directional_mp",
+      "knownPoseFrames": 19,
+      "frames": 19,
+      "table": "0x19e6e4"
+    },
+    {
+      "id": "sf-5",
+      "move": "stand_far_hp",
+      "knownPoseFrames": 17,
+      "frames": 17,
+      "table": "0x19e6e4"
+    },
+    {
+      "id": "sf-5",
+      "move": "stand_near_whiff_hp",
+      "knownPoseFrames": 20,
+      "frames": 20,
+      "table": "0x19e6e4"
+    },
+    {
+      "id": "sf-5",
+      "move": "crouch_whiff_hp",
+      "knownPoseFrames": 17,
+      "frames": 17,
+      "table": "0x19e6e4"
+    },
+    {
+      "id": "sf-5",
+      "move": "air_vertical_hp",
+      "knownPoseFrames": 21,
+      "frames": 21,
+      "table": "0x19e6e4"
+    },
+    {
+      "id": "sf-5",
+      "move": "air_directional_hp",
+      "knownPoseFrames": 20,
+      "frames": 20,
+      "table": "0x19e6e4"
+    },
+    {
+      "id": "sf-5",
+      "move": "stand_far_lk",
+      "knownPoseFrames": 19,
+      "frames": 19,
+      "table": "0x19e6e4"
+    },
+    {
+      "id": "sf-5",
+      "move": "stand_near_whiff_lk",
+      "knownPoseFrames": 13,
+      "frames": 13,
+      "table": "0x19e6e4"
+    },
+    {
+      "id": "sf-5",
+      "move": "crouch_whiff_lk",
+      "knownPoseFrames": 11,
+      "frames": 11,
+      "table": "0x19e6e4"
+    },
+    {
+      "id": "sf-5",
+      "move": "air_vertical_lk",
+      "knownPoseFrames": 21,
+      "frames": 21,
+      "table": "0x19e6e4"
+    },
+    {
+      "id": "sf-5",
+      "move": "air_directional_lk",
+      "knownPoseFrames": 29,
+      "frames": 29,
+      "table": "0x19e6e4"
+    },
+    {
+      "id": "sf-5",
+      "move": "stand_far_mk",
+      "knownPoseFrames": 16,
+      "frames": 16,
+      "table": "0x19e6e4"
+    },
+    {
+      "id": "sf-5",
+      "move": "stand_near_whiff_mk",
+      "knownPoseFrames": 14,
+      "frames": 14,
+      "table": "0x19e6e4"
+    },
+    {
+      "id": "sf-5",
+      "move": "crouch_whiff_mk",
+      "knownPoseFrames": 17,
+      "frames": 17,
+      "table": "0x19e6e4"
+    },
+    {
+      "id": "sf-5",
+      "move": "air_vertical_mk",
+      "knownPoseFrames": 21,
+      "frames": 21,
+      "table": "0x19e6e4"
+    },
+    {
+      "id": "sf-5",
+      "move": "air_directional_mk",
+      "knownPoseFrames": 19,
+      "frames": 19,
+      "table": "0x19e6e4"
+    },
+    {
+      "id": "sf-5",
+      "move": "stand_far_hk",
+      "knownPoseFrames": 19,
+      "frames": 19,
+      "table": "0x19e6e4"
+    },
+    {
+      "id": "sf-5",
+      "move": "stand_near_whiff_hk",
+      "knownPoseFrames": 24,
+      "frames": 24,
+      "table": "0x19e6e4"
+    },
+    {
+      "id": "sf-5",
+      "move": "crouch_whiff_hk",
+      "knownPoseFrames": 23,
+      "frames": 23,
+      "table": "0x19e6e4"
+    },
+    {
+      "id": "sf-5",
+      "move": "air_vertical_hk",
+      "knownPoseFrames": 21,
+      "frames": 21,
+      "table": "0x19e6e4"
+    },
+    {
+      "id": "sf-5",
+      "move": "air_directional_hk",
+      "knownPoseFrames": 20,
+      "frames": 20,
+      "table": "0x19e6e4"
+    },
+    {
+      "id": "sf-6",
+      "move": "stand_far_lp",
+      "knownPoseFrames": 12,
+      "frames": 12,
+      "table": "0x19c76e"
+    },
+    {
+      "id": "sf-6",
+      "move": "stand_near_whiff_lp",
+      "knownPoseFrames": 11,
+      "frames": 11,
+      "table": "0x19c76e"
+    },
+    {
+      "id": "sf-6",
+      "move": "crouch_whiff_lp",
+      "knownPoseFrames": 10,
+      "frames": 10,
+      "table": "0x19c76e"
+    },
+    {
+      "id": "sf-6",
+      "move": "air_vertical_lp",
+      "knownPoseFrames": 23,
+      "frames": 23,
+      "table": "0x19c76e"
+    },
+    {
+      "id": "sf-6",
+      "move": "air_directional_lp",
+      "knownPoseFrames": 33,
+      "frames": 33,
+      "table": "0x19c76e"
+    },
+    {
+      "id": "sf-6",
+      "move": "stand_far_mp",
+      "knownPoseFrames": 15,
+      "frames": 15,
+      "table": "0x19c76e"
+    },
+    {
+      "id": "sf-6",
+      "move": "stand_near_whiff_mp",
+      "knownPoseFrames": 14,
+      "frames": 14,
+      "table": "0x19c76e"
+    },
+    {
+      "id": "sf-6",
+      "move": "crouch_whiff_mp",
+      "knownPoseFrames": 14,
+      "frames": 14,
+      "table": "0x19c76e"
+    },
+    {
+      "id": "sf-6",
+      "move": "air_vertical_mp",
+      "knownPoseFrames": 24,
+      "frames": 24,
+      "table": "0x19c76e"
+    },
+    {
+      "id": "sf-6",
+      "move": "air_directional_mp",
+      "knownPoseFrames": 35,
+      "frames": 35,
+      "table": "0x19c76e"
+    },
+    {
+      "id": "sf-6",
+      "move": "stand_far_hp",
+      "knownPoseFrames": 24,
+      "frames": 24,
+      "table": "0x19c76e"
+    },
+    {
+      "id": "sf-6",
+      "move": "stand_near_whiff_hp",
+      "knownPoseFrames": 23,
+      "frames": 23,
+      "table": "0x19c76e"
+    },
+    {
+      "id": "sf-6",
+      "move": "crouch_whiff_hp",
+      "knownPoseFrames": 23,
+      "frames": 23,
+      "table": "0x19c76e"
+    },
+    {
+      "id": "sf-6",
+      "move": "air_vertical_hp",
+      "knownPoseFrames": 24,
+      "frames": 24,
+      "table": "0x19c76e"
+    },
+    {
+      "id": "sf-6",
+      "move": "air_directional_hp",
+      "knownPoseFrames": 33,
+      "frames": 33,
+      "table": "0x19c76e"
+    },
+    {
+      "id": "sf-6",
+      "move": "stand_far_lk",
+      "knownPoseFrames": 12,
+      "frames": 12,
+      "table": "0x19c76e"
+    },
+    {
+      "id": "sf-6",
+      "move": "stand_near_whiff_lk",
+      "knownPoseFrames": 11,
+      "frames": 11,
+      "table": "0x19c76e"
+    },
+    {
+      "id": "sf-6",
+      "move": "crouch_whiff_lk",
+      "knownPoseFrames": 10,
+      "frames": 10,
+      "table": "0x19c76e"
+    },
+    {
+      "id": "sf-6",
+      "move": "air_vertical_lk",
+      "knownPoseFrames": 23,
+      "frames": 23,
+      "table": "0x19c76e"
+    },
+    {
+      "id": "sf-6",
+      "move": "air_directional_lk",
+      "knownPoseFrames": 33,
+      "frames": 33,
+      "table": "0x19c76e"
+    },
+    {
+      "id": "sf-6",
+      "move": "stand_far_mk",
+      "knownPoseFrames": 15,
+      "frames": 15,
+      "table": "0x19c76e"
+    },
+    {
+      "id": "sf-6",
+      "move": "stand_near_whiff_mk",
+      "knownPoseFrames": 13,
+      "frames": 13,
+      "table": "0x19c76e"
+    },
+    {
+      "id": "sf-6",
+      "move": "crouch_whiff_mk",
+      "knownPoseFrames": 15,
+      "frames": 15,
+      "table": "0x19c76e"
+    },
+    {
+      "id": "sf-6",
+      "move": "air_vertical_mk",
+      "knownPoseFrames": 23,
+      "frames": 23,
+      "table": "0x19c76e"
+    },
+    {
+      "id": "sf-6",
+      "move": "air_directional_mk",
+      "knownPoseFrames": 34,
+      "frames": 34,
+      "table": "0x19c76e"
+    },
+    {
+      "id": "sf-6",
+      "move": "stand_far_hk",
+      "knownPoseFrames": 24,
+      "frames": 24,
+      "table": "0x19c76e"
+    },
+    {
+      "id": "sf-6",
+      "move": "stand_near_whiff_hk",
+      "knownPoseFrames": 24,
+      "frames": 24,
+      "table": "0x19c76e"
+    },
+    {
+      "id": "sf-6",
+      "move": "crouch_whiff_hk",
+      "knownPoseFrames": 28,
+      "frames": 28,
+      "table": "0x19c76e"
+    },
+    {
+      "id": "sf-6",
+      "move": "air_vertical_hk",
+      "knownPoseFrames": 22,
+      "frames": 22,
+      "table": "0x19c76e"
+    },
+    {
+      "id": "sf-6",
+      "move": "air_directional_hk",
+      "knownPoseFrames": 33,
+      "frames": 33,
+      "table": "0x19c76e"
+    },
+    {
+      "id": "sf-7",
+      "move": "stand_far_lp",
+      "knownPoseFrames": 12,
+      "frames": 12,
+      "table": "0x19c274"
+    },
+    {
+      "id": "sf-7",
+      "move": "stand_near_whiff_lp",
+      "knownPoseFrames": 11,
+      "frames": 11,
+      "table": "0x19c274"
+    },
+    {
+      "id": "sf-7",
+      "move": "crouch_whiff_lp",
+      "knownPoseFrames": 11,
+      "frames": 11,
+      "table": "0x19c274"
+    },
+    {
+      "id": "sf-7",
+      "move": "air_vertical_lp",
+      "knownPoseFrames": 23,
+      "frames": 23,
+      "table": "0x19c274"
+    },
+    {
+      "id": "sf-7",
+      "move": "air_directional_lp",
+      "knownPoseFrames": 33,
+      "frames": 33,
+      "table": "0x19c274"
+    },
+    {
+      "id": "sf-7",
+      "move": "stand_far_mp",
+      "knownPoseFrames": 17,
+      "frames": 17,
+      "table": "0x19c274"
+    },
+    {
+      "id": "sf-7",
+      "move": "stand_near_whiff_mp",
+      "knownPoseFrames": 15,
+      "frames": 15,
+      "table": "0x19c274"
+    },
+    {
+      "id": "sf-7",
+      "move": "crouch_whiff_mp",
+      "knownPoseFrames": 13,
+      "frames": 13,
+      "table": "0x19c274"
+    },
+    {
+      "id": "sf-7",
+      "move": "air_vertical_mp",
+      "knownPoseFrames": 23,
+      "frames": 23,
+      "table": "0x19c274"
+    },
+    {
+      "id": "sf-7",
+      "move": "air_directional_mp",
+      "knownPoseFrames": 21,
+      "frames": 21,
+      "table": "0x19c274"
+    },
+    {
+      "id": "sf-7",
+      "move": "stand_far_hp",
+      "knownPoseFrames": 31,
+      "frames": 31,
+      "table": "0x19c274"
+    },
+    {
+      "id": "sf-7",
+      "move": "stand_near_whiff_hp",
+      "knownPoseFrames": 19,
+      "frames": 19,
+      "table": "0x19c274"
+    },
+    {
+      "id": "sf-7",
+      "move": "crouch_whiff_hp",
+      "knownPoseFrames": 21,
+      "frames": 21,
+      "table": "0x19c274"
+    },
+    {
+      "id": "sf-7",
+      "move": "air_vertical_hp",
+      "knownPoseFrames": 23,
+      "frames": 23,
+      "table": "0x19c274"
+    },
+    {
+      "id": "sf-7",
+      "move": "air_directional_hp",
+      "knownPoseFrames": 22,
+      "frames": 22,
+      "table": "0x19c274"
+    },
+    {
+      "id": "sf-7",
+      "move": "stand_far_lk",
+      "knownPoseFrames": 14,
+      "frames": 14,
+      "table": "0x19c274"
+    },
+    {
+      "id": "sf-7",
+      "move": "stand_near_whiff_lk",
+      "knownPoseFrames": 13,
+      "frames": 13,
+      "table": "0x19c274"
+    },
+    {
+      "id": "sf-7",
+      "move": "crouch_whiff_lk",
+      "knownPoseFrames": 12,
+      "frames": 12,
+      "table": "0x19c274"
+    },
+    {
+      "id": "sf-7",
+      "move": "air_vertical_lk",
+      "knownPoseFrames": 23,
+      "frames": 23,
+      "table": "0x19c274"
+    },
+    {
+      "id": "sf-7",
+      "move": "air_directional_lk",
+      "knownPoseFrames": 33,
+      "frames": 33,
+      "table": "0x19c274"
+    },
+    {
+      "id": "sf-7",
+      "move": "stand_far_mk",
+      "knownPoseFrames": 18,
+      "frames": 18,
+      "table": "0x19c274"
+    },
+    {
+      "id": "sf-7",
+      "move": "stand_near_whiff_mk",
+      "knownPoseFrames": 17,
+      "frames": 17,
+      "table": "0x19c274"
+    },
+    {
+      "id": "sf-7",
+      "move": "crouch_whiff_mk",
+      "knownPoseFrames": 14,
+      "frames": 14,
+      "table": "0x19c274"
+    },
+    {
+      "id": "sf-7",
+      "move": "air_vertical_mk",
+      "knownPoseFrames": 22,
+      "frames": 22,
+      "table": "0x19c274"
+    },
+    {
+      "id": "sf-7",
+      "move": "air_directional_mk",
+      "knownPoseFrames": 34,
+      "frames": 34,
+      "table": "0x19c274"
+    },
+    {
+      "id": "sf-7",
+      "move": "stand_far_hk",
+      "knownPoseFrames": 27,
+      "frames": 27,
+      "table": "0x19c274"
+    },
+    {
+      "id": "sf-7",
+      "move": "stand_near_whiff_hk",
+      "knownPoseFrames": 27,
+      "frames": 27,
+      "table": "0x19c274"
+    },
+    {
+      "id": "sf-7",
+      "move": "crouch_whiff_hk",
+      "knownPoseFrames": 24,
+      "frames": 24,
+      "table": "0x19c274"
+    },
+    {
+      "id": "sf-7",
+      "move": "air_vertical_hk",
+      "knownPoseFrames": 22,
+      "frames": 22,
+      "table": "0x19c274"
+    },
+    {
+      "id": "sf-7",
+      "move": "air_directional_hk",
+      "knownPoseFrames": 33,
+      "frames": 33,
+      "table": "0x19c274"
+    },
+    {
+      "id": "sf-8",
+      "move": "stand_far_lp",
+      "knownPoseFrames": 11,
+      "frames": 11,
+      "table": "0x19a1c2"
+    },
+    {
+      "id": "sf-8",
+      "move": "stand_near_whiff_lp",
+      "knownPoseFrames": 11,
+      "frames": 11,
+      "table": "0x19a1c2"
+    },
+    {
+      "id": "sf-8",
+      "move": "crouch_whiff_lp",
+      "knownPoseFrames": 11,
+      "frames": 11,
+      "table": "0x19a1c2"
+    },
+    {
+      "id": "sf-8",
+      "move": "air_vertical_lp",
+      "knownPoseFrames": 23,
+      "frames": 23,
+      "table": "0x19a1c2"
+    },
+    {
+      "id": "sf-8",
+      "move": "air_directional_lp",
+      "knownPoseFrames": 34,
+      "frames": 34,
+      "table": "0x19a1c2"
+    },
+    {
+      "id": "sf-8",
+      "move": "stand_far_mp",
+      "knownPoseFrames": 13,
+      "frames": 13,
+      "table": "0x19a1c2"
+    },
+    {
+      "id": "sf-8",
+      "move": "stand_near_whiff_mp",
+      "knownPoseFrames": 19,
+      "frames": 19,
+      "table": "0x19a1c2"
+    },
+    {
+      "id": "sf-8",
+      "move": "crouch_whiff_mp",
+      "knownPoseFrames": 13,
+      "frames": 13,
+      "table": "0x19a1c2"
+    },
+    {
+      "id": "sf-8",
+      "move": "air_vertical_mp",
+      "knownPoseFrames": 23,
+      "frames": 23,
+      "table": "0x19a1c2"
+    },
+    {
+      "id": "sf-8",
+      "move": "air_directional_mp",
+      "knownPoseFrames": 23,
+      "frames": 23,
+      "table": "0x19a1c2"
+    },
+    {
+      "id": "sf-8",
+      "move": "stand_far_hp",
+      "knownPoseFrames": 29,
+      "frames": 29,
+      "table": "0x19a1c2"
+    },
+    {
+      "id": "sf-8",
+      "move": "stand_near_whiff_hp",
+      "knownPoseFrames": 29,
+      "frames": 29,
+      "table": "0x19a1c2"
+    },
+    {
+      "id": "sf-8",
+      "move": "crouch_whiff_hp",
+      "knownPoseFrames": 31,
+      "frames": 31,
+      "table": "0x19a1c2"
+    },
+    {
+      "id": "sf-8",
+      "move": "air_vertical_hp",
+      "knownPoseFrames": 23,
+      "frames": 23,
+      "table": "0x19a1c2"
+    },
+    {
+      "id": "sf-8",
+      "move": "air_directional_hp",
+      "knownPoseFrames": 23,
+      "frames": 23,
+      "table": "0x19a1c2"
+    },
+    {
+      "id": "sf-8",
+      "move": "stand_far_lk",
+      "knownPoseFrames": 16,
+      "frames": 16,
+      "table": "0x19a1c2"
+    },
+    {
+      "id": "sf-8",
+      "move": "stand_near_whiff_lk",
+      "knownPoseFrames": 14,
+      "frames": 14,
+      "table": "0x19a1c2"
+    },
+    {
+      "id": "sf-8",
+      "move": "crouch_whiff_lk",
+      "knownPoseFrames": 12,
+      "frames": 12,
+      "table": "0x19a1c2"
+    },
+    {
+      "id": "sf-8",
+      "move": "air_vertical_lk",
+      "knownPoseFrames": 23,
+      "frames": 23,
+      "table": "0x19a1c2"
+    },
+    {
+      "id": "sf-8",
+      "move": "air_directional_lk",
+      "knownPoseFrames": 34,
+      "frames": 34,
+      "table": "0x19a1c2"
+    },
+    {
+      "id": "sf-8",
+      "move": "stand_far_mk",
+      "knownPoseFrames": 19,
+      "frames": 19,
+      "table": "0x19a1c2"
+    },
+    {
+      "id": "sf-8",
+      "move": "stand_near_whiff_mk",
+      "knownPoseFrames": 22,
+      "frames": 22,
+      "table": "0x19a1c2"
+    },
+    {
+      "id": "sf-8",
+      "move": "crouch_whiff_mk",
+      "knownPoseFrames": 16,
+      "frames": 16,
+      "table": "0x19a1c2"
+    },
+    {
+      "id": "sf-8",
+      "move": "air_vertical_mk",
+      "knownPoseFrames": 23,
+      "frames": 23,
+      "table": "0x19a1c2"
+    },
+    {
+      "id": "sf-8",
+      "move": "air_directional_mk",
+      "knownPoseFrames": 22,
+      "frames": 22,
+      "table": "0x19a1c2"
+    },
+    {
+      "id": "sf-8",
+      "move": "stand_far_hk",
+      "knownPoseFrames": 29,
+      "frames": 29,
+      "table": "0x19a1c2"
+    },
+    {
+      "id": "sf-8",
+      "move": "stand_near_whiff_hk",
+      "knownPoseFrames": 28,
+      "frames": 28,
+      "table": "0x19a1c2"
+    },
+    {
+      "id": "sf-8",
+      "move": "crouch_whiff_hk",
+      "knownPoseFrames": 29,
+      "frames": 29,
+      "table": "0x19a1c2"
+    },
+    {
+      "id": "sf-8",
+      "move": "air_vertical_hk",
+      "knownPoseFrames": 24,
+      "frames": 24,
+      "table": "0x19a1c2"
+    },
+    {
+      "id": "sf-8",
+      "move": "air_directional_hk",
+      "knownPoseFrames": 23,
+      "frames": 23,
+      "table": "0x19a1c2"
+    },
+    {
+      "id": "sf-9",
+      "move": "stand_far_lp",
+      "knownPoseFrames": 12,
+      "frames": 12,
+      "table": "0x19a8d0"
+    },
+    {
+      "id": "sf-9",
+      "move": "stand_near_whiff_lp",
+      "knownPoseFrames": 11,
+      "frames": 11,
+      "table": "0x19a8d0"
+    },
+    {
+      "id": "sf-9",
+      "move": "crouch_whiff_lp",
+      "knownPoseFrames": 12,
+      "frames": 12,
+      "table": "0x19a8d0"
+    },
+    {
+      "id": "sf-9",
+      "move": "air_vertical_lp",
+      "knownPoseFrames": 24,
+      "frames": 24,
+      "table": "0x19a8d0"
+    },
+    {
+      "id": "sf-9",
+      "move": "air_directional_lp",
+      "knownPoseFrames": 35,
+      "frames": 35,
+      "table": "0x19a8d0"
+    },
+    {
+      "id": "sf-9",
+      "move": "stand_far_mp",
+      "knownPoseFrames": 12,
+      "frames": 12,
+      "table": "0x19a8d0"
+    },
+    {
+      "id": "sf-9",
+      "move": "stand_near_whiff_mp",
+      "knownPoseFrames": 12,
+      "frames": 12,
+      "table": "0x19a8d0"
+    },
+    {
+      "id": "sf-9",
+      "move": "crouch_whiff_mp",
+      "knownPoseFrames": 13,
+      "frames": 13,
+      "table": "0x19a8d0"
+    },
+    {
+      "id": "sf-9",
+      "move": "air_vertical_mp",
+      "knownPoseFrames": 24,
+      "frames": 24,
+      "table": "0x19a8d0"
+    },
+    {
+      "id": "sf-9",
+      "move": "air_directional_mp",
+      "knownPoseFrames": 24,
+      "frames": 24,
+      "table": "0x19a8d0"
+    },
+    {
+      "id": "sf-9",
+      "move": "stand_far_hp",
+      "knownPoseFrames": 25,
+      "frames": 25,
+      "table": "0x19a8d0"
+    },
+    {
+      "id": "sf-9",
+      "move": "stand_near_whiff_hp",
+      "knownPoseFrames": 28,
+      "frames": 28,
+      "table": "0x19a8d0"
+    },
+    {
+      "id": "sf-9",
+      "move": "crouch_whiff_hp",
+      "knownPoseFrames": 26,
+      "frames": 26,
+      "table": "0x19a8d0"
+    },
+    {
+      "id": "sf-9",
+      "move": "air_vertical_hp",
+      "knownPoseFrames": 24,
+      "frames": 24,
+      "table": "0x19a8d0"
+    },
+    {
+      "id": "sf-9",
+      "move": "air_directional_hp",
+      "knownPoseFrames": 24,
+      "frames": 24,
+      "table": "0x19a8d0"
+    },
+    {
+      "id": "sf-9",
+      "move": "stand_far_lk",
+      "knownPoseFrames": 15,
+      "frames": 15,
+      "table": "0x19a8d0"
+    },
+    {
+      "id": "sf-9",
+      "move": "stand_near_whiff_lk",
+      "knownPoseFrames": 12,
+      "frames": 12,
+      "table": "0x19a8d0"
+    },
+    {
+      "id": "sf-9",
+      "move": "crouch_whiff_lk",
+      "knownPoseFrames": 13,
+      "frames": 13,
+      "table": "0x19a8d0"
+    },
+    {
+      "id": "sf-9",
+      "move": "air_vertical_lk",
+      "knownPoseFrames": 24,
+      "frames": 24,
+      "table": "0x19a8d0"
+    },
+    {
+      "id": "sf-9",
+      "move": "air_directional_lk",
+      "knownPoseFrames": 35,
+      "frames": 35,
+      "table": "0x19a8d0"
+    },
+    {
+      "id": "sf-9",
+      "move": "stand_far_mk",
+      "knownPoseFrames": 18,
+      "frames": 18,
+      "table": "0x19a8d0"
+    },
+    {
+      "id": "sf-9",
+      "move": "stand_near_whiff_mk",
+      "knownPoseFrames": 18,
+      "frames": 18,
+      "table": "0x19a8d0"
+    },
+    {
+      "id": "sf-9",
+      "move": "crouch_whiff_mk",
+      "knownPoseFrames": 13,
+      "frames": 13,
+      "table": "0x19a8d0"
+    },
+    {
+      "id": "sf-9",
+      "move": "air_vertical_mk",
+      "knownPoseFrames": 24,
+      "frames": 24,
+      "table": "0x19a8d0"
+    },
+    {
+      "id": "sf-9",
+      "move": "air_directional_mk",
+      "knownPoseFrames": 35,
+      "frames": 35,
+      "table": "0x19a8d0"
+    },
+    {
+      "id": "sf-9",
+      "move": "stand_far_hk",
+      "knownPoseFrames": 27,
+      "frames": 27,
+      "table": "0x19a8d0"
+    },
+    {
+      "id": "sf-9",
+      "move": "stand_near_whiff_hk",
+      "knownPoseFrames": 30,
+      "frames": 30,
+      "table": "0x19a8d0"
+    },
+    {
+      "id": "sf-9",
+      "move": "crouch_whiff_hk",
+      "knownPoseFrames": 27,
+      "frames": 27,
+      "table": "0x19a8d0"
+    },
+    {
+      "id": "sf-9",
+      "move": "air_vertical_hk",
+      "knownPoseFrames": 25,
+      "frames": 25,
+      "table": "0x19a8d0"
+    },
+    {
+      "id": "sf-9",
+      "move": "air_directional_hk",
+      "knownPoseFrames": 24,
+      "frames": 24,
+      "table": "0x19a8d0"
+    },
+    {
+      "id": "sf-10",
+      "move": "stand_far_lp",
+      "knownPoseFrames": 11,
+      "frames": 11,
+      "table": "0x19b1a6"
+    },
+    {
+      "id": "sf-10",
+      "move": "stand_near_whiff_lp",
+      "knownPoseFrames": 20,
+      "frames": 20,
+      "table": "0x19b1a6"
+    },
+    {
+      "id": "sf-10",
+      "move": "crouch_whiff_lp",
+      "knownPoseFrames": 8,
+      "frames": 8,
+      "table": "0x19b1a6"
+    },
+    {
+      "id": "sf-10",
+      "move": "air_vertical_lp",
+      "knownPoseFrames": 22,
+      "frames": 22,
+      "table": "0x19b1a6"
+    },
+    {
+      "id": "sf-10",
+      "move": "air_directional_lp",
+      "knownPoseFrames": 21,
+      "frames": 21,
+      "table": "0x19b1a6"
+    },
+    {
+      "id": "sf-10",
+      "move": "stand_far_mp",
+      "knownPoseFrames": 12,
+      "frames": 12,
+      "table": "0x19b1a6"
+    },
+    {
+      "id": "sf-10",
+      "move": "stand_near_whiff_mp",
+      "knownPoseFrames": 12,
+      "frames": 12,
+      "table": "0x19b1a6"
+    },
+    {
+      "id": "sf-10",
+      "move": "crouch_whiff_mp",
+      "knownPoseFrames": 21,
+      "frames": 21,
+      "table": "0x19b1a6"
+    },
+    {
+      "id": "sf-10",
+      "move": "air_vertical_mp",
+      "knownPoseFrames": 22,
+      "frames": 22,
+      "table": "0x19b1a6"
+    },
+    {
+      "id": "sf-10",
+      "move": "air_directional_mp",
+      "knownPoseFrames": 21,
+      "frames": 21,
+      "table": "0x19b1a6"
+    },
+    {
+      "id": "sf-10",
+      "move": "stand_far_hp",
+      "knownPoseFrames": 34,
+      "frames": 34,
+      "table": "0x19b1a6"
+    },
+    {
+      "id": "sf-10",
+      "move": "stand_near_whiff_hp",
+      "knownPoseFrames": 34,
+      "frames": 34,
+      "table": "0x19b1a6"
+    },
+    {
+      "id": "sf-10",
+      "move": "crouch_whiff_hp",
+      "knownPoseFrames": 31,
+      "frames": 31,
+      "table": "0x19b1a6"
+    },
+    {
+      "id": "sf-10",
+      "move": "air_vertical_hp",
+      "knownPoseFrames": 22,
+      "frames": 22,
+      "table": "0x19b1a6"
+    },
+    {
+      "id": "sf-10",
+      "move": "air_directional_hp",
+      "knownPoseFrames": 32,
+      "frames": 32,
+      "table": "0x19b1a6"
+    },
+    {
+      "id": "sf-10",
+      "move": "stand_far_lk",
+      "knownPoseFrames": 9,
+      "frames": 9,
+      "table": "0x19b1a6"
+    },
+    {
+      "id": "sf-10",
+      "move": "stand_near_whiff_lk",
+      "knownPoseFrames": 18,
+      "frames": 18,
+      "table": "0x19b1a6"
+    },
+    {
+      "id": "sf-10",
+      "move": "crouch_whiff_lk",
+      "knownPoseFrames": 13,
+      "frames": 13,
+      "table": "0x19b1a6"
+    },
+    {
+      "id": "sf-10",
+      "move": "air_vertical_lk",
+      "knownPoseFrames": 23,
+      "frames": 23,
+      "table": "0x19b1a6"
+    },
+    {
+      "id": "sf-10",
+      "move": "air_directional_lk",
+      "knownPoseFrames": 33,
+      "frames": 33,
+      "table": "0x19b1a6"
+    },
+    {
+      "id": "sf-10",
+      "move": "stand_far_mk",
+      "knownPoseFrames": 17,
+      "frames": 17,
+      "table": "0x19b1a6"
+    },
+    {
+      "id": "sf-10",
+      "move": "stand_near_whiff_mk",
+      "knownPoseFrames": 18,
+      "frames": 18,
+      "table": "0x19b1a6"
+    },
+    {
+      "id": "sf-10",
+      "move": "crouch_whiff_mk",
+      "knownPoseFrames": 16,
+      "frames": 16,
+      "table": "0x19b1a6"
+    },
+    {
+      "id": "sf-10",
+      "move": "air_vertical_mk",
+      "knownPoseFrames": 23,
+      "frames": 23,
+      "table": "0x19b1a6"
+    },
+    {
+      "id": "sf-10",
+      "move": "air_directional_mk",
+      "knownPoseFrames": 33,
+      "frames": 33,
+      "table": "0x19b1a6"
+    },
+    {
+      "id": "sf-10",
+      "move": "stand_far_hk",
+      "knownPoseFrames": 20,
+      "frames": 20,
+      "table": "0x19b1a6"
+    },
+    {
+      "id": "sf-10",
+      "move": "stand_near_whiff_hk",
+      "knownPoseFrames": 43,
+      "frames": 43,
+      "table": "0x19b1a6"
+    },
+    {
+      "id": "sf-10",
+      "move": "crouch_whiff_hk",
+      "knownPoseFrames": 21,
+      "frames": 21,
+      "table": "0x19b1a6"
+    },
+    {
+      "id": "sf-10",
+      "move": "air_vertical_hk",
+      "knownPoseFrames": 23,
+      "frames": 23,
+      "table": "0x19b1a6"
+    },
+    {
+      "id": "sf-10",
+      "move": "air_directional_hk",
+      "knownPoseFrames": 32,
+      "frames": 32,
+      "table": "0x19b1a6"
+    },
+    {
+      "id": "sf-11",
+      "move": "stand_far_lp",
+      "knownPoseFrames": 15,
+      "frames": 15,
+      "table": "0x19b6e8"
+    },
+    {
+      "id": "sf-11",
+      "move": "stand_near_whiff_lp",
+      "knownPoseFrames": 14,
+      "frames": 14,
+      "table": "0x19b6e8"
+    },
+    {
+      "id": "sf-11",
+      "move": "crouch_whiff_lp",
+      "knownPoseFrames": 32,
+      "frames": 32,
+      "table": "0x19b6e8"
+    },
+    {
+      "id": "sf-11",
+      "move": "air_vertical_lp",
+      "knownPoseFrames": 37,
+      "frames": 37,
+      "table": "0x19b6e8"
+    },
+    {
+      "id": "sf-11",
+      "move": "air_directional_lp",
+      "knownPoseFrames": 37,
+      "frames": 37,
+      "table": "0x19b6e8"
+    },
+    {
+      "id": "sf-11",
+      "move": "stand_far_mp",
+      "knownPoseFrames": 34,
+      "frames": 34,
+      "table": "0x19b6e8"
+    },
+    {
+      "id": "sf-11",
+      "move": "stand_near_whiff_mp",
+      "knownPoseFrames": 22,
+      "frames": 22,
+      "table": "0x19b6e8"
+    },
+    {
+      "id": "sf-11",
+      "move": "crouch_whiff_mp",
+      "knownPoseFrames": 31,
+      "frames": 31,
+      "table": "0x19b6e8"
+    },
+    {
+      "id": "sf-11",
+      "move": "air_vertical_mp",
+      "knownPoseFrames": 37,
+      "frames": 37,
+      "table": "0x19b6e8"
+    },
+    {
+      "id": "sf-11",
+      "move": "air_directional_mp",
+      "knownPoseFrames": 36,
+      "frames": 36,
+      "table": "0x19b6e8"
+    },
+    {
+      "id": "sf-11",
+      "move": "stand_far_hp",
+      "knownPoseFrames": 42,
+      "frames": 42,
+      "table": "0x19b6e8"
+    },
+    {
+      "id": "sf-11",
+      "move": "stand_near_whiff_hp",
+      "knownPoseFrames": 29,
+      "frames": 29,
+      "table": "0x19b6e8"
+    },
+    {
+      "id": "sf-11",
+      "move": "crouch_whiff_hp",
+      "knownPoseFrames": 42,
+      "frames": 42,
+      "table": "0x19b6e8"
+    },
+    {
+      "id": "sf-11",
+      "move": "air_vertical_hp",
+      "knownPoseFrames": 36,
+      "frames": 36,
+      "table": "0x19b6e8"
+    },
+    {
+      "id": "sf-11",
+      "move": "air_directional_hp",
+      "knownPoseFrames": 37,
+      "frames": 37,
+      "table": "0x19b6e8"
+    },
+    {
+      "id": "sf-11",
+      "move": "stand_far_lk",
+      "knownPoseFrames": 15,
+      "frames": 15,
+      "table": "0x19b6e8"
+    },
+    {
+      "id": "sf-11",
+      "move": "stand_near_whiff_lk",
+      "knownPoseFrames": 14,
+      "frames": 14,
+      "table": "0x19b6e8"
+    },
+    {
+      "id": "sf-11",
+      "move": "crouch_whiff_lk",
+      "knownPoseFrames": 19,
+      "frames": 19,
+      "table": "0x19b6e8"
+    },
+    {
+      "id": "sf-11",
+      "move": "air_vertical_lk",
+      "knownPoseFrames": 37,
+      "frames": 37,
+      "table": "0x19b6e8"
+    },
+    {
+      "id": "sf-11",
+      "move": "air_directional_lk",
+      "knownPoseFrames": 37,
+      "frames": 37,
+      "table": "0x19b6e8"
+    },
+    {
+      "id": "sf-11",
+      "move": "stand_far_mk",
+      "knownPoseFrames": 31,
+      "frames": 31,
+      "table": "0x19b6e8"
+    },
+    {
+      "id": "sf-11",
+      "move": "stand_near_whiff_mk",
+      "knownPoseFrames": 19,
+      "frames": 19,
+      "table": "0x19b6e8"
+    },
+    {
+      "id": "sf-11",
+      "move": "crouch_whiff_mk",
+      "knownPoseFrames": 24,
+      "frames": 24,
+      "table": "0x19b6e8"
+    },
+    {
+      "id": "sf-11",
+      "move": "air_vertical_mk",
+      "knownPoseFrames": 37,
+      "frames": 37,
+      "table": "0x19b6e8"
+    },
+    {
+      "id": "sf-11",
+      "move": "air_directional_mk",
+      "knownPoseFrames": 37,
+      "frames": 37,
+      "table": "0x19b6e8"
+    },
+    {
+      "id": "sf-11",
+      "move": "stand_far_hk",
+      "knownPoseFrames": 42,
+      "frames": 42,
+      "table": "0x19b6e8"
+    },
+    {
+      "id": "sf-11",
+      "move": "stand_near_whiff_hk",
+      "knownPoseFrames": 29,
+      "frames": 29,
+      "table": "0x19b6e8"
+    },
+    {
+      "id": "sf-11",
+      "move": "crouch_whiff_hk",
+      "knownPoseFrames": 50,
+      "frames": 50,
+      "table": "0x19b6e8"
+    },
+    {
+      "id": "sf-11",
+      "move": "air_vertical_hk",
+      "knownPoseFrames": 36,
+      "frames": 36,
+      "table": "0x19b6e8"
+    },
+    {
+      "id": "sf-11",
+      "move": "air_directional_hk",
+      "knownPoseFrames": 36,
+      "frames": 36,
+      "table": "0x19b6e8"
+    },
+    {
+      "id": "sf-12",
+      "move": "stand_far_lp",
+      "knownPoseFrames": 11,
+      "frames": 11,
+      "table": "0x19d694"
+    },
+    {
+      "id": "sf-12",
+      "move": "stand_near_whiff_lp",
+      "knownPoseFrames": 11,
+      "frames": 11,
+      "table": "0x19d694"
+    },
+    {
+      "id": "sf-12",
+      "move": "crouch_whiff_lp",
+      "knownPoseFrames": 11,
+      "frames": 11,
+      "table": "0x19d694"
+    },
+    {
+      "id": "sf-12",
+      "move": "air_vertical_lp",
+      "knownPoseFrames": 24,
+      "frames": 24,
+      "table": "0x19d694"
+    },
+    {
+      "id": "sf-12",
+      "move": "air_directional_lp",
+      "knownPoseFrames": 35,
+      "frames": 35,
+      "table": "0x19d694"
+    },
+    {
+      "id": "sf-12",
+      "move": "stand_far_mp",
+      "knownPoseFrames": 12,
+      "frames": 12,
+      "table": "0x19d694"
+    },
+    {
+      "id": "sf-12",
+      "move": "stand_near_whiff_mp",
+      "knownPoseFrames": 12,
+      "frames": 12,
+      "table": "0x19d694"
+    },
+    {
+      "id": "sf-12",
+      "move": "crouch_whiff_mp",
+      "knownPoseFrames": 12,
+      "frames": 12,
+      "table": "0x19d694"
+    },
+    {
+      "id": "sf-12",
+      "move": "air_vertical_mp",
+      "knownPoseFrames": 24,
+      "frames": 24,
+      "table": "0x19d694"
+    },
+    {
+      "id": "sf-12",
+      "move": "air_directional_mp",
+      "knownPoseFrames": 24,
+      "frames": 24,
+      "table": "0x19d694"
+    },
+    {
+      "id": "sf-12",
+      "move": "stand_far_hp",
+      "knownPoseFrames": 16,
+      "frames": 16,
+      "table": "0x19d694"
+    },
+    {
+      "id": "sf-12",
+      "move": "stand_near_whiff_hp",
+      "knownPoseFrames": 17,
+      "frames": 17,
+      "table": "0x19d694"
+    },
+    {
+      "id": "sf-12",
+      "move": "crouch_whiff_hp",
+      "knownPoseFrames": 19,
+      "frames": 19,
+      "table": "0x19d694"
+    },
+    {
+      "id": "sf-12",
+      "move": "air_vertical_hp",
+      "knownPoseFrames": 24,
+      "frames": 24,
+      "table": "0x19d694"
+    },
+    {
+      "id": "sf-12",
+      "move": "air_directional_hp",
+      "knownPoseFrames": 24,
+      "frames": 24,
+      "table": "0x19d694"
+    },
+    {
+      "id": "sf-12",
+      "move": "stand_far_lk",
+      "knownPoseFrames": 13,
+      "frames": 13,
+      "table": "0x19d694"
+    },
+    {
+      "id": "sf-12",
+      "move": "stand_near_whiff_lk",
+      "knownPoseFrames": 12,
+      "frames": 12,
+      "table": "0x19d694"
+    },
+    {
+      "id": "sf-12",
+      "move": "crouch_whiff_lk",
+      "knownPoseFrames": 10,
+      "frames": 10,
+      "table": "0x19d694"
+    },
+    {
+      "id": "sf-12",
+      "move": "air_vertical_lk",
+      "knownPoseFrames": 24,
+      "frames": 24,
+      "table": "0x19d694"
+    },
+    {
+      "id": "sf-12",
+      "move": "air_directional_lk",
+      "knownPoseFrames": 34,
+      "frames": 34,
+      "table": "0x19d694"
+    },
+    {
+      "id": "sf-12",
+      "move": "stand_far_mk",
+      "knownPoseFrames": 18,
+      "frames": 18,
+      "table": "0x19d694"
+    },
+    {
+      "id": "sf-12",
+      "move": "stand_near_whiff_mk",
+      "knownPoseFrames": 14,
+      "frames": 14,
+      "table": "0x19d694"
+    },
+    {
+      "id": "sf-12",
+      "move": "crouch_whiff_mk",
+      "knownPoseFrames": 14,
+      "frames": 14,
+      "table": "0x19d694"
+    },
+    {
+      "id": "sf-12",
+      "move": "air_vertical_mk",
+      "knownPoseFrames": 23,
+      "frames": 23,
+      "table": "0x19d694"
+    },
+    {
+      "id": "sf-12",
+      "move": "air_directional_mk",
+      "knownPoseFrames": 23,
+      "frames": 23,
+      "table": "0x19d694"
+    },
+    {
+      "id": "sf-12",
+      "move": "stand_far_hk",
+      "knownPoseFrames": 19,
+      "frames": 19,
+      "table": "0x19d694"
+    },
+    {
+      "id": "sf-12",
+      "move": "stand_near_whiff_hk",
+      "knownPoseFrames": 24,
+      "frames": 24,
+      "table": "0x19d694"
+    },
+    {
+      "id": "sf-12",
+      "move": "crouch_whiff_hk",
+      "knownPoseFrames": 27,
+      "frames": 27,
+      "table": "0x19d694"
+    },
+    {
+      "id": "sf-12",
+      "move": "air_vertical_hk",
+      "knownPoseFrames": 23,
+      "frames": 23,
+      "table": "0x19d694"
+    },
+    {
+      "id": "sf-12",
+      "move": "air_directional_hk",
+      "knownPoseFrames": 23,
+      "frames": 23,
+      "table": "0x19d694"
+    },
+    {
+      "id": "sf-13",
+      "move": "stand_far_lp",
+      "knownPoseFrames": 11,
+      "frames": 11,
+      "table": "0x19f082"
+    },
+    {
+      "id": "sf-13",
+      "move": "stand_near_whiff_lp",
+      "knownPoseFrames": 8,
+      "frames": 8,
+      "table": "0x19f082"
+    },
+    {
+      "id": "sf-13",
+      "move": "crouch_whiff_lp",
+      "knownPoseFrames": 7,
+      "frames": 7,
+      "table": "0x19f082"
+    },
+    {
+      "id": "sf-13",
+      "move": "air_vertical_lp",
+      "knownPoseFrames": 22,
+      "frames": 22,
+      "table": "0x19f082"
+    },
+    {
+      "id": "sf-13",
+      "move": "air_directional_lp",
+      "knownPoseFrames": 32,
+      "frames": 32,
+      "table": "0x19f082"
+    },
+    {
+      "id": "sf-13",
+      "move": "stand_far_mp",
+      "knownPoseFrames": 11,
+      "frames": 11,
+      "table": "0x19f082"
+    },
+    {
+      "id": "sf-13",
+      "move": "stand_near_whiff_mp",
+      "knownPoseFrames": 11,
+      "frames": 11,
+      "table": "0x19f082"
+    },
+    {
+      "id": "sf-13",
+      "move": "crouch_whiff_mp",
+      "knownPoseFrames": 13,
+      "frames": 13,
+      "table": "0x19f082"
+    },
+    {
+      "id": "sf-13",
+      "move": "air_vertical_mp",
+      "knownPoseFrames": 22,
+      "frames": 22,
+      "table": "0x19f082"
+    },
+    {
+      "id": "sf-13",
+      "move": "air_directional_mp",
+      "knownPoseFrames": 21,
+      "frames": 21,
+      "table": "0x19f082"
+    },
+    {
+      "id": "sf-13",
+      "move": "stand_far_hp",
+      "knownPoseFrames": 19,
+      "frames": 19,
+      "table": "0x19f082"
+    },
+    {
+      "id": "sf-13",
+      "move": "stand_near_whiff_hp",
+      "knownPoseFrames": 19,
+      "frames": 19,
+      "table": "0x19f082"
+    },
+    {
+      "id": "sf-13",
+      "move": "crouch_whiff_hp",
+      "knownPoseFrames": 19,
+      "frames": 19,
+      "table": "0x19f082"
+    },
+    {
+      "id": "sf-13",
+      "move": "air_vertical_hp",
+      "knownPoseFrames": 22,
+      "frames": 22,
+      "table": "0x19f082"
+    },
+    {
+      "id": "sf-13",
+      "move": "air_directional_hp",
+      "knownPoseFrames": 32,
+      "frames": 32,
+      "table": "0x19f082"
+    },
+    {
+      "id": "sf-13",
+      "move": "stand_far_lk",
+      "knownPoseFrames": 10,
+      "frames": 10,
+      "table": "0x19f082"
+    },
+    {
+      "id": "sf-13",
+      "move": "stand_near_whiff_lk",
+      "knownPoseFrames": 8,
+      "frames": 8,
+      "table": "0x19f082"
+    },
+    {
+      "id": "sf-13",
+      "move": "crouch_whiff_lk",
+      "knownPoseFrames": 12,
+      "frames": 12,
+      "table": "0x19f082"
+    },
+    {
+      "id": "sf-13",
+      "move": "air_vertical_lk",
+      "knownPoseFrames": 22,
+      "frames": 22,
+      "table": "0x19f082"
+    },
+    {
+      "id": "sf-13",
+      "move": "air_directional_lk",
+      "knownPoseFrames": 32,
+      "frames": 32,
+      "table": "0x19f082"
+    },
+    {
+      "id": "sf-13",
+      "move": "stand_far_mk",
+      "knownPoseFrames": 20,
+      "frames": 20,
+      "table": "0x19f082"
+    },
+    {
+      "id": "sf-13",
+      "move": "stand_near_whiff_mk",
+      "knownPoseFrames": 12,
+      "frames": 12,
+      "table": "0x19f082"
+    },
+    {
+      "id": "sf-13",
+      "move": "crouch_whiff_mk",
+      "knownPoseFrames": 15,
+      "frames": 15,
+      "table": "0x19f082"
+    },
+    {
+      "id": "sf-13",
+      "move": "air_vertical_mk",
+      "knownPoseFrames": 22,
+      "frames": 22,
+      "table": "0x19f082"
+    },
+    {
+      "id": "sf-13",
+      "move": "air_directional_mk",
+      "knownPoseFrames": 32,
+      "frames": 32,
+      "table": "0x19f082"
+    },
+    {
+      "id": "sf-13",
+      "move": "stand_far_hk",
+      "knownPoseFrames": 22,
+      "frames": 22,
+      "table": "0x19f082"
+    },
+    {
+      "id": "sf-13",
+      "move": "stand_near_whiff_hk",
+      "knownPoseFrames": 19,
+      "frames": 19,
+      "table": "0x19f082"
+    },
+    {
+      "id": "sf-13",
+      "move": "crouch_whiff_hk",
+      "knownPoseFrames": 23,
+      "frames": 23,
+      "table": "0x19f082"
+    },
+    {
+      "id": "sf-13",
+      "move": "air_vertical_hk",
+      "knownPoseFrames": 22,
+      "frames": 22,
+      "table": "0x19f082"
+    },
+    {
+      "id": "sf-13",
+      "move": "air_directional_hk",
+      "knownPoseFrames": 21,
+      "frames": 21,
+      "table": "0x19f082"
+    },
+    {
+      "id": "sf-14",
+      "move": "stand_far_lp",
+      "knownPoseFrames": 12,
+      "frames": 12,
+      "table": "0x19cd08"
+    },
+    {
+      "id": "sf-14",
+      "move": "stand_near_whiff_lp",
+      "knownPoseFrames": 12,
+      "frames": 12,
+      "table": "0x19cd08"
+    },
+    {
+      "id": "sf-14",
+      "move": "crouch_whiff_lp",
+      "knownPoseFrames": 11,
+      "frames": 11,
+      "table": "0x19cd08"
+    },
+    {
+      "id": "sf-14",
+      "move": "air_vertical_lp",
+      "knownPoseFrames": 17,
+      "frames": 17,
+      "table": "0x19cd08"
+    },
+    {
+      "id": "sf-14",
+      "move": "air_directional_lp",
+      "knownPoseFrames": 17,
+      "frames": 17,
+      "table": "0x19cd08"
+    },
+    {
+      "id": "sf-14",
+      "move": "stand_far_mp",
+      "knownPoseFrames": 20,
+      "frames": 20,
+      "table": "0x19cd08"
+    },
+    {
+      "id": "sf-14",
+      "move": "stand_near_whiff_mp",
+      "knownPoseFrames": 16,
+      "frames": 16,
+      "table": "0x19cd08"
+    },
+    {
+      "id": "sf-14",
+      "move": "crouch_whiff_mp",
+      "knownPoseFrames": 15,
+      "frames": 15,
+      "table": "0x19cd08"
+    },
+    {
+      "id": "sf-14",
+      "move": "air_vertical_mp",
+      "knownPoseFrames": 17,
+      "frames": 17,
+      "table": "0x19cd08"
+    },
+    {
+      "id": "sf-14",
+      "move": "air_directional_mp",
+      "knownPoseFrames": 17,
+      "frames": 17,
+      "table": "0x19cd08"
+    },
+    {
+      "id": "sf-14",
+      "move": "stand_far_hp",
+      "knownPoseFrames": 37,
+      "frames": 37,
+      "table": "0x19cd08"
+    },
+    {
+      "id": "sf-14",
+      "move": "stand_near_whiff_hp",
+      "knownPoseFrames": 19,
+      "frames": 19,
+      "table": "0x19cd08"
+    },
+    {
+      "id": "sf-14",
+      "move": "crouch_whiff_hp",
+      "knownPoseFrames": 24,
+      "frames": 24,
+      "table": "0x19cd08"
+    },
+    {
+      "id": "sf-14",
+      "move": "air_vertical_hp",
+      "knownPoseFrames": 17,
+      "frames": 17,
+      "table": "0x19cd08"
+    },
+    {
+      "id": "sf-14",
+      "move": "air_directional_hp",
+      "knownPoseFrames": 28,
+      "frames": 28,
+      "table": "0x19cd08"
+    },
+    {
+      "id": "sf-14",
+      "move": "stand_far_lk",
+      "knownPoseFrames": 12,
+      "frames": 12,
+      "table": "0x19cd08"
+    },
+    {
+      "id": "sf-14",
+      "move": "stand_near_whiff_lk",
+      "knownPoseFrames": 12,
+      "frames": 12,
+      "table": "0x19cd08"
+    },
+    {
+      "id": "sf-14",
+      "move": "crouch_whiff_lk",
+      "knownPoseFrames": 12,
+      "frames": 12,
+      "table": "0x19cd08"
+    },
+    {
+      "id": "sf-14",
+      "move": "air_vertical_lk",
+      "knownPoseFrames": 17,
+      "frames": 17,
+      "table": "0x19cd08"
+    },
+    {
+      "id": "sf-14",
+      "move": "air_directional_lk",
+      "knownPoseFrames": 28,
+      "frames": 28,
+      "table": "0x19cd08"
+    },
+    {
+      "id": "sf-14",
+      "move": "stand_far_mk",
+      "knownPoseFrames": 19,
+      "frames": 19,
+      "table": "0x19cd08"
+    },
+    {
+      "id": "sf-14",
+      "move": "stand_near_whiff_mk",
+      "knownPoseFrames": 18,
+      "frames": 18,
+      "table": "0x19cd08"
+    },
+    {
+      "id": "sf-14",
+      "move": "crouch_whiff_mk",
+      "knownPoseFrames": 14,
+      "frames": 14,
+      "table": "0x19cd08"
+    },
+    {
+      "id": "sf-14",
+      "move": "air_vertical_mk",
+      "knownPoseFrames": 17,
+      "frames": 17,
+      "table": "0x19cd08"
+    },
+    {
+      "id": "sf-14",
+      "move": "air_directional_mk",
+      "knownPoseFrames": 17,
+      "frames": 17,
+      "table": "0x19cd08"
+    },
+    {
+      "id": "sf-14",
+      "move": "stand_far_hk",
+      "knownPoseFrames": 28,
+      "frames": 28,
+      "table": "0x19cd08"
+    },
+    {
+      "id": "sf-14",
+      "move": "stand_near_whiff_hk",
+      "knownPoseFrames": 19,
+      "frames": 19,
+      "table": "0x19cd08"
+    },
+    {
+      "id": "sf-14",
+      "move": "crouch_whiff_hk",
+      "knownPoseFrames": 42,
+      "frames": 42,
+      "table": "0x19cd08"
+    },
+    {
+      "id": "sf-14",
+      "move": "air_vertical_hk",
+      "knownPoseFrames": 17,
+      "frames": 17,
+      "table": "0x19cd08"
+    },
+    {
+      "id": "sf-14",
+      "move": "air_directional_hk",
+      "knownPoseFrames": 27,
+      "frames": 27,
+      "table": "0x19cd08"
+    },
+    {
+      "id": "sf-15",
+      "move": "stand_far_lp",
+      "knownPoseFrames": 12,
+      "frames": 12,
+      "table": "0x19bb82"
+    },
+    {
+      "id": "sf-15",
+      "move": "stand_near_whiff_lp",
+      "knownPoseFrames": 11,
+      "frames": 11,
+      "table": "0x19bb82"
+    },
+    {
+      "id": "sf-15",
+      "move": "crouch_whiff_lp",
+      "knownPoseFrames": 11,
+      "frames": 11,
+      "table": "0x19bb82"
+    },
+    {
+      "id": "sf-15",
+      "move": "air_vertical_lp",
+      "knownPoseFrames": 26,
+      "frames": 26,
+      "table": "0x19bb82"
+    },
+    {
+      "id": "sf-15",
+      "move": "air_directional_lp",
+      "knownPoseFrames": 36,
+      "frames": 36,
+      "table": "0x19bb82"
+    },
+    {
+      "id": "sf-15",
+      "move": "stand_far_mp",
+      "knownPoseFrames": 17,
+      "frames": 17,
+      "table": "0x19bb82"
+    },
+    {
+      "id": "sf-15",
+      "move": "stand_near_whiff_mp",
+      "knownPoseFrames": 17,
+      "frames": 17,
+      "table": "0x19bb82"
+    },
+    {
+      "id": "sf-15",
+      "move": "crouch_whiff_mp",
+      "knownPoseFrames": 15,
+      "frames": 15,
+      "table": "0x19bb82"
+    },
+    {
+      "id": "sf-15",
+      "move": "air_vertical_mp",
+      "knownPoseFrames": 26,
+      "frames": 26,
+      "table": "0x19bb82"
+    },
+    {
+      "id": "sf-15",
+      "move": "air_directional_mp",
+      "knownPoseFrames": 25,
+      "frames": 25,
+      "table": "0x19bb82"
+    },
+    {
+      "id": "sf-15",
+      "move": "stand_far_hp",
+      "knownPoseFrames": 28,
+      "frames": 28,
+      "table": "0x19bb82"
+    },
+    {
+      "id": "sf-15",
+      "move": "stand_near_whiff_hp",
+      "knownPoseFrames": 29,
+      "frames": 29,
+      "table": "0x19bb82"
+    },
+    {
+      "id": "sf-15",
+      "move": "crouch_whiff_hp",
+      "knownPoseFrames": 28,
+      "frames": 28,
+      "table": "0x19bb82"
+    },
+    {
+      "id": "sf-15",
+      "move": "air_vertical_hp",
+      "knownPoseFrames": 26,
+      "frames": 26,
+      "table": "0x19bb82"
+    },
+    {
+      "id": "sf-15",
+      "move": "air_directional_hp",
+      "knownPoseFrames": 25,
+      "frames": 25,
+      "table": "0x19bb82"
+    },
+    {
+      "id": "sf-15",
+      "move": "stand_far_lk",
+      "knownPoseFrames": 11,
+      "frames": 11,
+      "table": "0x19bb82"
+    },
+    {
+      "id": "sf-15",
+      "move": "stand_near_whiff_lk",
+      "knownPoseFrames": 6,
+      "frames": 6,
+      "table": "0x19bb82"
+    },
+    {
+      "id": "sf-15",
+      "move": "crouch_whiff_lk",
+      "knownPoseFrames": 13,
+      "frames": 13,
+      "table": "0x19bb82"
+    },
+    {
+      "id": "sf-15",
+      "move": "air_vertical_lk",
+      "knownPoseFrames": 25,
+      "frames": 25,
+      "table": "0x19bb82"
+    },
+    {
+      "id": "sf-15",
+      "move": "air_directional_lk",
+      "knownPoseFrames": 36,
+      "frames": 36,
+      "table": "0x19bb82"
+    },
+    {
+      "id": "sf-15",
+      "move": "stand_far_mk",
+      "knownPoseFrames": 18,
+      "frames": 18,
+      "table": "0x19bb82"
+    },
+    {
+      "id": "sf-15",
+      "move": "stand_near_whiff_mk",
+      "knownPoseFrames": 18,
+      "frames": 18,
+      "table": "0x19bb82"
+    },
+    {
+      "id": "sf-15",
+      "move": "crouch_whiff_mk",
+      "knownPoseFrames": 16,
+      "frames": 16,
+      "table": "0x19bb82"
+    },
+    {
+      "id": "sf-15",
+      "move": "air_vertical_mk",
+      "knownPoseFrames": 26,
+      "frames": 26,
+      "table": "0x19bb82"
+    },
+    {
+      "id": "sf-15",
+      "move": "air_directional_mk",
+      "knownPoseFrames": 36,
+      "frames": 36,
+      "table": "0x19bb82"
+    },
+    {
+      "id": "sf-15",
+      "move": "stand_far_hk",
+      "knownPoseFrames": 26,
+      "frames": 26,
+      "table": "0x19bb82"
+    },
+    {
+      "id": "sf-15",
+      "move": "stand_near_whiff_hk",
+      "knownPoseFrames": 26,
+      "frames": 26,
+      "table": "0x19bb82"
+    },
+    {
+      "id": "sf-15",
+      "move": "crouch_whiff_hk",
+      "knownPoseFrames": 55,
+      "frames": 55,
+      "table": "0x19bb82"
+    },
+    {
+      "id": "sf-15",
+      "move": "air_vertical_hk",
+      "knownPoseFrames": 26,
+      "frames": 26,
+      "table": "0x19bb82"
+    },
+    {
+      "id": "sf-15",
+      "move": "air_directional_hk",
+      "knownPoseFrames": 24,
+      "frames": 24,
+      "table": "0x19bb82"
+    },
+    {
+      "id": "akuma",
+      "move": "stand_far_lp",
+      "knownPoseFrames": 10,
+      "frames": 10,
+      "table": "0x19f8cc"
+    },
+    {
+      "id": "akuma",
+      "move": "stand_near_whiff_lp",
+      "knownPoseFrames": 10,
+      "frames": 10,
+      "table": "0x19f8cc"
+    },
+    {
+      "id": "akuma",
+      "move": "crouch_whiff_lp",
+      "knownPoseFrames": 11,
+      "frames": 11,
+      "table": "0x19f8cc"
+    },
+    {
+      "id": "akuma",
+      "move": "air_vertical_lp",
+      "knownPoseFrames": 20,
+      "frames": 20,
+      "table": "0x19f8cc"
+    },
+    {
+      "id": "akuma",
+      "move": "air_directional_lp",
+      "knownPoseFrames": 31,
+      "frames": 31,
+      "table": "0x19f8cc"
+    },
+    {
+      "id": "akuma",
+      "move": "stand_far_mp",
+      "knownPoseFrames": 13,
+      "frames": 13,
+      "table": "0x19f8cc"
+    },
+    {
+      "id": "akuma",
+      "move": "stand_near_whiff_mp",
+      "knownPoseFrames": 17,
+      "frames": 17,
+      "table": "0x19f8cc"
+    },
+    {
+      "id": "akuma",
+      "move": "crouch_whiff_mp",
+      "knownPoseFrames": 13,
+      "frames": 13,
+      "table": "0x19f8cc"
+    },
+    {
+      "id": "akuma",
+      "move": "air_vertical_mp",
+      "knownPoseFrames": 21,
+      "frames": 21,
+      "table": "0x19f8cc"
+    },
+    {
+      "id": "akuma",
+      "move": "air_directional_mp",
+      "knownPoseFrames": 31,
+      "frames": 31,
+      "table": "0x19f8cc"
+    },
+    {
+      "id": "akuma",
+      "move": "stand_far_hp",
+      "knownPoseFrames": 27,
+      "frames": 27,
+      "table": "0x19f8cc"
+    },
+    {
+      "id": "akuma",
+      "move": "stand_near_whiff_hp",
+      "knownPoseFrames": 27,
+      "frames": 27,
+      "table": "0x19f8cc"
+    },
+    {
+      "id": "akuma",
+      "move": "crouch_whiff_hp",
+      "knownPoseFrames": 30,
+      "frames": 30,
+      "table": "0x19f8cc"
+    },
+    {
+      "id": "akuma",
+      "move": "air_vertical_hp",
+      "knownPoseFrames": 21,
+      "frames": 21,
+      "table": "0x19f8cc"
+    },
+    {
+      "id": "akuma",
+      "move": "air_directional_hp",
+      "knownPoseFrames": 21,
+      "frames": 21,
+      "table": "0x19f8cc"
+    },
+    {
+      "id": "akuma",
+      "move": "stand_far_lk",
+      "knownPoseFrames": 15,
+      "frames": 15,
+      "table": "0x19f8cc"
+    },
+    {
+      "id": "akuma",
+      "move": "stand_near_whiff_lk",
+      "knownPoseFrames": 14,
+      "frames": 14,
+      "table": "0x19f8cc"
+    },
+    {
+      "id": "akuma",
+      "move": "crouch_whiff_lk",
+      "knownPoseFrames": 12,
+      "frames": 12,
+      "table": "0x19f8cc"
+    },
+    {
+      "id": "akuma",
+      "move": "air_vertical_lk",
+      "knownPoseFrames": 21,
+      "frames": 21,
+      "table": "0x19f8cc"
+    },
+    {
+      "id": "akuma",
+      "move": "air_directional_lk",
+      "knownPoseFrames": 31,
+      "frames": 31,
+      "table": "0x19f8cc"
+    },
+    {
+      "id": "akuma",
+      "move": "stand_far_mk",
+      "knownPoseFrames": 18,
+      "frames": 18,
+      "table": "0x19f8cc"
+    },
+    {
+      "id": "akuma",
+      "move": "stand_near_whiff_mk",
+      "knownPoseFrames": 17,
+      "frames": 17,
+      "table": "0x19f8cc"
+    },
+    {
+      "id": "akuma",
+      "move": "crouch_whiff_mk",
+      "knownPoseFrames": 16,
+      "frames": 16,
+      "table": "0x19f8cc"
+    },
+    {
+      "id": "akuma",
+      "move": "air_vertical_mk",
+      "knownPoseFrames": 21,
+      "frames": 21,
+      "table": "0x19f8cc"
+    },
+    {
+      "id": "akuma",
+      "move": "air_directional_mk",
+      "knownPoseFrames": 31,
+      "frames": 31,
+      "table": "0x19f8cc"
+    },
+    {
+      "id": "akuma",
+      "move": "stand_far_hk",
+      "knownPoseFrames": 23,
+      "frames": 23,
+      "table": "0x19f8cc"
+    },
+    {
+      "id": "akuma",
+      "move": "stand_near_whiff_hk",
+      "knownPoseFrames": 22,
+      "frames": 22,
+      "table": "0x19f8cc"
+    },
+    {
+      "id": "akuma",
+      "move": "crouch_whiff_hk",
+      "knownPoseFrames": 28,
+      "frames": 28,
+      "table": "0x19f8cc"
+    },
+    {
+      "id": "akuma",
+      "move": "air_vertical_hk",
+      "knownPoseFrames": 21,
+      "frames": 21,
+      "table": "0x19f8cc"
+    },
+    {
+      "id": "akuma",
+      "move": "air_directional_hk",
+      "knownPoseFrames": 21,
+      "frames": 21,
+      "table": "0x19f8cc"
+    }
+  ],
+  "scope": "Original attack descriptors on displayed normal poses; inclusive rectangle edges verified against original BF5AE collision routine."
+}

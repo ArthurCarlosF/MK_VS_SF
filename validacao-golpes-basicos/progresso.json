@@ -1,0 +1,76 @@
+{
+  "updatedAt": "2026-12-09T11:40:06.364658-03:00",
+  "task": "Golpes básicos dos 43 personagens",
+  "complete": false,
+  "originalFidelityValidated": false,
+  "mainPlanChanged": false,
+  "basicCheckboxesNewlyTicked": 0,
+  "mainPlanSha256": "22366a53f6f65d736fb41656132d8abc8a9e0ba5c795cb05a8a360f07b0b28cc",
+  "functional43": {
+    "characters": 43,
+    "passed": 63581,
+    "failures": 0,
+    "limit": "Full functional matrix predates the last airborne clock and whiff recovery refinements; affected changes additionally covered by native replays and focused tests below."
+  },
+  "nativeMkContacts": {
+    "passed": 1495,
+    "total": 1495,
+    "criterion": "Fresh independent native inputs on each fighter mirror. Total health loss must agree exactly in native units, first contact within one native frame. Position error is separately recorded, not certified by this first pass."
+  },
+  "nativeSfContacts": {
+    "passed": 1360,
+    "total": 1360,
+    "criterion": "Independent original input replay. Contact/no-contact and initial contact within two source frames; Turbo phase, all poses, recovery and random damage are separate evidence, not certified by this preliminary criterion."
+  },
+  "nativeSfArithmetic": {
+    "passed": 225408,
+    "realContacts": 4080,
+    "failures": 0
+  },
+  "nativeMkWhiffRecovery": {
+    "passed": 704,
+    "total": 704,
+    "failures": 0
+  },
+  "nativeBossBasics": {
+    "passed": 120,
+    "total": 120,
+    "failures": 0,
+    "aiOnlyControllerAdaptation": true
+  },
+  "nativeZangiefCrouchBite": {
+    "passed": 140,
+    "total": 140,
+    "failures": 0
+  },
+  "nativeSfForwardAirClock": {
+    "characters": 16,
+    "variants": 96,
+    "pendingBindings": 0
+  },
+  "browserSource": {
+    "status": "PASS",
+    "characters": 43
+  },
+  "browserInstallation": {
+    "status": "PASS",
+    "characters": 43
+  },
+  "multiplayer": {
+    "passed": 344,
+    "total": 344,
+    "failures": 0
+  },
+  "installation": {
+    "path": "D:\\Projetos\\Mortal Kombat vs Street Fighter\\expansao",
+    "changedFiles": 1190,
+    "backup": "D:\\Projetos\\Mortal Kombat vs Street Fighter\\backups\\golpes-basicos-20261209-113154"
+  },
+  "remaining": [
+    "Comparar integralmente as reações, o recuo, a pausa, a recuperação depois de contato e os efeitos visuais/sonoros de todos os golpes básicos, sem usar somente dano e primeiro contato como certificado.",
+    "Conferir todas as bordas das janelas ativas com entrada tardia do alvo, interrupções, cantos e transições entre estados; um primeiro contato correto não comprova a janela completa.",
+    "Repetir a matriz completa dos 43 com todos os últimos ajustes, e confrontar cada personagem com dois adversários do próprio universo e dois do outro nos aspectos ainda sem comparação visual/nativa completa.",
+    "Manter explícita a adaptação de controles humanos de chefes e Noob, que usam rotinas de IA no arcade; não tratá-los como personagens originalmente controláveis.",
+    "Marcar cada caixa de golpes básicos somente após concluir essas conferências para o personagem. As 43 caixas continuam sem novas marcações nesta rodada."
+  ]
+}

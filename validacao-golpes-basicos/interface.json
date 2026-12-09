@@ -1,0 +1,4174 @@
+{
+  "status": "PASS",
+  "root": "C:\\Users\\Pichau\\Documents\\ChatGPT\\ALL_FIGHT\\expansao-trabalho",
+  "results": [
+    {
+      "id": "scorpion",
+      "moves": [
+        {
+          "name": "punch",
+          "displayed": 94
+        },
+        {
+          "name": "normal_stand_lp_near",
+          "displayed": 293
+        },
+        {
+          "name": "crouchPunch",
+          "displayed": 81
+        },
+        {
+          "name": "airPunch",
+          "displayed": 194
+        },
+        {
+          "name": "normal_airForward_lp",
+          "displayed": 199
+        },
+        {
+          "name": "normal_stand_hp_far",
+          "displayed": 94
+        },
+        {
+          "name": "normal_stand_hp_near",
+          "displayed": 126
+        },
+        {
+          "name": "normal_crouch_hp",
+          "displayed": 108
+        },
+        {
+          "name": "normal_airVertical_hp",
+          "displayed": 194
+        },
+        {
+          "name": "normal_airForward_hp",
+          "displayed": 199
+        },
+        {
+          "name": "normal_stand_lk_far",
+          "displayed": 135
+        },
+        {
+          "name": "normal_stand_lk_near",
+          "displayed": 126
+        },
+        {
+          "name": "normal_crouch_lk",
+          "displayed": 175
+        },
+        {
+          "name": "normal_airVertical_lk",
+          "displayed": 135
+        },
+        {
+          "name": "normal_airForward_lk",
+          "displayed": 199
+        },
+        {
+          "name": "normal_back_lk",
+          "displayed": 135
+        },
+        {
+          "name": "kick",
+          "displayed": 135
+        },
+        {
+          "name": "normal_stand_hk_near",
+          "displayed": 126
+        },
+        {
+          "name": "crouchKick",
+          "displayed": 90
+        },
+        {
+          "name": "airKick",
+          "displayed": 135
+        },
+        {
+          "name": "normal_airForward_hk",
+          "displayed": 199
+        },
+        {
+          "name": "normal_back_hk",
+          "displayed": 153
+        }
+      ],
+      "errors": []
+    },
+    {
+      "id": "ryu",
+      "moves": [
+        {
+          "name": "punch",
+          "displayed": 81
+        },
+        {
+          "name": "normal_stand_lp_near",
+          "displayed": 85
+        },
+        {
+          "name": "crouchPunch",
+          "displayed": 85
+        },
+        {
+          "name": "airPunch",
+          "displayed": 153
+        },
+        {
+          "name": "normal_airForward_lp",
+          "displayed": 141
+        },
+        {
+          "name": "normal_stand_mp_far",
+          "displayed": 93
+        },
+        {
+          "name": "normal_stand_mp_near",
+          "displayed": 125
+        },
+        {
+          "name": "normal_crouch_mp",
+          "displayed": 89
+        },
+        {
+          "name": "normal_airVertical_mp",
+          "displayed": 104
+        },
+        {
+          "name": "normal_airForward_mp",
+          "displayed": 92
+        },
+        {
+          "name": "normal_stand_hp_far",
+          "displayed": 153
+        },
+        {
+          "name": "normal_stand_hp_near",
+          "displayed": 161
+        },
+        {
+          "name": "normal_crouch_hp",
+          "displayed": 165
+        },
+        {
+          "name": "normal_airVertical_hp",
+          "displayed": 104
+        },
+        {
+          "name": "normal_airForward_hp",
+          "displayed": 92
+        },
+        {
+          "name": "kick",
+          "displayed": 105
+        },
+        {
+          "name": "normal_stand_lk_near",
+          "displayed": 105
+        },
+        {
+          "name": "crouchKick",
+          "displayed": 89
+        },
+        {
+          "name": "airKick",
+          "displayed": 157
+        },
+        {
+          "name": "normal_airForward_lk",
+          "displayed": 137
+        },
+        {
+          "name": "normal_stand_mk_far",
+          "displayed": 121
+        },
+        {
+          "name": "normal_stand_mk_near",
+          "displayed": 113
+        },
+        {
+          "name": "normal_crouch_mk",
+          "displayed": 101
+        },
+        {
+          "name": "normal_airVertical_mk",
+          "displayed": 104
+        },
+        {
+          "name": "normal_airForward_mk",
+          "displayed": 96
+        },
+        {
+          "name": "normal_stand_hk_far",
+          "displayed": 145
+        },
+        {
+          "name": "normal_stand_hk_near",
+          "displayed": 194
+        },
+        {
+          "name": "normal_crouch_hk",
+          "displayed": 145
+        },
+        {
+          "name": "normal_airVertical_hk",
+          "displayed": 108
+        },
+        {
+          "name": "normal_airForward_hk",
+          "displayed": 100
+        }
+      ],
+      "errors": []
+    },
+    {
+      "id": "sf-1",
+      "moves": [
+        {
+          "name": "stand_far_lp",
+          "displayed": 101
+        },
+        {
+          "name": "stand_near_whiff_lp",
+          "displayed": 81
+        },
+        {
+          "name": "crouch_whiff_lp",
+          "displayed": 101
+        },
+        {
+          "name": "air_vertical_lp",
+          "displayed": 182
+        },
+        {
+          "name": "air_directional_lp",
+          "displayed": 133
+        },
+        {
+          "name": "stand_far_mp",
+          "displayed": 105
+        },
+        {
+          "name": "stand_near_whiff_mp",
+          "displayed": 89
+        },
+        {
+          "name": "crouch_whiff_mp",
+          "displayed": 129
+        },
+        {
+          "name": "air_vertical_mp",
+          "displayed": 133
+        },
+        {
+          "name": "air_directional_mp",
+          "displayed": 133
+        },
+        {
+          "name": "stand_far_hp",
+          "displayed": 145
+        },
+        {
+          "name": "stand_near_whiff_hp",
+          "displayed": 157
+        },
+        {
+          "name": "crouch_whiff_hp",
+          "displayed": 210
+        },
+        {
+          "name": "air_vertical_hp",
+          "displayed": 133
+        },
+        {
+          "name": "air_directional_hp",
+          "displayed": 137
+        },
+        {
+          "name": "stand_far_lk",
+          "displayed": 117
+        },
+        {
+          "name": "stand_near_whiff_lk",
+          "displayed": 89
+        },
+        {
+          "name": "crouch_whiff_lk",
+          "displayed": 85
+        },
+        {
+          "name": "air_vertical_lk",
+          "displayed": 178
+        },
+        {
+          "name": "air_directional_lk",
+          "displayed": 137
+        },
+        {
+          "name": "stand_far_mk",
+          "displayed": 133
+        },
+        {
+          "name": "stand_near_whiff_mk",
+          "displayed": 101
+        },
+        {
+          "name": "crouch_whiff_mk",
+          "displayed": 113
+        },
+        {
+          "name": "air_vertical_mk",
+          "displayed": 182
+        },
+        {
+          "name": "air_directional_mk",
+          "displayed": 178
+        },
+        {
+          "name": "stand_far_hk",
+          "displayed": 161
+        },
+        {
+          "name": "stand_near_whiff_hk",
+          "displayed": 157
+        },
+        {
+          "name": "crouch_whiff_hk",
+          "displayed": 153
+        },
+        {
+          "name": "air_vertical_hk",
+          "displayed": 137
+        },
+        {
+          "name": "air_directional_hk",
+          "displayed": 133
+        }
+      ],
+      "errors": []
+    },
+    {
+      "id": "sf-2",
+      "moves": [
+        {
+          "name": "stand_far_lp",
+          "displayed": 109
+        },
+        {
+          "name": "stand_near_whiff_lp",
+          "displayed": 101
+        },
+        {
+          "name": "crouch_whiff_lp",
+          "displayed": 105
+        },
+        {
+          "name": "air_vertical_lp",
+          "displayed": 158
+        },
+        {
+          "name": "air_directional_lp",
+          "displayed": 117
+        },
+        {
+          "name": "stand_far_mp",
+          "displayed": 97
+        },
+        {
+          "name": "stand_near_whiff_mp",
+          "displayed": 81
+        },
+        {
+          "name": "crouch_whiff_mp",
+          "displayed": 133
+        },
+        {
+          "name": "air_vertical_mp",
+          "displayed": 113
+        },
+        {
+          "name": "air_directional_mp",
+          "displayed": 113
+        },
+        {
+          "name": "stand_far_hp",
+          "displayed": 149
+        },
+        {
+          "name": "stand_near_whiff_hp",
+          "displayed": 153
+        },
+        {
+          "name": "crouch_whiff_hp",
+          "displayed": 156
+        },
+        {
+          "name": "air_vertical_hp",
+          "displayed": 113
+        },
+        {
+          "name": "air_directional_hp",
+          "displayed": 113
+        },
+        {
+          "name": "stand_far_lk",
+          "displayed": 105
+        },
+        {
+          "name": "stand_near_whiff_lk",
+          "displayed": 145
+        },
+        {
+          "name": "crouch_whiff_lk",
+          "displayed": 93
+        },
+        {
+          "name": "air_vertical_lk",
+          "displayed": 158
+        },
+        {
+          "name": "air_directional_lk",
+          "displayed": 117
+        },
+        {
+          "name": "stand_far_mk",
+          "displayed": 105
+        },
+        {
+          "name": "stand_near_whiff_mk",
+          "displayed": 145
+        },
+        {
+          "name": "crouch_whiff_mk",
+          "displayed": 93
+        },
+        {
+          "name": "air_vertical_mk",
+          "displayed": 113
+        },
+        {
+          "name": "air_directional_mk",
+          "displayed": 117
+        },
+        {
+          "name": "stand_far_hk",
+          "displayed": 169
+        },
+        {
+          "name": "stand_near_whiff_hk",
+          "displayed": 173
+        },
+        {
+          "name": "crouch_whiff_hk",
+          "displayed": 145
+        },
+        {
+          "name": "air_vertical_hk",
+          "displayed": 113
+        },
+        {
+          "name": "air_directional_hk",
+          "displayed": 113
+        }
+      ],
+      "errors": []
+    },
+    {
+      "id": "sf-3",
+      "moves": [
+        {
+          "name": "stand_far_lp",
+          "displayed": 89
+        },
+        {
+          "name": "stand_near_whiff_lp",
+          "displayed": 85
+        },
+        {
+          "name": "crouch_whiff_lp",
+          "displayed": 93
+        },
+        {
+          "name": "air_vertical_lp",
+          "displayed": 178
+        },
+        {
+          "name": "air_directional_lp",
+          "displayed": 141
+        },
+        {
+          "name": "stand_far_mp",
+          "displayed": 109
+        },
+        {
+          "name": "stand_near_whiff_mp",
+          "displayed": 105
+        },
+        {
+          "name": "crouch_whiff_mp",
+          "displayed": 97
+        },
+        {
+          "name": "air_vertical_mp",
+          "displayed": 178
+        },
+        {
+          "name": "air_directional_mp",
+          "displayed": 141
+        },
+        {
+          "name": "stand_far_hp",
+          "displayed": 125
+        },
+        {
+          "name": "stand_near_whiff_hp",
+          "displayed": 161
+        },
+        {
+          "name": "crouch_whiff_hp",
+          "displayed": 149
+        },
+        {
+          "name": "air_vertical_hp",
+          "displayed": 133
+        },
+        {
+          "name": "air_directional_hp",
+          "displayed": 137
+        },
+        {
+          "name": "stand_far_lk",
+          "displayed": 97
+        },
+        {
+          "name": "stand_near_whiff_lk",
+          "displayed": 97
+        },
+        {
+          "name": "crouch_whiff_lk",
+          "displayed": 105
+        },
+        {
+          "name": "air_vertical_lk",
+          "displayed": 182
+        },
+        {
+          "name": "air_directional_lk",
+          "displayed": 141
+        },
+        {
+          "name": "stand_far_mk",
+          "displayed": 133
+        },
+        {
+          "name": "stand_near_whiff_mk",
+          "displayed": 101
+        },
+        {
+          "name": "crouch_whiff_mk",
+          "displayed": 121
+        },
+        {
+          "name": "air_vertical_mk",
+          "displayed": 133
+        },
+        {
+          "name": "air_directional_mk",
+          "displayed": 141
+        },
+        {
+          "name": "stand_far_hk",
+          "displayed": 153
+        },
+        {
+          "name": "stand_near_whiff_hk",
+          "displayed": 145
+        },
+        {
+          "name": "crouch_whiff_hk",
+          "displayed": 267
+        },
+        {
+          "name": "air_vertical_hk",
+          "displayed": 133
+        },
+        {
+          "name": "air_directional_hk",
+          "displayed": 137
+        }
+      ],
+      "errors": []
+    },
+    {
+      "id": "sf-4",
+      "moves": [
+        {
+          "name": "stand_far_lp",
+          "displayed": 81
+        },
+        {
+          "name": "stand_near_whiff_lp",
+          "displayed": 81
+        },
+        {
+          "name": "crouch_whiff_lp",
+          "displayed": 81
+        },
+        {
+          "name": "air_vertical_lp",
+          "displayed": 154
+        },
+        {
+          "name": "air_directional_lp",
+          "displayed": 113
+        },
+        {
+          "name": "stand_far_mp",
+          "displayed": 109
+        },
+        {
+          "name": "stand_near_whiff_mp",
+          "displayed": 101
+        },
+        {
+          "name": "crouch_whiff_mp",
+          "displayed": 109
+        },
+        {
+          "name": "air_vertical_mp",
+          "displayed": 113
+        },
+        {
+          "name": "air_directional_mp",
+          "displayed": 121
+        },
+        {
+          "name": "stand_far_hp",
+          "displayed": 149
+        },
+        {
+          "name": "stand_near_whiff_hp",
+          "displayed": 137
+        },
+        {
+          "name": "crouch_whiff_hp",
+          "displayed": 145
+        },
+        {
+          "name": "air_vertical_hp",
+          "displayed": 158
+        },
+        {
+          "name": "air_directional_hp",
+          "displayed": 158
+        },
+        {
+          "name": "stand_far_lk",
+          "displayed": 89
+        },
+        {
+          "name": "stand_near_whiff_lk",
+          "displayed": 81
+        },
+        {
+          "name": "crouch_whiff_lk",
+          "displayed": 85
+        },
+        {
+          "name": "air_vertical_lk",
+          "displayed": 154
+        },
+        {
+          "name": "air_directional_lk",
+          "displayed": 117
+        },
+        {
+          "name": "stand_far_mk",
+          "displayed": 105
+        },
+        {
+          "name": "stand_near_whiff_mk",
+          "displayed": 105
+        },
+        {
+          "name": "crouch_whiff_mk",
+          "displayed": 105
+        },
+        {
+          "name": "air_vertical_mk",
+          "displayed": 113
+        },
+        {
+          "name": "air_directional_mk",
+          "displayed": 162
+        },
+        {
+          "name": "stand_far_hk",
+          "displayed": 165
+        },
+        {
+          "name": "stand_near_whiff_hk",
+          "displayed": 137
+        },
+        {
+          "name": "crouch_whiff_hk",
+          "displayed": 210
+        },
+        {
+          "name": "air_vertical_hk",
+          "displayed": 113
+        },
+        {
+          "name": "air_directional_hk",
+          "displayed": 113
+        }
+      ],
+      "errors": []
+    },
+    {
+      "id": "sf-5",
+      "moves": [
+        {
+          "name": "stand_far_lp",
+          "displayed": 93
+        },
+        {
+          "name": "stand_near_whiff_lp",
+          "displayed": 97
+        },
+        {
+          "name": "crouch_whiff_lp",
+          "displayed": 81
+        },
+        {
+          "name": "air_vertical_lp",
+          "displayed": 158
+        },
+        {
+          "name": "air_directional_lp",
+          "displayed": 117
+        },
+        {
+          "name": "stand_far_mp",
+          "displayed": 93
+        },
+        {
+          "name": "stand_near_whiff_mp",
+          "displayed": 89
+        },
+        {
+          "name": "crouch_whiff_mp",
+          "displayed": 105
+        },
+        {
+          "name": "air_vertical_mp",
+          "displayed": 117
+        },
+        {
+          "name": "air_directional_mp",
+          "displayed": 117
+        },
+        {
+          "name": "stand_far_hp",
+          "displayed": 113
+        },
+        {
+          "name": "stand_near_whiff_hp",
+          "displayed": 125
+        },
+        {
+          "name": "crouch_whiff_hp",
+          "displayed": 109
+        },
+        {
+          "name": "air_vertical_hp",
+          "displayed": 117
+        },
+        {
+          "name": "air_directional_hp",
+          "displayed": 117
+        },
+        {
+          "name": "stand_far_lk",
+          "displayed": 117
+        },
+        {
+          "name": "stand_near_whiff_lk",
+          "displayed": 93
+        },
+        {
+          "name": "crouch_whiff_lk",
+          "displayed": 89
+        },
+        {
+          "name": "air_vertical_lk",
+          "displayed": 158
+        },
+        {
+          "name": "air_directional_lk",
+          "displayed": 121
+        },
+        {
+          "name": "stand_far_mk",
+          "displayed": 105
+        },
+        {
+          "name": "stand_near_whiff_mk",
+          "displayed": 97
+        },
+        {
+          "name": "crouch_whiff_mk",
+          "displayed": 113
+        },
+        {
+          "name": "air_vertical_mk",
+          "displayed": 117
+        },
+        {
+          "name": "air_directional_mk",
+          "displayed": 117
+        },
+        {
+          "name": "stand_far_hk",
+          "displayed": 121
+        },
+        {
+          "name": "stand_near_whiff_hk",
+          "displayed": 141
+        },
+        {
+          "name": "crouch_whiff_hk",
+          "displayed": 137
+        },
+        {
+          "name": "air_vertical_hk",
+          "displayed": 117
+        },
+        {
+          "name": "air_directional_hk",
+          "displayed": 117
+        }
+      ],
+      "errors": []
+    },
+    {
+      "id": "sf-6",
+      "moves": [
+        {
+          "name": "stand_far_lp",
+          "displayed": 93
+        },
+        {
+          "name": "stand_near_whiff_lp",
+          "displayed": 89
+        },
+        {
+          "name": "crouch_whiff_lp",
+          "displayed": 81
+        },
+        {
+          "name": "air_vertical_lp",
+          "displayed": 174
+        },
+        {
+          "name": "air_directional_lp",
+          "displayed": 137
+        },
+        {
+          "name": "stand_far_mp",
+          "displayed": 101
+        },
+        {
+          "name": "stand_near_whiff_mp",
+          "displayed": 97
+        },
+        {
+          "name": "crouch_whiff_mp",
+          "displayed": 101
+        },
+        {
+          "name": "air_vertical_mp",
+          "displayed": 133
+        },
+        {
+          "name": "air_directional_mp",
+          "displayed": 133
+        },
+        {
+          "name": "stand_far_hp",
+          "displayed": 141
+        },
+        {
+          "name": "stand_near_whiff_hp",
+          "displayed": 137
+        },
+        {
+          "name": "crouch_whiff_hp",
+          "displayed": 137
+        },
+        {
+          "name": "air_vertical_hp",
+          "displayed": 133
+        },
+        {
+          "name": "air_directional_hp",
+          "displayed": 137
+        },
+        {
+          "name": "stand_far_lk",
+          "displayed": 93
+        },
+        {
+          "name": "stand_near_whiff_lk",
+          "displayed": 89
+        },
+        {
+          "name": "crouch_whiff_lk",
+          "displayed": 81
+        },
+        {
+          "name": "air_vertical_lk",
+          "displayed": 174
+        },
+        {
+          "name": "air_directional_lk",
+          "displayed": 133
+        },
+        {
+          "name": "stand_far_mk",
+          "displayed": 101
+        },
+        {
+          "name": "stand_near_whiff_mk",
+          "displayed": 93
+        },
+        {
+          "name": "crouch_whiff_mk",
+          "displayed": 105
+        },
+        {
+          "name": "air_vertical_mk",
+          "displayed": 133
+        },
+        {
+          "name": "air_directional_mk",
+          "displayed": 133
+        },
+        {
+          "name": "stand_far_hk",
+          "displayed": 141
+        },
+        {
+          "name": "stand_near_whiff_hk",
+          "displayed": 141
+        },
+        {
+          "name": "crouch_whiff_hk",
+          "displayed": 157
+        },
+        {
+          "name": "air_vertical_hk",
+          "displayed": 182
+        },
+        {
+          "name": "air_directional_hk",
+          "displayed": 137
+        }
+      ],
+      "errors": []
+    },
+    {
+      "id": "sf-7",
+      "moves": [
+        {
+          "name": "stand_far_lp",
+          "displayed": 89
+        },
+        {
+          "name": "stand_near_whiff_lp",
+          "displayed": 85
+        },
+        {
+          "name": "crouch_whiff_lp",
+          "displayed": 93
+        },
+        {
+          "name": "air_vertical_lp",
+          "displayed": 170
+        },
+        {
+          "name": "air_directional_lp",
+          "displayed": 129
+        },
+        {
+          "name": "stand_far_mp",
+          "displayed": 109
+        },
+        {
+          "name": "stand_near_whiff_mp",
+          "displayed": 101
+        },
+        {
+          "name": "crouch_whiff_mp",
+          "displayed": 101
+        },
+        {
+          "name": "air_vertical_mp",
+          "displayed": 129
+        },
+        {
+          "name": "air_directional_mp",
+          "displayed": 129
+        },
+        {
+          "name": "stand_far_hp",
+          "displayed": 169
+        },
+        {
+          "name": "stand_near_whiff_hp",
+          "displayed": 121
+        },
+        {
+          "name": "crouch_whiff_hp",
+          "displayed": 129
+        },
+        {
+          "name": "air_vertical_hp",
+          "displayed": 125
+        },
+        {
+          "name": "air_directional_hp",
+          "displayed": 125
+        },
+        {
+          "name": "stand_far_lk",
+          "displayed": 97
+        },
+        {
+          "name": "stand_near_whiff_lk",
+          "displayed": 93
+        },
+        {
+          "name": "crouch_whiff_lk",
+          "displayed": 93
+        },
+        {
+          "name": "air_vertical_lk",
+          "displayed": 166
+        },
+        {
+          "name": "air_directional_lk",
+          "displayed": 125
+        },
+        {
+          "name": "stand_far_mk",
+          "displayed": 117
+        },
+        {
+          "name": "stand_near_whiff_mk",
+          "displayed": 113
+        },
+        {
+          "name": "crouch_whiff_mk",
+          "displayed": 101
+        },
+        {
+          "name": "air_vertical_mk",
+          "displayed": 129
+        },
+        {
+          "name": "air_directional_mk",
+          "displayed": 125
+        },
+        {
+          "name": "stand_far_hk",
+          "displayed": 153
+        },
+        {
+          "name": "stand_near_whiff_hk",
+          "displayed": 153
+        },
+        {
+          "name": "crouch_whiff_hk",
+          "displayed": 141
+        },
+        {
+          "name": "air_vertical_hk",
+          "displayed": 129
+        },
+        {
+          "name": "air_directional_hk",
+          "displayed": 129
+        }
+      ],
+      "errors": []
+    },
+    {
+      "id": "sf-8",
+      "moves": [
+        {
+          "name": "stand_far_lp",
+          "displayed": 85
+        },
+        {
+          "name": "stand_near_whiff_lp",
+          "displayed": 89
+        },
+        {
+          "name": "crouch_whiff_lp",
+          "displayed": 89
+        },
+        {
+          "name": "air_vertical_lp",
+          "displayed": 178
+        },
+        {
+          "name": "air_directional_lp",
+          "displayed": 133
+        },
+        {
+          "name": "stand_far_mp",
+          "displayed": 97
+        },
+        {
+          "name": "stand_near_whiff_mp",
+          "displayed": 121
+        },
+        {
+          "name": "crouch_whiff_mp",
+          "displayed": 97
+        },
+        {
+          "name": "air_vertical_mp",
+          "displayed": 133
+        },
+        {
+          "name": "air_directional_mp",
+          "displayed": 129
+        },
+        {
+          "name": "stand_far_hp",
+          "displayed": 161
+        },
+        {
+          "name": "stand_near_whiff_hp",
+          "displayed": 161
+        },
+        {
+          "name": "crouch_whiff_hp",
+          "displayed": 169
+        },
+        {
+          "name": "air_vertical_hp",
+          "displayed": 133
+        },
+        {
+          "name": "air_directional_hp",
+          "displayed": 129
+        },
+        {
+          "name": "stand_far_lk",
+          "displayed": 109
+        },
+        {
+          "name": "stand_near_whiff_lk",
+          "displayed": 101
+        },
+        {
+          "name": "crouch_whiff_lk",
+          "displayed": 93
+        },
+        {
+          "name": "air_vertical_lk",
+          "displayed": 178
+        },
+        {
+          "name": "air_directional_lk",
+          "displayed": 129
+        },
+        {
+          "name": "stand_far_mk",
+          "displayed": 121
+        },
+        {
+          "name": "stand_near_whiff_mk",
+          "displayed": 133
+        },
+        {
+          "name": "crouch_whiff_mk",
+          "displayed": 109
+        },
+        {
+          "name": "air_vertical_mk",
+          "displayed": 133
+        },
+        {
+          "name": "air_directional_mk",
+          "displayed": 133
+        },
+        {
+          "name": "stand_far_hk",
+          "displayed": 157
+        },
+        {
+          "name": "stand_near_whiff_hk",
+          "displayed": 153
+        },
+        {
+          "name": "crouch_whiff_hk",
+          "displayed": 161
+        },
+        {
+          "name": "air_vertical_hk",
+          "displayed": 129
+        },
+        {
+          "name": "air_directional_hk",
+          "displayed": 133
+        }
+      ],
+      "errors": []
+    },
+    {
+      "id": "sf-9",
+      "moves": [
+        {
+          "name": "stand_far_lp",
+          "displayed": 93
+        },
+        {
+          "name": "stand_near_whiff_lp",
+          "displayed": 89
+        },
+        {
+          "name": "crouch_whiff_lp",
+          "displayed": 93
+        },
+        {
+          "name": "air_vertical_lp",
+          "displayed": 174
+        },
+        {
+          "name": "air_directional_lp",
+          "displayed": 133
+        },
+        {
+          "name": "stand_far_mp",
+          "displayed": 93
+        },
+        {
+          "name": "stand_near_whiff_mp",
+          "displayed": 89
+        },
+        {
+          "name": "crouch_whiff_mp",
+          "displayed": 97
+        },
+        {
+          "name": "air_vertical_mp",
+          "displayed": 133
+        },
+        {
+          "name": "air_directional_mp",
+          "displayed": 129
+        },
+        {
+          "name": "stand_far_hp",
+          "displayed": 145
+        },
+        {
+          "name": "stand_near_whiff_hp",
+          "displayed": 157
+        },
+        {
+          "name": "crouch_whiff_hp",
+          "displayed": 149
+        },
+        {
+          "name": "air_vertical_hp",
+          "displayed": 129
+        },
+        {
+          "name": "air_directional_hp",
+          "displayed": 129
+        },
+        {
+          "name": "stand_far_lk",
+          "displayed": 105
+        },
+        {
+          "name": "stand_near_whiff_lk",
+          "displayed": 93
+        },
+        {
+          "name": "crouch_whiff_lk",
+          "displayed": 97
+        },
+        {
+          "name": "air_vertical_lk",
+          "displayed": 178
+        },
+        {
+          "name": "air_directional_lk",
+          "displayed": 129
+        },
+        {
+          "name": "stand_far_mk",
+          "displayed": 117
+        },
+        {
+          "name": "stand_near_whiff_mk",
+          "displayed": 117
+        },
+        {
+          "name": "crouch_whiff_mk",
+          "displayed": 97
+        },
+        {
+          "name": "air_vertical_mk",
+          "displayed": 129
+        },
+        {
+          "name": "air_directional_mk",
+          "displayed": 133
+        },
+        {
+          "name": "stand_far_hk",
+          "displayed": 157
+        },
+        {
+          "name": "stand_near_whiff_hk",
+          "displayed": 169
+        },
+        {
+          "name": "crouch_whiff_hk",
+          "displayed": 153
+        },
+        {
+          "name": "air_vertical_hk",
+          "displayed": 129
+        },
+        {
+          "name": "air_directional_hk",
+          "displayed": 133
+        }
+      ],
+      "errors": []
+    },
+    {
+      "id": "sf-10",
+      "moves": [
+        {
+          "name": "stand_far_lp",
+          "displayed": 89
+        },
+        {
+          "name": "stand_near_whiff_lp",
+          "displayed": 125
+        },
+        {
+          "name": "crouch_whiff_lp",
+          "displayed": 77
+        },
+        {
+          "name": "air_vertical_lp",
+          "displayed": 121
+        },
+        {
+          "name": "air_directional_lp",
+          "displayed": 121
+        },
+        {
+          "name": "stand_far_mp",
+          "displayed": 93
+        },
+        {
+          "name": "stand_near_whiff_mp",
+          "displayed": 93
+        },
+        {
+          "name": "crouch_whiff_mp",
+          "displayed": 129
+        },
+        {
+          "name": "air_vertical_mp",
+          "displayed": 121
+        },
+        {
+          "name": "air_directional_mp",
+          "displayed": 121
+        },
+        {
+          "name": "stand_far_hp",
+          "displayed": 181
+        },
+        {
+          "name": "stand_near_whiff_hp",
+          "displayed": 181
+        },
+        {
+          "name": "crouch_whiff_hp",
+          "displayed": 169
+        },
+        {
+          "name": "air_vertical_hp",
+          "displayed": 121
+        },
+        {
+          "name": "air_directional_hp",
+          "displayed": 125
+        },
+        {
+          "name": "stand_far_lk",
+          "displayed": 81
+        },
+        {
+          "name": "stand_near_whiff_lk",
+          "displayed": 117
+        },
+        {
+          "name": "crouch_whiff_lk",
+          "displayed": 97
+        },
+        {
+          "name": "air_vertical_lk",
+          "displayed": 166
+        },
+        {
+          "name": "air_directional_lk",
+          "displayed": 121
+        },
+        {
+          "name": "stand_far_mk",
+          "displayed": 113
+        },
+        {
+          "name": "stand_near_whiff_mk",
+          "displayed": 117
+        },
+        {
+          "name": "crouch_whiff_mk",
+          "displayed": 109
+        },
+        {
+          "name": "air_vertical_mk",
+          "displayed": 166
+        },
+        {
+          "name": "air_directional_mk",
+          "displayed": 121
+        },
+        {
+          "name": "stand_far_hk",
+          "displayed": 125
+        },
+        {
+          "name": "stand_near_whiff_hk",
+          "displayed": 218
+        },
+        {
+          "name": "crouch_whiff_hk",
+          "displayed": 129
+        },
+        {
+          "name": "air_vertical_hk",
+          "displayed": 121
+        },
+        {
+          "name": "air_directional_hk",
+          "displayed": 125
+        }
+      ],
+      "errors": []
+    },
+    {
+      "id": "sf-11",
+      "moves": [
+        {
+          "name": "stand_far_lp",
+          "displayed": 105
+        },
+        {
+          "name": "stand_near_whiff_lp",
+          "displayed": 101
+        },
+        {
+          "name": "crouch_whiff_lp",
+          "displayed": 128
+        },
+        {
+          "name": "air_vertical_lp",
+          "displayed": 226
+        },
+        {
+          "name": "air_directional_lp",
+          "displayed": 181
+        },
+        {
+          "name": "stand_far_mp",
+          "displayed": 136
+        },
+        {
+          "name": "stand_near_whiff_mp",
+          "displayed": 88
+        },
+        {
+          "name": "crouch_whiff_mp",
+          "displayed": 124
+        },
+        {
+          "name": "air_vertical_mp",
+          "displayed": 181
+        },
+        {
+          "name": "air_directional_mp",
+          "displayed": 185
+        },
+        {
+          "name": "stand_far_hp",
+          "displayed": 169
+        },
+        {
+          "name": "stand_near_whiff_hp",
+          "displayed": 116
+        },
+        {
+          "name": "crouch_whiff_hp",
+          "displayed": 169
+        },
+        {
+          "name": "air_vertical_hp",
+          "displayed": 181
+        },
+        {
+          "name": "air_directional_hp",
+          "displayed": 181
+        },
+        {
+          "name": "stand_far_lk",
+          "displayed": 101
+        },
+        {
+          "name": "stand_near_whiff_lk",
+          "displayed": 97
+        },
+        {
+          "name": "crouch_whiff_lk",
+          "displayed": 121
+        },
+        {
+          "name": "air_vertical_lk",
+          "displayed": 181
+        },
+        {
+          "name": "air_directional_lk",
+          "displayed": 181
+        },
+        {
+          "name": "stand_far_mk",
+          "displayed": 124
+        },
+        {
+          "name": "stand_near_whiff_mk",
+          "displayed": 76
+        },
+        {
+          "name": "crouch_whiff_mk",
+          "displayed": 137
+        },
+        {
+          "name": "air_vertical_mk",
+          "displayed": 181
+        },
+        {
+          "name": "air_directional_mk",
+          "displayed": 181
+        },
+        {
+          "name": "stand_far_hk",
+          "displayed": 169
+        },
+        {
+          "name": "stand_near_whiff_hk",
+          "displayed": 116
+        },
+        {
+          "name": "crouch_whiff_hk",
+          "displayed": 201
+        },
+        {
+          "name": "air_vertical_hk",
+          "displayed": 185
+        },
+        {
+          "name": "air_directional_hk",
+          "displayed": 185
+        }
+      ],
+      "errors": []
+    },
+    {
+      "id": "sf-12",
+      "moves": [
+        {
+          "name": "stand_far_lp",
+          "displayed": 89
+        },
+        {
+          "name": "stand_near_whiff_lp",
+          "displayed": 89
+        },
+        {
+          "name": "crouch_whiff_lp",
+          "displayed": 85
+        },
+        {
+          "name": "air_vertical_lp",
+          "displayed": 178
+        },
+        {
+          "name": "air_directional_lp",
+          "displayed": 133
+        },
+        {
+          "name": "stand_far_mp",
+          "displayed": 93
+        },
+        {
+          "name": "stand_near_whiff_mp",
+          "displayed": 93
+        },
+        {
+          "name": "crouch_whiff_mp",
+          "displayed": 93
+        },
+        {
+          "name": "air_vertical_mp",
+          "displayed": 133
+        },
+        {
+          "name": "air_directional_mp",
+          "displayed": 178
+        },
+        {
+          "name": "stand_far_hp",
+          "displayed": 109
+        },
+        {
+          "name": "stand_near_whiff_hp",
+          "displayed": 109
+        },
+        {
+          "name": "crouch_whiff_hp",
+          "displayed": 121
+        },
+        {
+          "name": "air_vertical_hp",
+          "displayed": 137
+        },
+        {
+          "name": "air_directional_hp",
+          "displayed": 133
+        },
+        {
+          "name": "stand_far_lk",
+          "displayed": 97
+        },
+        {
+          "name": "stand_near_whiff_lk",
+          "displayed": 93
+        },
+        {
+          "name": "crouch_whiff_lk",
+          "displayed": 85
+        },
+        {
+          "name": "air_vertical_lk",
+          "displayed": 174
+        },
+        {
+          "name": "air_directional_lk",
+          "displayed": 137
+        },
+        {
+          "name": "stand_far_mk",
+          "displayed": 117
+        },
+        {
+          "name": "stand_near_whiff_mk",
+          "displayed": 101
+        },
+        {
+          "name": "crouch_whiff_mk",
+          "displayed": 97
+        },
+        {
+          "name": "air_vertical_mk",
+          "displayed": 137
+        },
+        {
+          "name": "air_directional_mk",
+          "displayed": 137
+        },
+        {
+          "name": "stand_far_hk",
+          "displayed": 117
+        },
+        {
+          "name": "stand_near_whiff_hk",
+          "displayed": 137
+        },
+        {
+          "name": "crouch_whiff_hk",
+          "displayed": 153
+        },
+        {
+          "name": "air_vertical_hk",
+          "displayed": 137
+        },
+        {
+          "name": "air_directional_hk",
+          "displayed": 137
+        }
+      ],
+      "errors": []
+    },
+    {
+      "id": "sf-13",
+      "moves": [
+        {
+          "name": "stand_far_lp",
+          "displayed": 85
+        },
+        {
+          "name": "stand_near_whiff_lp",
+          "displayed": 73
+        },
+        {
+          "name": "crouch_whiff_lp",
+          "displayed": 69
+        },
+        {
+          "name": "air_vertical_lp",
+          "displayed": 170
+        },
+        {
+          "name": "air_directional_lp",
+          "displayed": 125
+        },
+        {
+          "name": "stand_far_mp",
+          "displayed": 85
+        },
+        {
+          "name": "stand_near_whiff_mp",
+          "displayed": 85
+        },
+        {
+          "name": "crouch_whiff_mp",
+          "displayed": 93
+        },
+        {
+          "name": "air_vertical_mp",
+          "displayed": 125
+        },
+        {
+          "name": "air_directional_mp",
+          "displayed": 129
+        },
+        {
+          "name": "stand_far_hp",
+          "displayed": 117
+        },
+        {
+          "name": "stand_near_whiff_hp",
+          "displayed": 158
+        },
+        {
+          "name": "crouch_whiff_hp",
+          "displayed": 121
+        },
+        {
+          "name": "air_vertical_hp",
+          "displayed": 125
+        },
+        {
+          "name": "air_directional_hp",
+          "displayed": 125
+        },
+        {
+          "name": "stand_far_lk",
+          "displayed": 85
+        },
+        {
+          "name": "stand_near_whiff_lk",
+          "displayed": 73
+        },
+        {
+          "name": "crouch_whiff_lk",
+          "displayed": 93
+        },
+        {
+          "name": "air_vertical_lk",
+          "displayed": 166
+        },
+        {
+          "name": "air_directional_lk",
+          "displayed": 129
+        },
+        {
+          "name": "stand_far_mk",
+          "displayed": 121
+        },
+        {
+          "name": "stand_near_whiff_mk",
+          "displayed": 93
+        },
+        {
+          "name": "crouch_whiff_mk",
+          "displayed": 101
+        },
+        {
+          "name": "air_vertical_mk",
+          "displayed": 125
+        },
+        {
+          "name": "air_directional_mk",
+          "displayed": 129
+        },
+        {
+          "name": "stand_far_hk",
+          "displayed": 129
+        },
+        {
+          "name": "stand_near_whiff_hk",
+          "displayed": 76
+        },
+        {
+          "name": "crouch_whiff_hk",
+          "displayed": 137
+        },
+        {
+          "name": "air_vertical_hk",
+          "displayed": 166
+        },
+        {
+          "name": "air_directional_hk",
+          "displayed": 125
+        }
+      ],
+      "errors": []
+    },
+    {
+      "id": "sf-14",
+      "moves": [
+        {
+          "name": "stand_far_lp",
+          "displayed": 93
+        },
+        {
+          "name": "stand_near_whiff_lp",
+          "displayed": 93
+        },
+        {
+          "name": "crouch_whiff_lp",
+          "displayed": 89
+        },
+        {
+          "name": "air_vertical_lp",
+          "displayed": 146
+        },
+        {
+          "name": "air_directional_lp",
+          "displayed": 101
+        },
+        {
+          "name": "stand_far_mp",
+          "displayed": 125
+        },
+        {
+          "name": "stand_near_whiff_mp",
+          "displayed": 109
+        },
+        {
+          "name": "crouch_whiff_mp",
+          "displayed": 105
+        },
+        {
+          "name": "air_vertical_mp",
+          "displayed": 101
+        },
+        {
+          "name": "air_directional_mp",
+          "displayed": 101
+        },
+        {
+          "name": "stand_far_hp",
+          "displayed": 148
+        },
+        {
+          "name": "stand_near_whiff_hp",
+          "displayed": 117
+        },
+        {
+          "name": "crouch_whiff_hp",
+          "displayed": 96
+        },
+        {
+          "name": "air_vertical_hp",
+          "displayed": 101
+        },
+        {
+          "name": "air_directional_hp",
+          "displayed": 101
+        },
+        {
+          "name": "stand_far_lk",
+          "displayed": 93
+        },
+        {
+          "name": "stand_near_whiff_lk",
+          "displayed": 93
+        },
+        {
+          "name": "crouch_whiff_lk",
+          "displayed": 93
+        },
+        {
+          "name": "air_vertical_lk",
+          "displayed": 146
+        },
+        {
+          "name": "air_directional_lk",
+          "displayed": 101
+        },
+        {
+          "name": "stand_far_mk",
+          "displayed": 121
+        },
+        {
+          "name": "stand_near_whiff_mk",
+          "displayed": 117
+        },
+        {
+          "name": "crouch_whiff_mk",
+          "displayed": 101
+        },
+        {
+          "name": "air_vertical_mk",
+          "displayed": 101
+        },
+        {
+          "name": "air_directional_mk",
+          "displayed": 101
+        },
+        {
+          "name": "stand_far_hk",
+          "displayed": 157
+        },
+        {
+          "name": "stand_near_whiff_hk",
+          "displayed": 121
+        },
+        {
+          "name": "crouch_whiff_hk",
+          "displayed": 169
+        },
+        {
+          "name": "air_vertical_hk",
+          "displayed": 101
+        },
+        {
+          "name": "air_directional_hk",
+          "displayed": 105
+        }
+      ],
+      "errors": []
+    },
+    {
+      "id": "sf-15",
+      "moves": [
+        {
+          "name": "stand_far_lp",
+          "displayed": 97
+        },
+        {
+          "name": "stand_near_whiff_lp",
+          "displayed": 93
+        },
+        {
+          "name": "crouch_whiff_lp",
+          "displayed": 89
+        },
+        {
+          "name": "air_vertical_lp",
+          "displayed": 182
+        },
+        {
+          "name": "air_directional_lp",
+          "displayed": 141
+        },
+        {
+          "name": "stand_far_mp",
+          "displayed": 113
+        },
+        {
+          "name": "stand_near_whiff_mp",
+          "displayed": 113
+        },
+        {
+          "name": "crouch_whiff_mp",
+          "displayed": 105
+        },
+        {
+          "name": "air_vertical_mp",
+          "displayed": 141
+        },
+        {
+          "name": "air_directional_mp",
+          "displayed": 145
+        },
+        {
+          "name": "stand_far_hp",
+          "displayed": 161
+        },
+        {
+          "name": "stand_near_whiff_hp",
+          "displayed": 165
+        },
+        {
+          "name": "crouch_whiff_hp",
+          "displayed": 161
+        },
+        {
+          "name": "air_vertical_hp",
+          "displayed": 141
+        },
+        {
+          "name": "air_directional_hp",
+          "displayed": 137
+        },
+        {
+          "name": "stand_far_lk",
+          "displayed": 89
+        },
+        {
+          "name": "stand_near_whiff_lk",
+          "displayed": 73
+        },
+        {
+          "name": "crouch_whiff_lk",
+          "displayed": 97
+        },
+        {
+          "name": "air_vertical_lk",
+          "displayed": 182
+        },
+        {
+          "name": "air_directional_lk",
+          "displayed": 145
+        },
+        {
+          "name": "stand_far_mk",
+          "displayed": 117
+        },
+        {
+          "name": "stand_near_whiff_mk",
+          "displayed": 117
+        },
+        {
+          "name": "crouch_whiff_mk",
+          "displayed": 109
+        },
+        {
+          "name": "air_vertical_mk",
+          "displayed": 141
+        },
+        {
+          "name": "air_directional_mk",
+          "displayed": 141
+        },
+        {
+          "name": "stand_far_hk",
+          "displayed": 149
+        },
+        {
+          "name": "stand_near_whiff_hk",
+          "displayed": 149
+        },
+        {
+          "name": "crouch_whiff_hk",
+          "displayed": 221
+        },
+        {
+          "name": "air_vertical_hk",
+          "displayed": 141
+        },
+        {
+          "name": "air_directional_hk",
+          "displayed": 141
+        }
+      ],
+      "errors": []
+    },
+    {
+      "id": "akuma",
+      "moves": [
+        {
+          "name": "stand_far_lp",
+          "displayed": 81
+        },
+        {
+          "name": "stand_near_whiff_lp",
+          "displayed": 81
+        },
+        {
+          "name": "crouch_whiff_lp",
+          "displayed": 85
+        },
+        {
+          "name": "air_vertical_lp",
+          "displayed": 158
+        },
+        {
+          "name": "air_directional_lp",
+          "displayed": 117
+        },
+        {
+          "name": "stand_far_mp",
+          "displayed": 93
+        },
+        {
+          "name": "stand_near_whiff_mp",
+          "displayed": 109
+        },
+        {
+          "name": "crouch_whiff_mp",
+          "displayed": 97
+        },
+        {
+          "name": "air_vertical_mp",
+          "displayed": 117
+        },
+        {
+          "name": "air_directional_mp",
+          "displayed": 117
+        },
+        {
+          "name": "stand_far_hp",
+          "displayed": 149
+        },
+        {
+          "name": "stand_near_whiff_hp",
+          "displayed": 149
+        },
+        {
+          "name": "crouch_whiff_hp",
+          "displayed": 165
+        },
+        {
+          "name": "air_vertical_hp",
+          "displayed": 117
+        },
+        {
+          "name": "air_directional_hp",
+          "displayed": 117
+        },
+        {
+          "name": "stand_far_lk",
+          "displayed": 101
+        },
+        {
+          "name": "stand_near_whiff_lk",
+          "displayed": 97
+        },
+        {
+          "name": "crouch_whiff_lk",
+          "displayed": 93
+        },
+        {
+          "name": "air_vertical_lk",
+          "displayed": 158
+        },
+        {
+          "name": "air_directional_lk",
+          "displayed": 117
+        },
+        {
+          "name": "stand_far_mk",
+          "displayed": 113
+        },
+        {
+          "name": "stand_near_whiff_mk",
+          "displayed": 109
+        },
+        {
+          "name": "crouch_whiff_mk",
+          "displayed": 109
+        },
+        {
+          "name": "air_vertical_mk",
+          "displayed": 117
+        },
+        {
+          "name": "air_directional_mk",
+          "displayed": 117
+        },
+        {
+          "name": "stand_far_hk",
+          "displayed": 133
+        },
+        {
+          "name": "stand_near_whiff_hk",
+          "displayed": 129
+        },
+        {
+          "name": "crouch_whiff_hk",
+          "displayed": 157
+        },
+        {
+          "name": "air_vertical_hk",
+          "displayed": 117
+        },
+        {
+          "name": "air_directional_hk",
+          "displayed": 117
+        }
+      ],
+      "errors": []
+    },
+    {
+      "id": "mk-0",
+      "moves": [
+        {
+          "name": "stand_lp",
+          "displayed": 103
+        },
+        {
+          "name": "throw",
+          "displayed": 216
+        },
+        {
+          "name": "crouch_lp",
+          "displayed": 90
+        },
+        {
+          "name": "air_lp",
+          "displayed": 135
+        },
+        {
+          "name": "nativeDirectionalPunch",
+          "displayed": 199
+        },
+        {
+          "name": "stand_hp",
+          "displayed": 103
+        },
+        {
+          "name": "near_hp",
+          "displayed": 121
+        },
+        {
+          "name": "crouch_hp",
+          "displayed": 117
+        },
+        {
+          "name": "air_hp",
+          "displayed": 135
+        },
+        {
+          "name": "stand_hk",
+          "displayed": 144
+        },
+        {
+          "name": "near_hk",
+          "displayed": 121
+        },
+        {
+          "name": "crouch_hk",
+          "displayed": 184
+        },
+        {
+          "name": "air_hk",
+          "displayed": 199
+        },
+        {
+          "name": "nativeDirectionalKick",
+          "displayed": 194
+        },
+        {
+          "name": "back_hk",
+          "displayed": 180
+        },
+        {
+          "name": "stand_lk",
+          "displayed": 157
+        },
+        {
+          "name": "near_lk",
+          "displayed": 121
+        },
+        {
+          "name": "crouch_lk",
+          "displayed": 117
+        },
+        {
+          "name": "air_lk",
+          "displayed": 199
+        },
+        {
+          "name": "sweep",
+          "displayed": 157
+        }
+      ],
+      "errors": []
+    },
+    {
+      "id": "mk-1",
+      "moves": [
+        {
+          "name": "stand_lp",
+          "displayed": 103
+        },
+        {
+          "name": "throw",
+          "displayed": 307
+        },
+        {
+          "name": "crouch_lp",
+          "displayed": 90
+        },
+        {
+          "name": "air_lp",
+          "displayed": 135
+        },
+        {
+          "name": "nativeDirectionalPunch",
+          "displayed": 199
+        },
+        {
+          "name": "stand_hp",
+          "displayed": 103
+        },
+        {
+          "name": "near_hp",
+          "displayed": 121
+        },
+        {
+          "name": "crouch_hp",
+          "displayed": 117
+        },
+        {
+          "name": "air_hp",
+          "displayed": 135
+        },
+        {
+          "name": "stand_hk",
+          "displayed": 144
+        },
+        {
+          "name": "near_hk",
+          "displayed": 108
+        },
+        {
+          "name": "crouch_hk",
+          "displayed": 171
+        },
+        {
+          "name": "air_hk",
+          "displayed": 190
+        },
+        {
+          "name": "nativeDirectionalKick",
+          "displayed": 199
+        },
+        {
+          "name": "nativeRoundhouse",
+          "displayed": 184
+        },
+        {
+          "name": "stand_lk",
+          "displayed": 144
+        },
+        {
+          "name": "near_lk",
+          "displayed": 108
+        },
+        {
+          "name": "crouch_lk",
+          "displayed": 99
+        },
+        {
+          "name": "air_lk",
+          "displayed": 190
+        },
+        {
+          "name": "nativeSweep",
+          "displayed": 157
+        }
+      ],
+      "errors": []
+    },
+    {
+      "id": "mk-2",
+      "moves": [
+        {
+          "name": "stand_lp",
+          "displayed": 103
+        },
+        {
+          "name": "throw",
+          "displayed": 225
+        },
+        {
+          "name": "crouch_lp",
+          "displayed": 90
+        },
+        {
+          "name": "air_lp",
+          "displayed": 135
+        },
+        {
+          "name": "nativeDirectionalPunch",
+          "displayed": 199
+        },
+        {
+          "name": "stand_hp",
+          "displayed": 103
+        },
+        {
+          "name": "near_hp",
+          "displayed": 144
+        },
+        {
+          "name": "crouch_hp",
+          "displayed": 117
+        },
+        {
+          "name": "air_hp",
+          "displayed": 135
+        },
+        {
+          "name": "stand_hk",
+          "displayed": 144
+        },
+        {
+          "name": "near_hk",
+          "displayed": 121
+        },
+        {
+          "name": "crouch_hk",
+          "displayed": 171
+        },
+        {
+          "name": "air_hk",
+          "displayed": 194
+        },
+        {
+          "name": "nativeDirectionalKick",
+          "displayed": 199
+        },
+        {
+          "name": "nativeRoundhouse",
+          "displayed": 162
+        },
+        {
+          "name": "stand_lk",
+          "displayed": 144
+        },
+        {
+          "name": "near_lk",
+          "displayed": 121
+        },
+        {
+          "name": "crouch_lk",
+          "displayed": 117
+        },
+        {
+          "name": "air_lk",
+          "displayed": 194
+        },
+        {
+          "name": "nativeSweep",
+          "displayed": 157
+        }
+      ],
+      "errors": []
+    },
+    {
+      "id": "mk-3",
+      "moves": [
+        {
+          "name": "stand_lp",
+          "displayed": 103
+        },
+        {
+          "name": "throw",
+          "displayed": 216
+        },
+        {
+          "name": "crouch_lp",
+          "displayed": 90
+        },
+        {
+          "name": "air_lp",
+          "displayed": 135
+        },
+        {
+          "name": "nativeDirectionalPunch",
+          "displayed": 199
+        },
+        {
+          "name": "stand_hp",
+          "displayed": 103
+        },
+        {
+          "name": "near_hp",
+          "displayed": 117
+        },
+        {
+          "name": "crouch_hp",
+          "displayed": 117
+        },
+        {
+          "name": "air_hp",
+          "displayed": 135
+        },
+        {
+          "name": "stand_hk",
+          "displayed": 144
+        },
+        {
+          "name": "near_hk",
+          "displayed": 144
+        },
+        {
+          "name": "crouch_hk",
+          "displayed": 184
+        },
+        {
+          "name": "air_hk",
+          "displayed": 194
+        },
+        {
+          "name": "nativeDirectionalKick",
+          "displayed": 194
+        },
+        {
+          "name": "back_hk",
+          "displayed": 162
+        },
+        {
+          "name": "stand_lk",
+          "displayed": 144
+        },
+        {
+          "name": "crouch_lk",
+          "displayed": 117
+        },
+        {
+          "name": "air_lk",
+          "displayed": 194
+        },
+        {
+          "name": "sweep",
+          "displayed": 184
+        }
+      ],
+      "errors": []
+    },
+    {
+      "id": "mk-4",
+      "moves": [
+        {
+          "name": "stand_lp",
+          "displayed": 103
+        },
+        {
+          "name": "throw",
+          "displayed": 289
+        },
+        {
+          "name": "crouch_lp",
+          "displayed": 90
+        },
+        {
+          "name": "air_lp",
+          "displayed": 135
+        },
+        {
+          "name": "nativeDirectionalPunch",
+          "displayed": 126
+        },
+        {
+          "name": "stand_hp",
+          "displayed": 103
+        },
+        {
+          "name": "near_hp",
+          "displayed": 121
+        },
+        {
+          "name": "crouch_hp",
+          "displayed": 117
+        },
+        {
+          "name": "air_hp",
+          "displayed": 135
+        },
+        {
+          "name": "stand_hk",
+          "displayed": 144
+        },
+        {
+          "name": "near_hk",
+          "displayed": 135
+        },
+        {
+          "name": "crouch_hk",
+          "displayed": 293
+        },
+        {
+          "name": "air_hk",
+          "displayed": 135
+        },
+        {
+          "name": "nativeDirectionalKick",
+          "displayed": 199
+        },
+        {
+          "name": "back_hk",
+          "displayed": 175
+        },
+        {
+          "name": "stand_lk",
+          "displayed": 144
+        },
+        {
+          "name": "crouch_lk",
+          "displayed": 99
+        },
+        {
+          "name": "air_lk",
+          "displayed": 135
+        },
+        {
+          "name": "sweep",
+          "displayed": 184
+        }
+      ],
+      "errors": []
+    },
+    {
+      "id": "mk-5",
+      "moves": [
+        {
+          "name": "stand_lp",
+          "displayed": 103
+        },
+        {
+          "name": "throw",
+          "displayed": 275
+        },
+        {
+          "name": "crouch_lp",
+          "displayed": 90
+        },
+        {
+          "name": "air_lp",
+          "displayed": 135
+        },
+        {
+          "name": "nativeDirectionalPunch",
+          "displayed": 203
+        },
+        {
+          "name": "stand_hp",
+          "displayed": 103
+        },
+        {
+          "name": "near_hp",
+          "displayed": 108
+        },
+        {
+          "name": "crouch_hp",
+          "displayed": 117
+        },
+        {
+          "name": "air_hp",
+          "displayed": 135
+        },
+        {
+          "name": "stand_hk",
+          "displayed": 144
+        },
+        {
+          "name": "near_hk",
+          "displayed": 121
+        },
+        {
+          "name": "crouch_hk",
+          "displayed": 184
+        },
+        {
+          "name": "air_hk",
+          "displayed": 194
+        },
+        {
+          "name": "nativeDirectionalKick",
+          "displayed": 199
+        },
+        {
+          "name": "back_hk",
+          "displayed": 193
+        },
+        {
+          "name": "stand_lk",
+          "displayed": 144
+        },
+        {
+          "name": "crouch_lk",
+          "displayed": 99
+        },
+        {
+          "name": "air_lk",
+          "displayed": 194
+        },
+        {
+          "name": "sweep",
+          "displayed": 184
+        }
+      ],
+      "errors": []
+    },
+    {
+      "id": "mk-6",
+      "moves": [
+        {
+          "name": "stand_lp",
+          "displayed": 103
+        },
+        {
+          "name": "throw",
+          "displayed": 288
+        },
+        {
+          "name": "crouch_lp",
+          "displayed": 90
+        },
+        {
+          "name": "air_lp",
+          "displayed": 135
+        },
+        {
+          "name": "nativeDirectionalPunch",
+          "displayed": 203
+        },
+        {
+          "name": "stand_hp",
+          "displayed": 103
+        },
+        {
+          "name": "near_hp",
+          "displayed": 121
+        },
+        {
+          "name": "crouch_hp",
+          "displayed": 117
+        },
+        {
+          "name": "air_hp",
+          "displayed": 135
+        },
+        {
+          "name": "stand_hk",
+          "displayed": 144
+        },
+        {
+          "name": "near_hk",
+          "displayed": 121
+        },
+        {
+          "name": "crouch_hk",
+          "displayed": 184
+        },
+        {
+          "name": "air_hk",
+          "displayed": 199
+        },
+        {
+          "name": "nativeDirectionalKick",
+          "displayed": 199
+        },
+        {
+          "name": "back_hk",
+          "displayed": 175
+        },
+        {
+          "name": "stand_lk",
+          "displayed": 144
+        },
+        {
+          "name": "crouch_lk",
+          "displayed": 117
+        },
+        {
+          "name": "air_lk",
+          "displayed": 199
+        },
+        {
+          "name": "sweep",
+          "displayed": 184
+        }
+      ],
+      "errors": []
+    },
+    {
+      "id": "mk-7",
+      "moves": [
+        {
+          "name": "stand_lp",
+          "displayed": 103
+        },
+        {
+          "name": "throw",
+          "displayed": 284
+        },
+        {
+          "name": "crouch_lp",
+          "displayed": 90
+        },
+        {
+          "name": "air_lp",
+          "displayed": 135
+        },
+        {
+          "name": "nativeDirectionalPunch",
+          "displayed": 199
+        },
+        {
+          "name": "stand_hp",
+          "displayed": 103
+        },
+        {
+          "name": "near_hp",
+          "displayed": 121
+        },
+        {
+          "name": "crouch_hp",
+          "displayed": 117
+        },
+        {
+          "name": "air_hp",
+          "displayed": 135
+        },
+        {
+          "name": "stand_hk",
+          "displayed": 144
+        },
+        {
+          "name": "near_hk",
+          "displayed": 121
+        },
+        {
+          "name": "crouch_hk",
+          "displayed": 184
+        },
+        {
+          "name": "air_hk",
+          "displayed": 199
+        },
+        {
+          "name": "nativeDirectionalKick",
+          "displayed": 199
+        },
+        {
+          "name": "back_hk",
+          "displayed": 175
+        },
+        {
+          "name": "stand_lk",
+          "displayed": 144
+        },
+        {
+          "name": "crouch_lk",
+          "displayed": 99
+        },
+        {
+          "name": "air_lk",
+          "displayed": 199
+        },
+        {
+          "name": "sweep",
+          "displayed": 184
+        }
+      ],
+      "errors": []
+    },
+    {
+      "id": "mk-8",
+      "moves": [
+        {
+          "name": "stand_lp",
+          "displayed": 103
+        },
+        {
+          "name": "throw",
+          "displayed": 270
+        },
+        {
+          "name": "crouch_lp",
+          "displayed": 90
+        },
+        {
+          "name": "air_lp",
+          "displayed": 135
+        },
+        {
+          "name": "nativeDirectionalPunch",
+          "displayed": 199
+        },
+        {
+          "name": "stand_hp",
+          "displayed": 103
+        },
+        {
+          "name": "near_hp",
+          "displayed": 121
+        },
+        {
+          "name": "crouch_hp",
+          "displayed": 117
+        },
+        {
+          "name": "air_hp",
+          "displayed": 135
+        },
+        {
+          "name": "stand_hk",
+          "displayed": 144
+        },
+        {
+          "name": "near_hk",
+          "displayed": 121
+        },
+        {
+          "name": "crouch_hk",
+          "displayed": 184
+        },
+        {
+          "name": "air_hk",
+          "displayed": 199
+        },
+        {
+          "name": "nativeDirectionalKick",
+          "displayed": 199
+        },
+        {
+          "name": "back_hk",
+          "displayed": 175
+        },
+        {
+          "name": "stand_lk",
+          "displayed": 144
+        },
+        {
+          "name": "crouch_lk",
+          "displayed": 99
+        },
+        {
+          "name": "air_lk",
+          "displayed": 199
+        },
+        {
+          "name": "sweep",
+          "displayed": 184
+        }
+      ],
+      "errors": []
+    },
+    {
+      "id": "mk-9",
+      "moves": [
+        {
+          "name": "stand_lp",
+          "displayed": 103
+        },
+        {
+          "name": "throw",
+          "displayed": 239
+        },
+        {
+          "name": "crouch_lp",
+          "displayed": 90
+        },
+        {
+          "name": "air_lp",
+          "displayed": 135
+        },
+        {
+          "name": "nativeDirectionalPunch",
+          "displayed": 199
+        },
+        {
+          "name": "stand_hp",
+          "displayed": 103
+        },
+        {
+          "name": "near_hp",
+          "displayed": 121
+        },
+        {
+          "name": "crouch_hp",
+          "displayed": 117
+        },
+        {
+          "name": "air_hp",
+          "displayed": 135
+        },
+        {
+          "name": "stand_hk",
+          "displayed": 144
+        },
+        {
+          "name": "near_hk",
+          "displayed": 121
+        },
+        {
+          "name": "crouch_hk",
+          "displayed": 184
+        },
+        {
+          "name": "air_hk",
+          "displayed": 194
+        },
+        {
+          "name": "nativeDirectionalKick",
+          "displayed": 199
+        },
+        {
+          "name": "back_hk",
+          "displayed": 162
+        },
+        {
+          "name": "stand_lk",
+          "displayed": 144
+        },
+        {
+          "name": "crouch_lk",
+          "displayed": 99
+        },
+        {
+          "name": "air_lk",
+          "displayed": 194
+        },
+        {
+          "name": "sweep",
+          "displayed": 184
+        }
+      ],
+      "errors": []
+    },
+    {
+      "id": "mk-10",
+      "moves": [
+        {
+          "name": "stand_lp",
+          "displayed": 103
+        },
+        {
+          "name": "throw",
+          "displayed": 284
+        },
+        {
+          "name": "crouch_lp",
+          "displayed": 90
+        },
+        {
+          "name": "air_lp",
+          "displayed": 135
+        },
+        {
+          "name": "nativeDirectionalPunch",
+          "displayed": 199
+        },
+        {
+          "name": "stand_hp",
+          "displayed": 103
+        },
+        {
+          "name": "near_hp",
+          "displayed": 166
+        },
+        {
+          "name": "crouch_hp",
+          "displayed": 135
+        },
+        {
+          "name": "air_hp",
+          "displayed": 135
+        },
+        {
+          "name": "stand_hk",
+          "displayed": 144
+        },
+        {
+          "name": "near_hk",
+          "displayed": 121
+        },
+        {
+          "name": "crouch_hk",
+          "displayed": 184
+        },
+        {
+          "name": "air_hk",
+          "displayed": 199
+        },
+        {
+          "name": "nativeDirectionalKick",
+          "displayed": 194
+        },
+        {
+          "name": "back_hk",
+          "displayed": 162
+        },
+        {
+          "name": "stand_lk",
+          "displayed": 144
+        },
+        {
+          "name": "crouch_lk",
+          "displayed": 99
+        },
+        {
+          "name": "air_lk",
+          "displayed": 199
+        },
+        {
+          "name": "sweep",
+          "displayed": 184
+        }
+      ],
+      "errors": []
+    },
+    {
+      "id": "mk-11",
+      "moves": [
+        {
+          "name": "stand_lp",
+          "displayed": 103
+        },
+        {
+          "name": "throw",
+          "displayed": 261
+        },
+        {
+          "name": "crouch_lp",
+          "displayed": 90
+        },
+        {
+          "name": "air_lp",
+          "displayed": 135
+        },
+        {
+          "name": "nativeDirectionalPunch",
+          "displayed": 126
+        },
+        {
+          "name": "stand_hp",
+          "displayed": 103
+        },
+        {
+          "name": "near_hp",
+          "displayed": 121
+        },
+        {
+          "name": "crouch_hp",
+          "displayed": 135
+        },
+        {
+          "name": "air_hp",
+          "displayed": 135
+        },
+        {
+          "name": "stand_hk",
+          "displayed": 144
+        },
+        {
+          "name": "near_hk",
+          "displayed": 139
+        },
+        {
+          "name": "crouch_hk",
+          "displayed": 153
+        },
+        {
+          "name": "air_hk",
+          "displayed": 135
+        },
+        {
+          "name": "nativeDirectionalKick",
+          "displayed": 199
+        },
+        {
+          "name": "back_hk",
+          "displayed": 175
+        },
+        {
+          "name": "stand_lk",
+          "displayed": 144
+        },
+        {
+          "name": "crouch_lk",
+          "displayed": 99
+        },
+        {
+          "name": "air_lk",
+          "displayed": 135
+        },
+        {
+          "name": "sweep",
+          "displayed": 184
+        }
+      ],
+      "errors": []
+    },
+    {
+      "id": "mk-12",
+      "moves": [
+        {
+          "name": "stand_lp",
+          "displayed": 103
+        },
+        {
+          "name": "throw",
+          "displayed": 324
+        },
+        {
+          "name": "crouch_lp",
+          "displayed": 90
+        },
+        {
+          "name": "air_lp",
+          "displayed": 135
+        },
+        {
+          "name": "nativeDirectionalPunch",
+          "displayed": 203
+        },
+        {
+          "name": "stand_hp",
+          "displayed": 103
+        },
+        {
+          "name": "near_hp",
+          "displayed": 121
+        },
+        {
+          "name": "crouch_hp",
+          "displayed": 117
+        },
+        {
+          "name": "air_hp",
+          "displayed": 135
+        },
+        {
+          "name": "stand_hk",
+          "displayed": 144
+        },
+        {
+          "name": "near_hk",
+          "displayed": 121
+        },
+        {
+          "name": "crouch_hk",
+          "displayed": 153
+        },
+        {
+          "name": "air_hk",
+          "displayed": 135
+        },
+        {
+          "name": "nativeDirectionalKick",
+          "displayed": 199
+        },
+        {
+          "name": "back_hk",
+          "displayed": 162
+        },
+        {
+          "name": "stand_lk",
+          "displayed": 144
+        },
+        {
+          "name": "crouch_lk",
+          "displayed": 99
+        },
+        {
+          "name": "air_lk",
+          "displayed": 135
+        },
+        {
+          "name": "sweep",
+          "displayed": 184
+        }
+      ],
+      "errors": []
+    },
+    {
+      "id": "mk-13",
+      "moves": [
+        {
+          "name": "stand_lp",
+          "displayed": 103
+        },
+        {
+          "name": "throw",
+          "displayed": 234
+        },
+        {
+          "name": "crouch_lp",
+          "displayed": 90
+        },
+        {
+          "name": "air_lp",
+          "displayed": 135
+        },
+        {
+          "name": "nativeDirectionalPunch",
+          "displayed": 126
+        },
+        {
+          "name": "stand_hp",
+          "displayed": 103
+        },
+        {
+          "name": "near_hp",
+          "displayed": 121
+        },
+        {
+          "name": "crouch_hp",
+          "displayed": 117
+        },
+        {
+          "name": "air_hp",
+          "displayed": 135
+        },
+        {
+          "name": "stand_hk",
+          "displayed": 144
+        },
+        {
+          "name": "near_hk",
+          "displayed": 121
+        },
+        {
+          "name": "crouch_hk",
+          "displayed": 184
+        },
+        {
+          "name": "air_hk",
+          "displayed": 130
+        },
+        {
+          "name": "nativeDirectionalKick",
+          "displayed": 199
+        },
+        {
+          "name": "back_hk",
+          "displayed": 162
+        },
+        {
+          "name": "stand_lk",
+          "displayed": 144
+        },
+        {
+          "name": "crouch_lk",
+          "displayed": 99
+        },
+        {
+          "name": "air_lk",
+          "displayed": 130
+        },
+        {
+          "name": "sweep",
+          "displayed": 184
+        }
+      ],
+      "errors": []
+    },
+    {
+      "id": "mk-14",
+      "moves": [
+        {
+          "name": "stand_lp",
+          "displayed": 103
+        },
+        {
+          "name": "throw",
+          "displayed": 198
+        },
+        {
+          "name": "crouch_lp",
+          "displayed": 90
+        },
+        {
+          "name": "air_lp",
+          "displayed": 135
+        },
+        {
+          "name": "nativeDirectionalPunch",
+          "displayed": 199
+        },
+        {
+          "name": "stand_hp",
+          "displayed": 103
+        },
+        {
+          "name": "near_hp",
+          "displayed": 121
+        },
+        {
+          "name": "crouch_hp",
+          "displayed": 117
+        },
+        {
+          "name": "air_hp",
+          "displayed": 135
+        },
+        {
+          "name": "stand_hk",
+          "displayed": 144
+        },
+        {
+          "name": "near_hk",
+          "displayed": 121
+        },
+        {
+          "name": "crouch_hk",
+          "displayed": 184
+        },
+        {
+          "name": "air_hk",
+          "displayed": 199
+        },
+        {
+          "name": "nativeDirectionalKick",
+          "displayed": 199
+        },
+        {
+          "name": "back_hk",
+          "displayed": 175
+        },
+        {
+          "name": "stand_lk",
+          "displayed": 144
+        },
+        {
+          "name": "crouch_lk",
+          "displayed": 99
+        },
+        {
+          "name": "air_lk",
+          "displayed": 199
+        },
+        {
+          "name": "sweep",
+          "displayed": 184
+        }
+      ],
+      "errors": []
+    },
+    {
+      "id": "mk-15",
+      "moves": [
+        {
+          "name": "stand_lp",
+          "displayed": 103
+        },
+        {
+          "name": "throw",
+          "displayed": 202
+        },
+        {
+          "name": "crouch_lp",
+          "displayed": 90
+        },
+        {
+          "name": "air_lp",
+          "displayed": 135
+        },
+        {
+          "name": "nativeDirectionalPunch",
+          "displayed": 199
+        },
+        {
+          "name": "stand_hp",
+          "displayed": 103
+        },
+        {
+          "name": "near_hp",
+          "displayed": 162
+        },
+        {
+          "name": "crouch_hp",
+          "displayed": 117
+        },
+        {
+          "name": "air_hp",
+          "displayed": 135
+        },
+        {
+          "name": "stand_hk",
+          "displayed": 144
+        },
+        {
+          "name": "near_hk",
+          "displayed": 121
+        },
+        {
+          "name": "crouch_hk",
+          "displayed": 184
+        },
+        {
+          "name": "air_hk",
+          "displayed": 199
+        },
+        {
+          "name": "nativeDirectionalKick",
+          "displayed": 194
+        },
+        {
+          "name": "back_hk",
+          "displayed": 162
+        },
+        {
+          "name": "stand_lk",
+          "displayed": 144
+        },
+        {
+          "name": "crouch_lk",
+          "displayed": 99
+        },
+        {
+          "name": "air_lk",
+          "displayed": 199
+        },
+        {
+          "name": "sweep",
+          "displayed": 184
+        }
+      ],
+      "errors": []
+    },
+    {
+      "id": "mk-16",
+      "moves": [
+        {
+          "name": "stand_lp",
+          "displayed": 103
+        },
+        {
+          "name": "throw",
+          "displayed": 252
+        },
+        {
+          "name": "crouch_lp",
+          "displayed": 90
+        },
+        {
+          "name": "air_lp",
+          "displayed": 135
+        },
+        {
+          "name": "nativeDirectionalPunch",
+          "displayed": 199
+        },
+        {
+          "name": "stand_hp",
+          "displayed": 103
+        },
+        {
+          "name": "near_hp",
+          "displayed": 121
+        },
+        {
+          "name": "crouch_hp",
+          "displayed": 117
+        },
+        {
+          "name": "air_hp",
+          "displayed": 135
+        },
+        {
+          "name": "stand_hk",
+          "displayed": 144
+        },
+        {
+          "name": "near_hk",
+          "displayed": 121
+        },
+        {
+          "name": "crouch_hk",
+          "displayed": 184
+        },
+        {
+          "name": "air_hk",
+          "displayed": 199
+        },
+        {
+          "name": "nativeDirectionalKick",
+          "displayed": 194
+        },
+        {
+          "name": "back_hk",
+          "displayed": 162
+        },
+        {
+          "name": "stand_lk",
+          "displayed": 144
+        },
+        {
+          "name": "crouch_lk",
+          "displayed": 99
+        },
+        {
+          "name": "air_lk",
+          "displayed": 199
+        },
+        {
+          "name": "sweep",
+          "displayed": 184
+        }
+      ],
+      "errors": []
+    },
+    {
+      "id": "mk-17",
+      "moves": [
+        {
+          "name": "stand_lp",
+          "displayed": 103
+        },
+        {
+          "name": "throw",
+          "displayed": 180
+        },
+        {
+          "name": "crouch_lp",
+          "displayed": 90
+        },
+        {
+          "name": "air_lp",
+          "displayed": 130
+        },
+        {
+          "name": "nativeDirectionalPunch",
+          "displayed": 199
+        },
+        {
+          "name": "stand_hp",
+          "displayed": 103
+        },
+        {
+          "name": "near_hp",
+          "displayed": 121
+        },
+        {
+          "name": "crouch_hp",
+          "displayed": 117
+        },
+        {
+          "name": "air_hp",
+          "displayed": 130
+        },
+        {
+          "name": "stand_hk",
+          "displayed": 144
+        },
+        {
+          "name": "near_hk",
+          "displayed": 121
+        },
+        {
+          "name": "crouch_hk",
+          "displayed": 184
+        },
+        {
+          "name": "air_hk",
+          "displayed": 199
+        },
+        {
+          "name": "nativeDirectionalKick",
+          "displayed": 194
+        },
+        {
+          "name": "back_hk",
+          "displayed": 162
+        },
+        {
+          "name": "stand_lk",
+          "displayed": 144
+        },
+        {
+          "name": "crouch_lk",
+          "displayed": 99
+        },
+        {
+          "name": "air_lk",
+          "displayed": 199
+        },
+        {
+          "name": "sweep",
+          "displayed": 184
+        }
+      ],
+      "errors": []
+    },
+    {
+      "id": "mk-19",
+      "moves": [
+        {
+          "name": "stand_lp",
+          "displayed": 103
+        },
+        {
+          "name": "throw",
+          "displayed": 266
+        },
+        {
+          "name": "crouch_lp",
+          "displayed": 90
+        },
+        {
+          "name": "air_lp",
+          "displayed": 194
+        },
+        {
+          "name": "nativeDirectionalPunch",
+          "displayed": 199
+        },
+        {
+          "name": "stand_hp",
+          "displayed": 103
+        },
+        {
+          "name": "near_hp",
+          "displayed": 139
+        },
+        {
+          "name": "crouch_hp",
+          "displayed": 117
+        },
+        {
+          "name": "air_hp",
+          "displayed": 194
+        },
+        {
+          "name": "stand_hk",
+          "displayed": 144
+        },
+        {
+          "name": "near_hk",
+          "displayed": 121
+        },
+        {
+          "name": "crouch_hk",
+          "displayed": 184
+        },
+        {
+          "name": "air_hk",
+          "displayed": 199
+        },
+        {
+          "name": "nativeDirectionalKick",
+          "displayed": 199
+        },
+        {
+          "name": "back_hk",
+          "displayed": 162
+        },
+        {
+          "name": "stand_lk",
+          "displayed": 144
+        },
+        {
+          "name": "crouch_lk",
+          "displayed": 99
+        },
+        {
+          "name": "air_lk",
+          "displayed": 199
+        },
+        {
+          "name": "sweep",
+          "displayed": 184
+        }
+      ],
+      "errors": []
+    },
+    {
+      "id": "mk-20",
+      "moves": [
+        {
+          "name": "stand_lp",
+          "displayed": 103
+        },
+        {
+          "name": "throw",
+          "displayed": 266
+        },
+        {
+          "name": "crouch_lp",
+          "displayed": 90
+        },
+        {
+          "name": "air_lp",
+          "displayed": 194
+        },
+        {
+          "name": "nativeDirectionalPunch",
+          "displayed": 199
+        },
+        {
+          "name": "stand_hp",
+          "displayed": 103
+        },
+        {
+          "name": "near_hp",
+          "displayed": 139
+        },
+        {
+          "name": "crouch_hp",
+          "displayed": 117
+        },
+        {
+          "name": "air_hp",
+          "displayed": 194
+        },
+        {
+          "name": "stand_hk",
+          "displayed": 144
+        },
+        {
+          "name": "near_hk",
+          "displayed": 121
+        },
+        {
+          "name": "crouch_hk",
+          "displayed": 184
+        },
+        {
+          "name": "air_hk",
+          "displayed": 199
+        },
+        {
+          "name": "nativeDirectionalKick",
+          "displayed": 199
+        },
+        {
+          "name": "back_hk",
+          "displayed": 162
+        },
+        {
+          "name": "stand_lk",
+          "displayed": 144
+        },
+        {
+          "name": "crouch_lk",
+          "displayed": 99
+        },
+        {
+          "name": "air_lk",
+          "displayed": 199
+        },
+        {
+          "name": "sweep",
+          "displayed": 184
+        }
+      ],
+      "errors": []
+    },
+    {
+      "id": "mk-21",
+      "moves": [
+        {
+          "name": "stand_lp",
+          "displayed": 103
+        },
+        {
+          "name": "throw",
+          "displayed": 266
+        },
+        {
+          "name": "crouch_lp",
+          "displayed": 90
+        },
+        {
+          "name": "air_lp",
+          "displayed": 194
+        },
+        {
+          "name": "nativeDirectionalPunch",
+          "displayed": 199
+        },
+        {
+          "name": "stand_hp",
+          "displayed": 103
+        },
+        {
+          "name": "near_hp",
+          "displayed": 139
+        },
+        {
+          "name": "crouch_hp",
+          "displayed": 117
+        },
+        {
+          "name": "air_hp",
+          "displayed": 194
+        },
+        {
+          "name": "stand_hk",
+          "displayed": 144
+        },
+        {
+          "name": "near_hk",
+          "displayed": 139
+        },
+        {
+          "name": "crouch_hk",
+          "displayed": 184
+        },
+        {
+          "name": "air_hk",
+          "displayed": 199
+        },
+        {
+          "name": "nativeDirectionalKick",
+          "displayed": 199
+        },
+        {
+          "name": "back_hk",
+          "displayed": 162
+        },
+        {
+          "name": "stand_lk",
+          "displayed": 144
+        },
+        {
+          "name": "crouch_lk",
+          "displayed": 99
+        },
+        {
+          "name": "air_lk",
+          "displayed": 199
+        },
+        {
+          "name": "sweep",
+          "displayed": 184
+        }
+      ],
+      "errors": []
+    },
+    {
+      "id": "human-smoke",
+      "moves": [
+        {
+          "name": "stand_lp",
+          "displayed": 103
+        },
+        {
+          "name": "throw",
+          "displayed": 266
+        },
+        {
+          "name": "crouch_lp",
+          "displayed": 90
+        },
+        {
+          "name": "air_lp",
+          "displayed": 194
+        },
+        {
+          "name": "nativeDirectionalPunch",
+          "displayed": 199
+        },
+        {
+          "name": "stand_hp",
+          "displayed": 103
+        },
+        {
+          "name": "near_hp",
+          "displayed": 121
+        },
+        {
+          "name": "crouch_hp",
+          "displayed": 117
+        },
+        {
+          "name": "air_hp",
+          "displayed": 194
+        },
+        {
+          "name": "stand_hk",
+          "displayed": 144
+        },
+        {
+          "name": "near_hk",
+          "displayed": 121
+        },
+        {
+          "name": "crouch_hk",
+          "displayed": 184
+        },
+        {
+          "name": "air_hk",
+          "displayed": 199
+        },
+        {
+          "name": "nativeDirectionalKick",
+          "displayed": 199
+        },
+        {
+          "name": "back_hk",
+          "displayed": 162
+        },
+        {
+          "name": "stand_lk",
+          "displayed": 144
+        },
+        {
+          "name": "crouch_lk",
+          "displayed": 99
+        },
+        {
+          "name": "air_lk",
+          "displayed": 199
+        },
+        {
+          "name": "nativeSweep",
+          "displayed": 139
+        }
+      ],
+      "errors": []
+    },
+    {
+      "id": "motaro",
+      "moves": [
+        {
+          "name": "punch",
+          "displayed": 171
+        },
+        {
+          "name": "kick",
+          "displayed": 249
+        }
+      ],
+      "errors": []
+    },
+    {
+      "id": "shao-kahn",
+      "moves": [
+        {
+          "name": "punch",
+          "displayed": 194
+        },
+        {
+          "name": "kick",
+          "displayed": 199
+        },
+        {
+          "name": "hammer",
+          "displayed": 194
+        }
+      ],
+      "errors": []
+    },
+    {
+      "id": "noob-saibot",
+      "moves": [
+        {
+          "name": "lp",
+          "displayed": 94
+        },
+        {
+          "name": "nativeThrow",
+          "displayed": 189
+        },
+        {
+          "name": "crouch_lp",
+          "displayed": 81
+        },
+        {
+          "name": "air_lp",
+          "displayed": 194
+        },
+        {
+          "name": "nativeDirectionalPunch",
+          "displayed": 199
+        },
+        {
+          "name": "hp",
+          "displayed": 94
+        },
+        {
+          "name": "nativeNearHP",
+          "displayed": 126
+        },
+        {
+          "name": "nativeUppercut",
+          "displayed": 108
+        },
+        {
+          "name": "air_hp",
+          "displayed": 194
+        },
+        {
+          "name": "hk",
+          "displayed": 135
+        },
+        {
+          "name": "nativeNearKnee",
+          "displayed": 126
+        },
+        {
+          "name": "crouch_hk",
+          "displayed": 175
+        },
+        {
+          "name": "air_hk",
+          "displayed": 135
+        },
+        {
+          "name": "nativeDirectionalKick",
+          "displayed": 199
+        },
+        {
+          "name": "nativeRoundhouse",
+          "displayed": 135
+        },
+        {
+          "name": "lk",
+          "displayed": 135
+        },
+        {
+          "name": "crouch_lk",
+          "displayed": 90
+        },
+        {
+          "name": "air_lk",
+          "displayed": 135
+        },
+        {
+          "name": "nativeSweep",
+          "displayed": 153
+        }
+      ],
+      "errors": []
+    }
+  ],
+  "errors": [],
+  "originalFidelityValidated": false
+}

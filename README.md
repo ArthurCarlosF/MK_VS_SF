@@ -42,6 +42,8 @@ npm test
 
 Confere os recursos dos 43 perfis de caminhada, os testes funcionais dos seis especiais do Ryu e os testes do protocolo de rede. Os testes abrem uma porta temporária e não encerram o servidor da instalação local. Outros testes e capturadores de pesquisa ainda dependem de caminhos, ferramentas e evidências da máquina de desenvolvimento; não fazem parte dessa rotina portátil. Aprovação funcional não comprova fidelidade integral aos arcades.
 
+Correções de golpes básicos em 09/12/2026: dano SF pelas tabelas originais, contato por quadro, relógio aéreo, recuperação de MK, agarrão abaixado de Zangief e rotinas básicas dos chefes. As baterias de dano/primeiro contato passaram em 1.495 casos MK e 1.360 SF. A validação integral dos golpes básicos dos 43 ainda está pendente; nenhuma caixa nova foi marcada. Consulte [o relatório de progresso](validacao-golpes-basicos/progresso.json) e [as pendências](Validacao%20dos%20golpes%20basicos.txt).
+
 ## Organização e publicação
 
 - `expansao/`: versão experimental atual, motor, recursos e rede.

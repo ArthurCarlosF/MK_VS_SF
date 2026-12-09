@@ -1,0 +1,104 @@
+{
+  "moves": [
+    {
+      "move": "crouch_lp",
+      "referenceMove": "crouchPunch",
+      "frames": 18
+    },
+    {
+      "move": "air_lp",
+      "referenceMove": "airPunch",
+      "frames": 30
+    },
+    {
+      "move": "nativeDirectionalPunch",
+      "referenceMove": "normal_airForward_lp",
+      "frames": 28
+    },
+    {
+      "move": "lp",
+      "referenceMove": "punch",
+      "frames": 21
+    },
+    {
+      "move": "nativeUppercut",
+      "referenceMove": "normal_crouch_hp",
+      "frames": 24
+    },
+    {
+      "move": "air_hp",
+      "referenceMove": "normal_airVertical_hp",
+      "frames": 30
+    },
+    {
+      "move": "hp",
+      "referenceMove": "normal_stand_hp_far",
+      "frames": 21
+    },
+    {
+      "move": "nativeNearHP",
+      "referenceMove": "normal_stand_hp_near",
+      "frames": 28
+    },
+    {
+      "move": "crouch_hk",
+      "referenceMove": "normal_crouch_lk",
+      "frames": 39
+    },
+    {
+      "move": "air_hk",
+      "referenceMove": "normal_airVertical_lk",
+      "frames": 30
+    },
+    {
+      "move": "nativeDirectionalKick",
+      "referenceMove": "normal_airForward_lk",
+      "frames": 28
+    },
+    {
+      "move": "nativeRoundhouse",
+      "referenceMove": "normal_back_lk",
+      "frames": 30
+    },
+    {
+      "move": "hk",
+      "referenceMove": "normal_stand_lk_far",
+      "frames": 30
+    },
+    {
+      "move": "nativeNearKnee",
+      "referenceMove": "normal_stand_hk_near",
+      "frames": 28
+    },
+    {
+      "move": "crouch_lk",
+      "referenceMove": "crouchKick",
+      "frames": 20
+    },
+    {
+      "move": "air_lk",
+      "referenceMove": "airKick",
+      "frames": 30
+    },
+    {
+      "move": "nativeSweep",
+      "referenceMove": "normal_back_hk",
+      "frames": 34
+    },
+    {
+      "move": "lk",
+      "referenceMove": "kick",
+      "frames": 30
+    },
+    {
+      "move": "crouch_hp",
+      "referenceMove": "normal_crouch_hp",
+      "frames": 24
+    }
+  ],
+  "pending": [],
+  "animationMaster18": "0xff935a30",
+  "animationMaster23": "0xff935a30",
+  "palette23": "0xffb059d0",
+  "romSha256": "27827b4fc48eb8e2fd2f7291ca9ef84455a54c35776d48bddb9f28152a5053da"
+}
