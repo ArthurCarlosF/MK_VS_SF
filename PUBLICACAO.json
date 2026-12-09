@@ -1,7 +1,7 @@
 {
   "version": "golpes-basicos-2026-12-09",
   "completeGame": false,
-  "included": "Elenco atual e recursos exportados; caminhada para frente e para trÃƒÆ’Ã‚Â¡s dos 43 personagens aprovada, com registros de comparaÃƒÆ’Ã‚Â§ÃƒÆ’Ã‚Â£o e conferÃƒÆ’Ã‚Âªncia na instalaÃƒÆ’Ã‚Â§ÃƒÆ’Ã‚Â£o.",
+  "included": "Elenco atual e recursos exportados; caminhada para frente e para trás dos 43 personagens aprovada, com registros de comparação e conferência na instalação.",
   "excludedDirectories": [
     ".git",
     "__pycache__",
@@ -18,11 +18,11 @@
     "trace.json"
   ],
   "notes": [
-    "ColeÃƒÆ’Ã‚Â§ÃƒÆ’Ã‚Âµes e ROMs completas nÃƒÆ’Ã‚Â£o fazem parte do repositÃƒÆ’Ã‚Â³rio.",
-    "Perfis pessoais, estados completos da memÃƒÆ’Ã‚Â³ria emulada e saves permanecem locais.",
-    "Os capturadores dependem das fontes locais; os recursos jÃƒÆ’Ã‚Â¡ exportados do protÃƒÆ’Ã‚Â³tipo estÃƒÆ’Ã‚Â£o incluÃƒÆ’Ã‚Â­dos.",
-    "A ausÃƒÆ’Ã‚Âªncia de traÃƒÆ’Ã‚Â§os brutos de captura nÃƒÆ’Ã‚Â£o implica validaÃƒÆ’Ã‚Â§ÃƒÆ’Ã‚Â£o integral ou recuperaÃƒÆ’Ã‚Â§ÃƒÆ’Ã‚Â£o de fontes originais.",
-    "Imagens brutas em provas/, capturas/ e calibracao-basicos foram omitidas; sprites exportados em quadros/ e assets/ estÃƒÆ’Ã‚Â£o incluÃƒÆ’Ã‚Â­dos."
+    "Coletâneas e ROMs completas não fazem parte do repositório.",
+    "Perfis pessoais, estados completos da memória emulada e saves permanecem locais.",
+    "Os capturadores dependem das fontes locais; os recursos já exportados do protótipo estão incluídos.",
+    "A ausência de traços brutos de captura não implica validação integral ou recuperação de fontes originais.",
+    "Imagens brutas em provas/, capturas/ e calibracao-basicos foram omitidas; sprites exportados em quadros/ e assets/ estão incluídos."
   ],
   "installationManifest": {
     "files": 3061,
@@ -32,5 +32,6 @@
   "pendingSfWalkingCharacters": 0,
   "basicAttacksOriginalFidelityValidated": false,
   "basicAttacksNewlyApprovedCheckboxes": 0,
-  "basicAttacksProgressReport": "validacao-golpes-basicos/progresso.json"
+  "basicAttacksProgressReport": "validacao-golpes-basicos/progresso.json",
+  "strictBasicValidationReport": "validacao-golpes-basicos/rigorosa-scorpion/progresso.json"
 }

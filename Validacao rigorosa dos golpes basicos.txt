@@ -1,0 +1,20 @@
+VALIDAÇÃO RIGOROSA DOS GOLPES BÁSICOS — 09/12/2026
+
+EM ANDAMENTO. Nenhuma caixa nova aprovada no plano.
+
+Scorpion: corrigido o contato no primeiro quadro de recuperação do chute giratório e a duração excessiva da janela do soco aéreo para frente. O código original confirma 16 verificações de colisão; o modelo permitia 18. Os 568 casos originais de entrada tardia, limites e defesa passaram após as correções.
+
+A reação visual de Sub-Zero a quatro golpes aéreos verticais de Scorpion recebeu poses próprias por golpe. A segunda captura independente aprovou os oito casos nos dois lados, sem divergências de poses da vítima. As demais ligações experimentais não foram ativadas.
+
+Regressões: 560 comparações R2, 400 R3 e 1.495 casos de espelho MK continuam aprovados em dano e contato. A instalação passou na conferência visual focada de Scorpion/Sub-Zero. Isto não aprova integralmente as reações, os efeitos nem o personagem.
+
+PENDÊNCIAS:
+- Concluir as demais reações visuais e físicas do Scorpion, incluindo recuo e recuperação por postura/alvo; o auditor rigoroso ainda registra divergências.
+- Conferir sangue, impactos e áudio dos golpes básicos com as capturas originais.
+- Ampliar as verificações de fronteiras não observadas, interrupções e cantos.
+- Executar e corrigir a mesma validação rigorosa personagem por personagem para os outros 42.
+
+Instalação: D:\Projetos\Mortal Kombat vs Street Fighter\expansao
+Backup desta rodada: D:\Projetos\Mortal Kombat vs Street Fighter\backups\validacao-rigorosa-basicos-20261209-150825
+Evidências: C:\Users\Pichau\Documents\ChatGPT\ALL_FIGHT\expansao-trabalho\evidencias\validacao-rigorosa-basicos-20261209
+Vídeos para publicação: D:\Projetos\Mortal Kombat vs Street Fighter\VIDEOS_PUBLICAÇÕES

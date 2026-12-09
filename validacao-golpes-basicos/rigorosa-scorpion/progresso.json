@@ -1,0 +1,93 @@
+{
+  "updatedAt": "2026-12-09T15:09:34.033025-03:00",
+  "complete": false,
+  "character": "Scorpion",
+  "newBasicCheckboxesApproved": 0,
+  "nativeLateEntryAndBoundaryWitnesses": {
+    "passed": 568,
+    "total": 568,
+    "scope": "Finite original witnesses; not every continuous active-window boundary."
+  },
+  "victimVisualSequence": {
+    "independentlyApprovedBindingKeys": 4,
+    "independentCasesBothSides": 8,
+    "trainingSource": "R2",
+    "independentSource": "R3",
+    "scope": "Sub-Zero victim pose sequence for four vertical-air basics; not the complete attack or character."
+  },
+  "regressions": {
+    "r2NativeDamageContacts": 560,
+    "r3NativeDamageContacts": 400,
+    "mkMirrorDamageContacts": 1495
+  },
+  "installedFocusedBrowser": {
+    "characters": 2,
+    "status": "PASS"
+  },
+  "installation": {
+    "installedAt": "2026-12-09T15:08:25.653927-03:00",
+    "backup": "D:\\Projetos\\Mortal Kombat vs Street Fighter\\backups\\validacao-rigorosa-basicos-20261209-150825",
+    "files": [
+      {
+        "file": "arena/basicos-reacoes-visuais-mk.js",
+        "sha256": "47cea8f243750db6c51d71d110b0f266b150ef166937fd5580b2ddaad380817e",
+        "previousSha256": null,
+        "backup": null
+      },
+      {
+        "file": "arena/basicos-janelas-scorpion.js",
+        "sha256": "a26315ef88584791f3b76580ca564420fd5ecdc20f9bbe89af86ccf3f2f83db0",
+        "previousSha256": null,
+        "backup": null
+      },
+      {
+        "file": "arena/index.html",
+        "sha256": "0d5fa5bc11f5807e842af9a652962b86bea641dcb86b374db5ab71c78416dcaa",
+        "previousSha256": "17c2af491fa61cebb5a4e20132ec675f9fad5d606d17f5fb6d88a1d20dc154f3",
+        "backup": "D:\\Projetos\\Mortal Kombat vs Street Fighter\\backups\\validacao-rigorosa-basicos-20261209-150825\\arena\\index.html"
+      },
+      {
+        "file": "rede/server.cjs",
+        "sha256": "19baebfb806bcd5ea07ae90b824217434932ba7941dd9f4c95379977e2ff804d",
+        "previousSha256": "4fab038bbf83ab1f5785ab203d3830c9569733a52a3c3c21d87cdbf1dba3f9d9",
+        "backup": "D:\\Projetos\\Mortal Kombat vs Street Fighter\\backups\\validacao-rigorosa-basicos-20261209-150825\\rede\\server.cjs"
+      },
+      {
+        "file": "arena/assets/reacoes-basicos-medidas-20261209/mk-4/reaction-basic-ff8727a0.png",
+        "sha256": "918d36d5ed7e5dfde9b8c43104a2880290bc32ebbef1612318f328def3e7e2ab",
+        "previousSha256": null,
+        "backup": null
+      },
+      {
+        "file": "arena/assets/reacoes-basicos-medidas-20261209/mk-4/reaction-basic-ff872800.png",
+        "sha256": "ec9de5906fb55db92489384caa57c4a941e42d1b92a2bbafa25f982b209777ef",
+        "previousSha256": null,
+        "backup": null
+      },
+      {
+        "file": "arena/assets/reacoes-basicos-medidas-20261209/mk-4/reaction-basic-ff872740.png",
+        "sha256": "dd7cfd3a8520d16b8b97a114d1b8ae28f9a803680e365a39acfaf8c955cae463",
+        "previousSha256": null,
+        "backup": null
+      },
+      {
+        "file": "arena/assets/reacoes-basicos-medidas-20261209/mk-4/reaction-basic-ff86cd00.png",
+        "sha256": "9c1cd1a1c0b8716e3933a7bc6de7c61d53144caa75a166a4d6b1357a64aaa926",
+        "previousSha256": null,
+        "backup": null
+      }
+    ],
+    "mainPlanChanged": false,
+    "mainPlanSha256": "22366a53f6f65d736fb41656132d8abc8a9e0ba5c795cb05a8a360f07b0b28cc",
+    "approvedVisualBindings": 4,
+    "nativeWindowWitnesses": 568,
+    "fullCharacterValidationComplete": false
+  },
+  "remaining": [
+    "Concluir as demais reações visuais e físicas do Scorpion, incluindo recuo e recuperação por postura/alvo; o auditor rigoroso ainda registra divergências.",
+    "Conferir sangue, impactos e áudio dos golpes básicos com as capturas originais.",
+    "Ampliar as verificações de fronteiras não observadas, interrupções e cantos.",
+    "Executar e corrigir a mesma validação rigorosa personagem por personagem para os outros 42."
+  ],
+  "videoDirectory": "D:\\Projetos\\Mortal Kombat vs Street Fighter\\VIDEOS_PUBLICAÇÕES"
+}

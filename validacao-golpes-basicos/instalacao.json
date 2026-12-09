@@ -69,13 +69,13 @@
     },
     {
       "file": "arena/index.html",
-      "sha256": "17c2af491fa61cebb5a4e20132ec675f9fad5d606d17f5fb6d88a1d20dc154f3",
-      "normalizedUtf8Sha256": "bdaafe89f388fd3b21c1bb9b906aeb1d82cfb6baae6d8bf498ffc017598411b7"
+      "sha256": "0d5fa5bc11f5807e842af9a652962b86bea641dcb86b374db5ab71c78416dcaa",
+      "normalizedUtf8Sha256": "9561036726ccf8f682fa7c6eace79e1a10006df64f1986f027f15d024f9150b5"
     },
     {
       "file": "rede/server.cjs",
-      "sha256": "4fab038bbf83ab1f5785ab203d3830c9569733a52a3c3c21d87cdbf1dba3f9d9",
-      "normalizedUtf8Sha256": "114ab75ad11cb13e196b01a442d5a3e4c12e96256fea2bbb55548ff0c9ad0d37"
+      "sha256": "19baebfb806bcd5ea07ae90b824217434932ba7941dd9f4c95379977e2ff804d",
+      "normalizedUtf8Sha256": "c3ca495eb75c8cb6a397cc8a59a2c3fd681d124755fc1e64899016634e2ea728"
     },
     {
       "file": "arena/assets/basicos-medidos-20261206/human-smoke/basic-ff936950.png",
@@ -4776,6 +4776,32 @@
     {
       "file": "arena/assets/basicos-recuperacao-20261209/mk-9/recovery-ff8baac0.png",
       "sha256": "99361d330126a67fc2ad8001eca8aaec2a3a9bc10b34c0f51e9249f473243fb2"
+    },
+    {
+      "file": "arena/basicos-reacoes-visuais-mk.js",
+      "sha256": "47cea8f243750db6c51d71d110b0f266b150ef166937fd5580b2ddaad380817e",
+      "normalizedUtf8Sha256": "84f63c96e544cb7f45018e09727f70dab45aae800d019e2ef35fd1483524d948"
+    },
+    {
+      "file": "arena/basicos-janelas-scorpion.js",
+      "sha256": "a26315ef88584791f3b76580ca564420fd5ecdc20f9bbe89af86ccf3f2f83db0",
+      "normalizedUtf8Sha256": "a26315ef88584791f3b76580ca564420fd5ecdc20f9bbe89af86ccf3f2f83db0"
+    },
+    {
+      "file": "arena/assets/reacoes-basicos-medidas-20261209/mk-4/reaction-basic-ff8727a0.png",
+      "sha256": "918d36d5ed7e5dfde9b8c43104a2880290bc32ebbef1612318f328def3e7e2ab"
+    },
+    {
+      "file": "arena/assets/reacoes-basicos-medidas-20261209/mk-4/reaction-basic-ff872800.png",
+      "sha256": "ec9de5906fb55db92489384caa57c4a941e42d1b92a2bbafa25f982b209777ef"
+    },
+    {
+      "file": "arena/assets/reacoes-basicos-medidas-20261209/mk-4/reaction-basic-ff872740.png",
+      "sha256": "dd7cfd3a8520d16b8b97a114d1b8ae28f9a803680e365a39acfaf8c955cae463"
+    },
+    {
+      "file": "arena/assets/reacoes-basicos-medidas-20261209/mk-4/reaction-basic-ff86cd00.png",
+      "sha256": "9c1cd1a1c0b8716e3933a7bc6de7c61d53144caa75a166a4d6b1357a64aaa926"
     }
   ]
 }

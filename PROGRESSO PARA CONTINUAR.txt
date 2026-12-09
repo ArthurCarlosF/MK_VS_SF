@@ -1,3 +1,6 @@
+ATUALIZAÇÃO DA VALIDAÇÃO RIGOROSA — 09/12/2026
+Scorpion recebeu correções verificadas de janelas e de quatro reações visuais de Sub-Zero. Os 568 casos de limites/entrada tardia passaram. A validação integral dos 43 continua pendente, e nenhuma caixa nova foi marcada. Consulte Validacao rigorosa dos golpes basicos.txt.
+
 RETOMADA — GOLPES BÁSICOS — 09/12/2026
 
 GOLPES BÁSICOS DOS 43 PERSONAGENS — 09/12/2026

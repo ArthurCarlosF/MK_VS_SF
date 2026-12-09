@@ -44,6 +44,8 @@ Confere os recursos dos 43 perfis de caminhada, os testes funcionais dos seis es
 
 Correções de golpes básicos em 09/12/2026: dano SF pelas tabelas originais, contato por quadro, relógio aéreo, recuperação de MK, agarrão abaixado de Zangief e rotinas básicas dos chefes. As baterias de dano/primeiro contato passaram em 1.495 casos MK e 1.360 SF. A validação integral dos golpes básicos dos 43 ainda está pendente; nenhuma caixa nova foi marcada. Consulte [o relatório de progresso](validacao-golpes-basicos/progresso.json) e [as pendências](Validacao%20dos%20golpes%20basicos.txt).
 
+Validação rigorosa do Scorpion: corrigidas as janelas do chute giratório e do soco aéreo para frente (568 casos originais aprovados) e quatro reações visuais de Sub-Zero conferidas em oito testes independentes. A validação completa do personagem e dos demais 42 continua pendente. Consulte [o relatório desta rodada](Validacao%20rigorosa%20dos%20golpes%20basicos.txt).
+
 ## Organização e publicação
 
 - `expansao/`: versão experimental atual, motor, recursos e rede.

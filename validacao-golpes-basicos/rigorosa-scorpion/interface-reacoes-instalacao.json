@@ -1,0 +1,184 @@
+{
+  "status": "PASS",
+  "root": "D:\\Projetos\\Mortal Kombat vs Street Fighter\\expansao",
+  "results": [
+    {
+      "id": "scorpion",
+      "moves": [
+        {
+          "name": "punch",
+          "displayed": 94
+        },
+        {
+          "name": "normal_stand_lp_near",
+          "displayed": 293
+        },
+        {
+          "name": "crouchPunch",
+          "displayed": 81
+        },
+        {
+          "name": "airPunch",
+          "displayed": 194
+        },
+        {
+          "name": "normal_airForward_lp",
+          "displayed": 199
+        },
+        {
+          "name": "normal_stand_hp_far",
+          "displayed": 94
+        },
+        {
+          "name": "normal_stand_hp_near",
+          "displayed": 126
+        },
+        {
+          "name": "normal_crouch_hp",
+          "displayed": 108
+        },
+        {
+          "name": "normal_airVertical_hp",
+          "displayed": 194
+        },
+        {
+          "name": "normal_airForward_hp",
+          "displayed": 199
+        },
+        {
+          "name": "normal_stand_lk_far",
+          "displayed": 135
+        },
+        {
+          "name": "normal_stand_lk_near",
+          "displayed": 126
+        },
+        {
+          "name": "normal_crouch_lk",
+          "displayed": 175
+        },
+        {
+          "name": "normal_airVertical_lk",
+          "displayed": 135
+        },
+        {
+          "name": "normal_airForward_lk",
+          "displayed": 199
+        },
+        {
+          "name": "normal_back_lk",
+          "displayed": 135
+        },
+        {
+          "name": "kick",
+          "displayed": 135
+        },
+        {
+          "name": "normal_stand_hk_near",
+          "displayed": 126
+        },
+        {
+          "name": "crouchKick",
+          "displayed": 90
+        },
+        {
+          "name": "airKick",
+          "displayed": 135
+        },
+        {
+          "name": "normal_airForward_hk",
+          "displayed": 199
+        },
+        {
+          "name": "normal_back_hk",
+          "displayed": 153
+        }
+      ],
+      "errors": []
+    },
+    {
+      "id": "mk-4",
+      "moves": [
+        {
+          "name": "stand_lp",
+          "displayed": 90
+        },
+        {
+          "name": "throw",
+          "displayed": 289
+        },
+        {
+          "name": "crouch_lp",
+          "displayed": 94
+        },
+        {
+          "name": "air_lp",
+          "displayed": 135
+        },
+        {
+          "name": "nativeDirectionalPunch",
+          "displayed": 126
+        },
+        {
+          "name": "stand_hp",
+          "displayed": 90
+        },
+        {
+          "name": "near_hp",
+          "displayed": 121
+        },
+        {
+          "name": "crouch_hp",
+          "displayed": 108
+        },
+        {
+          "name": "air_hp",
+          "displayed": 135
+        },
+        {
+          "name": "stand_hk",
+          "displayed": 130
+        },
+        {
+          "name": "near_hk",
+          "displayed": 135
+        },
+        {
+          "name": "crouch_hk",
+          "displayed": 175
+        },
+        {
+          "name": "air_hk",
+          "displayed": 135
+        },
+        {
+          "name": "nativeDirectionalKick",
+          "displayed": 199
+        },
+        {
+          "name": "back_hk",
+          "displayed": 175
+        },
+        {
+          "name": "stand_lk",
+          "displayed": 130
+        },
+        {
+          "name": "crouch_lk",
+          "displayed": 99
+        },
+        {
+          "name": "air_lk",
+          "displayed": 135
+        },
+        {
+          "name": "sweep",
+          "displayed": 184
+        }
+      ],
+      "errors": []
+    }
+  ],
+  "errors": [],
+  "originalFidelityValidated": false
+}

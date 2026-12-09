@@ -1,0 +1,81 @@
+{
+  "scope": "Victim pose sequence only, independent R3 source; not complete basic attack certification.",
+  "trainingRevision": "validacao-scorpion-r2-20261120",
+  "independentRevision": "validacao-scorpion-r3-20261120",
+  "keys": [
+    "scorpion|mk-4|airKick|jump|standing|hit",
+    "scorpion|mk-4|airPunch|jump|standing|hit",
+    "scorpion|mk-4|normal_airVertical_hp|jump|standing|hit",
+    "scorpion|mk-4|normal_airVertical_lk|jump|standing|hit"
+  ],
+  "comparisons": [
+    {
+      "rival": "mk-4",
+      "case": "airVertical-standing-punch",
+      "side": 1,
+      "beforeTargetPoseFailures": 9,
+      "afterTargetPoseFailures": 0,
+      "positionFailures": 0
+    },
+    {
+      "rival": "mk-4",
+      "case": "airVertical-standing-punch",
+      "side": -1,
+      "beforeTargetPoseFailures": 9,
+      "afterTargetPoseFailures": 0,
+      "positionFailures": 0
+    },
+    {
+      "rival": "mk-4",
+      "case": "airVertical-standing-punch2",
+      "side": 1,
+      "beforeTargetPoseFailures": 9,
+      "afterTargetPoseFailures": 0,
+      "positionFailures": 0
+    },
+    {
+      "rival": "mk-4",
+      "case": "airVertical-standing-punch2",
+      "side": -1,
+      "beforeTargetPoseFailures": 9,
+      "afterTargetPoseFailures": 0,
+      "positionFailures": 0
+    },
+    {
+      "rival": "mk-4",
+      "case": "airVertical-standing-kick",
+      "side": 1,
+      "beforeTargetPoseFailures": 9,
+      "afterTargetPoseFailures": 0,
+      "positionFailures": 0
+    },
+    {
+      "rival": "mk-4",
+      "case": "airVertical-standing-kick",
+      "side": -1,
+      "beforeTargetPoseFailures": 9,
+      "afterTargetPoseFailures": 0,
+      "positionFailures": 0
+    },
+    {
+      "rival": "mk-4",
+      "case": "airVertical-standing-kick2",
+      "side": 1,
+      "beforeTargetPoseFailures": 9,
+      "afterTargetPoseFailures": 0,
+      "positionFailures": 0
+    },
+    {
+      "rival": "mk-4",
+      "case": "airVertical-standing-kick2",
+      "side": -1,
+      "beforeTargetPoseFailures": 9,
+      "afterTargetPoseFailures": 0,
+      "positionFailures": 0
+    }
+  ],
+  "independentSourceSha256": {
+    "mk-4": "aee80b73021521d7851e091ef654b7c07b9a4d9492341a84fa14b7a21c0faec3",
+    "mk-1": "e3aeb4ace0f9bdcb1d2c4f5a7613ce86cbb31fcb9a0e49cc9a8d0809b72e191d"
+  }
+}

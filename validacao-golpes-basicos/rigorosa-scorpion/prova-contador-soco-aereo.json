@@ -1,0 +1,158 @@
+{
+  "romSha256": "27827b4fc48eb8e2fd2f7291ca9ef84455a54c35776d48bddb9f28152a5053da",
+  "ranges": {
+    "forwardAirPunchParameters": [
+      {
+        "address": "0xffacb310",
+        "assembly": "MOVI   201h,A0"
+      },
+      {
+        "address": "0xffacb330",
+        "assembly": "MOVE   A0,*A13(1F0h),0"
+      },
+      {
+        "address": "0xffacb350",
+        "assembly": "MOVI   Ch,A0"
+      },
+      {
+        "address": "0xffacb370",
+        "assembly": "MOVK   10h,A1"
+      },
+      {
+        "address": "0xffacb380",
+        "assembly": "MOVK   3h,A2"
+      },
+      {
+        "address": "0xffacb390",
+        "assembly": "MOVI   18h,A9"
+      },
+      {
+        "address": "0xffacb3b0",
+        "assembly": "MOVI   8000h,A3"
+      },
+      {
+        "address": "0xffacb3e0",
+        "assembly": "MOVK   4h,A4"
+      },
+      {
+        "address": "0xffacb3f0",
+        "assembly": "GETPC  A7"
+      },
+      {
+        "address": "0xffacb400",
+        "assembly": "ADDI   60h,A7"
+      },
+      {
+        "address": "0xffacb420",
+        "assembly": "MOVE   A7,-*A12,1"
+      },
+      {
+        "address": "0xffacb430",
+        "assembly": "JA     FFACBF70h"
+      }
+    ],
+    "airStrikeCounter": [
+      {
+        "address": "0xffacbf70",
+        "assembly": "MOVE   A3,*A8(20h),1"
+      },
+      {
+        "address": "0xffacbf90",
+        "assembly": "MOVE   A1,*A13(230h),0"
+      },
+      {
+        "address": "0xffacbfb0",
+        "assembly": "MOVE   A4,*A13(250h),0"
+      },
+      {
+        "address": "0xffacbfd0",
+        "assembly": "MOVE   A0,A11"
+      },
+      {
+        "address": "0xffacbfe0",
+        "assembly": "MOVE   A2,A0"
+      },
+      {
+        "address": "0xffacbff0",
+        "assembly": "CALLA  FF9BBB00h"
+      },
+      {
+        "address": "0xffacc020",
+        "assembly": "CALLA  FFB02AD0h"
+      },
+      {
+        "address": "0xffacc050",
+        "assembly": "MOVI   1h,A0"
+      },
+      {
+        "address": "0xffacc070",
+        "assembly": "CALLA  FF9697F0h"
+      },
+      {
+        "address": "0xffacc0a0",
+        "assembly": "CALLA  FF9BBCB0h"
+      },
+      {
+        "address": "0xffacc0d0",
+        "assembly": "MOVE   *A9,A0,1"
+      },
+      {
+        "address": "0xffacc0e0",
+        "assembly": "JRNE   FFACC220h"
+      },
+      {
+        "address": "0xffacc0f0",
+        "assembly": "MOVE   *A13(250h),A4,0"
+      },
+      {
+        "address": "0xffacc110",
+        "assembly": "MOVE   *A13(170h),A0,1"
+      },
+      {
+        "address": "0xffacc130",
+        "assembly": "MOVB   *A0(380h),A0"
+      },
+      {
+        "address": "0xffacc150",
+        "assembly": "CMP    A0,A4"
+      },
+      {
+        "address": "0xffacc160",
+        "assembly": "JRLE   FFACC1C0h"
+      },
+      {
+        "address": "0xffacc170",
+        "assembly": "MOVE   A11,A0"
+      },
+      {
+        "address": "0xffacc180",
+        "assembly": "CALLA  FFAFF400h"
+      },
+      {
+        "address": "0xffacc1b0",
+        "assembly": "JRC    FFACC320h"
+      },
+      {
+        "address": "0xffacc1c0",
+        "assembly": "MOVE   *A13(230h),A0,0"
+      },
+      {
+        "address": "0xffacc1e0",
+        "assembly": "DEC    A0"
+      },
+      {
+        "address": "0xffacc1f0",
+        "assembly": "MOVE   A0,*A13(230h),0"
+      },
+      {
+        "address": "0xffacc210",
+        "assembly": "JREQ   FFACC360h"
+      },
+      {
+        "address": "0xffacc220",
+        "assembly": "MOVE   *A8(60h),A0,1"
+      }
+    ]
+  },
+  "finding": "Forward airborne punch uses strike index 12 and 0x10 collision checks after animation windup. The previous 18-sample model window was too long."
+}

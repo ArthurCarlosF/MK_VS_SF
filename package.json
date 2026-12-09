@@ -2,7 +2,7 @@
   "name": "mk-vs-sf",
   "version": "0.9.3",
   "private": true,
-  "description": "ProtÃƒÆ’Ã‚Â³tipo experimental UMK3 arcade x Super Street Fighter II Turbo, com salas na rede local",
+  "description": "Protótipo experimental UMK3 arcade x Super Street Fighter II Turbo, com salas na rede local",
   "engines": {
     "node": ">=24 <25"
   },

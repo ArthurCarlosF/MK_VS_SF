@@ -1,0 +1,302 @@
+{
+  "bindings": [
+    {
+      "key": "scorpion|mk-4|airPunch|jump|standing|hit",
+      "display": "nativeBasicVisual_0",
+      "physicalProfile": "scorpion_air_airVertical_lp_late__hit",
+      "frames": 18,
+      "sourceCase": "airVertical-standing-punch",
+      "sourceFile": "evidencias\\validacao-scorpion-r2-20261120\\original\\mk-4\\trace.json",
+      "sourceSha256": "582213bb061df263808f67295ff42815c8460b2edef3b161beff6716ce790cd8",
+      "independentValidationPending": true
+    },
+    {
+      "key": "scorpion|mk-4|normal_airVertical_hp|jump|standing|hit",
+      "display": "nativeBasicVisual_1",
+      "physicalProfile": "scorpion_air_airVertical_lp_late__hit",
+      "frames": 18,
+      "sourceCase": "airVertical-standing-punch2",
+      "sourceFile": "evidencias\\validacao-scorpion-r2-20261120\\original\\mk-4\\trace.json",
+      "sourceSha256": "582213bb061df263808f67295ff42815c8460b2edef3b161beff6716ce790cd8",
+      "independentValidationPending": true
+    },
+    {
+      "key": "scorpion|mk-4|normal_airVertical_lk|jump|standing|hit",
+      "display": "nativeBasicVisual_2",
+      "physicalProfile": "scorpion_air_airVertical_hk_late__hit",
+      "frames": 18,
+      "sourceCase": "airVertical-standing-kick",
+      "sourceFile": "evidencias\\validacao-scorpion-r2-20261120\\original\\mk-4\\trace.json",
+      "sourceSha256": "582213bb061df263808f67295ff42815c8460b2edef3b161beff6716ce790cd8",
+      "independentValidationPending": true
+    },
+    {
+      "key": "scorpion|mk-4|airKick|jump|standing|hit",
+      "display": "nativeBasicVisual_3",
+      "physicalProfile": "scorpion_air_airVertical_hk_late__hit",
+      "frames": 18,
+      "sourceCase": "airVertical-standing-kick2",
+      "sourceFile": "evidencias\\validacao-scorpion-r2-20261120\\original\\mk-4\\trace.json",
+      "sourceSha256": "582213bb061df263808f67295ff42815c8460b2edef3b161beff6716ce790cd8",
+      "independentValidationPending": true
+    },
+    {
+      "key": "scorpion|mk-4|punch|ground|standing|hit",
+      "display": "nativeBasicVisual_4",
+      "physicalProfile": "scorpion_contact_lp_None",
+      "frames": 14,
+      "sourceCase": "back-standing-punch",
+      "sourceFile": "evidencias\\validacao-scorpion-r2-20261120\\original\\mk-4\\trace.json",
+      "sourceSha256": "582213bb061df263808f67295ff42815c8460b2edef3b161beff6716ce790cd8",
+      "independentValidationPending": true
+    },
+    {
+      "key": "scorpion|mk-4|normal_stand_hp_far|ground|standing|hit",
+      "display": "nativeBasicVisual_5",
+      "physicalProfile": "scorpion_far_stand_hp_far",
+      "frames": 15,
+      "sourceCase": "back-standing-punch2",
+      "sourceFile": "evidencias\\validacao-scorpion-r2-20261120\\original\\mk-4\\trace.json",
+      "sourceSha256": "582213bb061df263808f67295ff42815c8460b2edef3b161beff6716ce790cd8",
+      "independentValidationPending": true
+    },
+    {
+      "key": "scorpion|mk-4|normal_back_hk|ground|standing|hit",
+      "display": "nativeBasicVisual_6",
+      "physicalProfile": "scorpion_far_back_hk",
+      "frames": 53,
+      "sourceCase": "back-standing-kick2",
+      "sourceFile": "evidencias\\validacao-scorpion-r2-20261120\\original\\mk-4\\trace.json",
+      "sourceSha256": "582213bb061df263808f67295ff42815c8460b2edef3b161beff6716ce790cd8",
+      "independentValidationPending": true
+    },
+    {
+      "key": "scorpion|mk-4|punch|ground|standing|block",
+      "display": "nativeBasicVisual_7",
+      "physicalProfile": "scorpion_contact_lp_high",
+      "frames": 22,
+      "sourceCase": "back-guard-punch",
+      "sourceFile": "evidencias\\validacao-scorpion-r2-20261120\\original\\mk-4\\trace.json",
+      "sourceSha256": "582213bb061df263808f67295ff42815c8460b2edef3b161beff6716ce790cd8",
+      "independentValidationPending": true
+    },
+    {
+      "key": "scorpion|mk-4|normal_stand_hp_far|ground|standing|block",
+      "display": "nativeBasicVisual_8",
+      "physicalProfile": "scorpion_contact_hp_high",
+      "frames": 22,
+      "sourceCase": "back-guard-punch2",
+      "sourceFile": "evidencias\\validacao-scorpion-r2-20261120\\original\\mk-4\\trace.json",
+      "sourceSha256": "582213bb061df263808f67295ff42815c8460b2edef3b161beff6716ce790cd8",
+      "independentValidationPending": true
+    },
+    {
+      "key": "scorpion|mk-4|normal_back_lk|ground|standing|block",
+      "display": "nativeBasicVisual_9",
+      "physicalProfile": "scorpion_contact_lk_high",
+      "frames": 22,
+      "sourceCase": "back-guard-kick",
+      "sourceFile": "evidencias\\validacao-scorpion-r2-20261120\\original\\mk-4\\trace.json",
+      "sourceSha256": "582213bb061df263808f67295ff42815c8460b2edef3b161beff6716ce790cd8",
+      "independentValidationPending": true
+    },
+    {
+      "key": "scorpion|mk-4|normal_back_hk|ground|crouch|hit",
+      "display": "nativeBasicVisual_10",
+      "physicalProfile": "scorpion_contact_hk_None__target_duck",
+      "frames": 17,
+      "sourceCase": "back-crouch-kick2",
+      "sourceFile": "evidencias\\validacao-scorpion-r2-20261120\\original\\mk-4\\trace.json",
+      "sourceSha256": "582213bb061df263808f67295ff42815c8460b2edef3b161beff6716ce790cd8",
+      "independentValidationPending": true
+    },
+    {
+      "key": "scorpion|mk-4|normal_back_lk|ground|crouch|block",
+      "display": "nativeBasicVisual_11",
+      "physicalProfile": "scorpion_contact_lk_low",
+      "frames": 22,
+      "sourceCase": "back-crouchGuard-kick",
+      "sourceFile": "evidencias\\validacao-scorpion-r2-20261120\\original\\mk-4\\trace.json",
+      "sourceSha256": "582213bb061df263808f67295ff42815c8460b2edef3b161beff6716ce790cd8",
+      "independentValidationPending": true
+    },
+    {
+      "key": "scorpion|mk-4|normal_back_hk|ground|crouch|block",
+      "display": "nativeBasicVisual_12",
+      "physicalProfile": "scorpion_contact_hk_low",
+      "frames": 22,
+      "sourceCase": "back-crouchGuard-kick2",
+      "sourceFile": "evidencias\\validacao-scorpion-r2-20261120\\original\\mk-4\\trace.json",
+      "sourceSha256": "582213bb061df263808f67295ff42815c8460b2edef3b161beff6716ce790cd8",
+      "independentValidationPending": true
+    },
+    {
+      "key": "mk-4|scorpion|stand_lp|ground|standing|hit",
+      "display": "nativeBasicVisual_13",
+      "physicalProfile": "mk-4_hit",
+      "frames": 12,
+      "sourceCase": "defense-standing-standing-punch",
+      "sourceFile": "evidencias\\validacao-scorpion-r2-20261120\\original\\mk-4\\trace.json",
+      "sourceSha256": "582213bb061df263808f67295ff42815c8460b2edef3b161beff6716ce790cd8",
+      "independentValidationPending": true
+    },
+    {
+      "key": "mk-4|scorpion|stand_hp|ground|standing|hit",
+      "display": "nativeBasicVisual_14",
+      "physicalProfile": "mk-4_hit",
+      "frames": 12,
+      "sourceCase": "defense-standing-standing-punch2",
+      "sourceFile": "evidencias\\validacao-scorpion-r2-20261120\\original\\mk-4\\trace.json",
+      "sourceSha256": "582213bb061df263808f67295ff42815c8460b2edef3b161beff6716ce790cd8",
+      "independentValidationPending": true
+    },
+    {
+      "key": "mk-4|scorpion|stand_hk|ground|standing|hit",
+      "display": "nativeBasicVisual_15",
+      "physicalProfile": "mk-4_hit",
+      "frames": 12,
+      "sourceCase": "defense-standing-standing-kick",
+      "sourceFile": "evidencias\\validacao-scorpion-r2-20261120\\original\\mk-4\\trace.json",
+      "sourceSha256": "582213bb061df263808f67295ff42815c8460b2edef3b161beff6716ce790cd8",
+      "independentValidationPending": true
+    },
+    {
+      "key": "mk-4|scorpion|stand_lk|ground|standing|hit",
+      "display": "nativeBasicVisual_16",
+      "physicalProfile": "mk-4_hit",
+      "frames": 12,
+      "sourceCase": "defense-standing-standing-kick2",
+      "sourceFile": "evidencias\\validacao-scorpion-r2-20261120\\original\\mk-4\\trace.json",
+      "sourceSha256": "582213bb061df263808f67295ff42815c8460b2edef3b161beff6716ce790cd8",
+      "independentValidationPending": true
+    },
+    {
+      "key": "scorpion|mk-1|punch|ground|standing|hit",
+      "display": "nativeBasicVisual_17",
+      "physicalProfile": "scorpion_contact_lp_None",
+      "frames": 14,
+      "sourceCase": "back-standing-punch",
+      "sourceFile": "evidencias\\validacao-scorpion-r2-20261120\\original\\mk-1\\trace.json",
+      "sourceSha256": "ffc0631dbf1bc821455184cd0414f85a9f6ea7e0200cb3ed678bf7e9bb0161a7",
+      "independentValidationPending": true
+    },
+    {
+      "key": "scorpion|mk-1|normal_stand_hp_far|ground|standing|hit",
+      "display": "nativeBasicVisual_18",
+      "physicalProfile": "scorpion_far_stand_hp_far",
+      "frames": 15,
+      "sourceCase": "back-standing-punch2",
+      "sourceFile": "evidencias\\validacao-scorpion-r2-20261120\\original\\mk-1\\trace.json",
+      "sourceSha256": "ffc0631dbf1bc821455184cd0414f85a9f6ea7e0200cb3ed678bf7e9bb0161a7",
+      "independentValidationPending": true
+    },
+    {
+      "key": "scorpion|mk-1|normal_back_hk|ground|standing|hit",
+      "display": "nativeBasicVisual_19",
+      "physicalProfile": "scorpion_far_back_hk",
+      "frames": 53,
+      "sourceCase": "back-standing-kick2",
+      "sourceFile": "evidencias\\validacao-scorpion-r2-20261120\\original\\mk-1\\trace.json",
+      "sourceSha256": "ffc0631dbf1bc821455184cd0414f85a9f6ea7e0200cb3ed678bf7e9bb0161a7",
+      "independentValidationPending": true
+    },
+    {
+      "key": "scorpion|mk-1|punch|ground|standing|block",
+      "display": "nativeBasicVisual_20",
+      "physicalProfile": "scorpion_contact_lp_high",
+      "frames": 22,
+      "sourceCase": "back-guard-punch",
+      "sourceFile": "evidencias\\validacao-scorpion-r2-20261120\\original\\mk-1\\trace.json",
+      "sourceSha256": "ffc0631dbf1bc821455184cd0414f85a9f6ea7e0200cb3ed678bf7e9bb0161a7",
+      "independentValidationPending": true
+    },
+    {
+      "key": "scorpion|mk-1|normal_stand_hp_far|ground|standing|block",
+      "display": "nativeBasicVisual_21",
+      "physicalProfile": "scorpion_contact_hp_high",
+      "frames": 22,
+      "sourceCase": "back-guard-punch2",
+      "sourceFile": "evidencias\\validacao-scorpion-r2-20261120\\original\\mk-1\\trace.json",
+      "sourceSha256": "ffc0631dbf1bc821455184cd0414f85a9f6ea7e0200cb3ed678bf7e9bb0161a7",
+      "independentValidationPending": true
+    },
+    {
+      "key": "scorpion|mk-1|normal_back_lk|ground|standing|block",
+      "display": "nativeBasicVisual_22",
+      "physicalProfile": "scorpion_contact_lk_high",
+      "frames": 22,
+      "sourceCase": "back-guard-kick",
+      "sourceFile": "evidencias\\validacao-scorpion-r2-20261120\\original\\mk-1\\trace.json",
+      "sourceSha256": "ffc0631dbf1bc821455184cd0414f85a9f6ea7e0200cb3ed678bf7e9bb0161a7",
+      "independentValidationPending": true
+    },
+    {
+      "key": "scorpion|mk-1|normal_back_hk|ground|crouch|hit",
+      "display": "nativeBasicVisual_23",
+      "physicalProfile": "scorpion_contact_hk_None__target_duck",
+      "frames": 17,
+      "sourceCase": "back-crouch-kick2",
+      "sourceFile": "evidencias\\validacao-scorpion-r2-20261120\\original\\mk-1\\trace.json",
+      "sourceSha256": "ffc0631dbf1bc821455184cd0414f85a9f6ea7e0200cb3ed678bf7e9bb0161a7",
+      "independentValidationPending": true
+    },
+    {
+      "key": "scorpion|mk-1|normal_back_hk|ground|crouch|block",
+      "display": "nativeBasicVisual_24",
+      "physicalProfile": "scorpion_contact_hk_low",
+      "frames": 22,
+      "sourceCase": "back-crouchGuard-kick2",
+      "sourceFile": "evidencias\\validacao-scorpion-r2-20261120\\original\\mk-1\\trace.json",
+      "sourceSha256": "ffc0631dbf1bc821455184cd0414f85a9f6ea7e0200cb3ed678bf7e9bb0161a7",
+      "independentValidationPending": true
+    },
+    {
+      "key": "mk-1|scorpion|stand_lp|ground|standing|hit",
+      "display": "nativeBasicVisual_25",
+      "physicalProfile": "mk-1_hit",
+      "frames": 12,
+      "sourceCase": "defense-standing-standing-punch",
+      "sourceFile": "evidencias\\validacao-scorpion-r2-20261120\\original\\mk-1\\trace.json",
+      "sourceSha256": "ffc0631dbf1bc821455184cd0414f85a9f6ea7e0200cb3ed678bf7e9bb0161a7",
+      "independentValidationPending": true
+    },
+    {
+      "key": "mk-1|scorpion|stand_hk|ground|standing|hit",
+      "display": "nativeBasicVisual_26",
+      "physicalProfile": "mk-1_hit",
+      "frames": 12,
+      "sourceCase": "defense-standing-standing-kick",
+      "sourceFile": "evidencias\\validacao-scorpion-r2-20261120\\original\\mk-1\\trace.json",
+      "sourceSha256": "ffc0631dbf1bc821455184cd0414f85a9f6ea7e0200cb3ed678bf7e9bb0161a7",
+      "independentValidationPending": true
+    },
+    {
+      "key": "mk-1|scorpion|stand_lk|ground|standing|hit",
+      "display": "nativeBasicVisual_27",
+      "physicalProfile": "mk-1_hit",
+      "frames": 12,
+      "sourceCase": "defense-standing-standing-kick2",
+      "sourceFile": "evidencias\\validacao-scorpion-r2-20261120\\original\\mk-1\\trace.json",
+      "sourceSha256": "ffc0631dbf1bc821455184cd0414f85a9f6ea7e0200cb3ed678bf7e9bb0161a7",
+      "independentValidationPending": true
+    },
+    {
+      "key": "mk-1|scorpion|stand_lk|ground|crouch|hit",
+      "display": "nativeBasicVisual_28",
+      "physicalProfile": "mk-1_hit",
+      "frames": 12,
+      "sourceCase": "defense-standing-crouch-kick2",
+      "sourceFile": "evidencias\\validacao-scorpion-r2-20261120\\original\\mk-1\\trace.json",
+      "sourceSha256": "ffc0631dbf1bc821455184cd0414f85a9f6ea7e0200cb3ed678bf7e9bb0161a7",
+      "independentValidationPending": true
+    }
+  ],
+  "conflicts": [
+    {
+      "key": "scorpion|mk-1|normal_back_hk|ground|standing|hit",
+      "case": "back-guard-kick2"
+    }
+  ],
+  "enabled": 4,
+  "independentValidationComplete": false
+}
