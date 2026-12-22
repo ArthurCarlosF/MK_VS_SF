@@ -1,0 +1,153 @@
+{
+  "date": "22/12/2026",
+  "character": "scorpion",
+  "checkboxApproved": false,
+  "newCheckboxes": 0,
+  "mainPlanChanged": false,
+  "nativeR3": {
+    "pass": 220,
+    "fail": 8,
+    "noContact": 28
+  },
+  "nativeR2": {
+    "pass": 16,
+    "fail": 84,
+    "noContact": 364
+  },
+  "nativeWindows": 568,
+  "mirrorContactMK": 1495,
+  "independentContactR2": 560,
+  "independentContactR3": 400,
+  "functionalCurrent": 3970,
+  "functionalCurrentCharacters": [
+    "scorpion",
+    "mk-4",
+    "mk-1"
+  ],
+  "quickUppercutIndependentlyValidated": false,
+  "audioBloodValidated": false,
+  "completeOriginalFidelityValidated": false,
+  "remainingR3": [
+    {
+      "rival": "mk-1",
+      "case": "airVertical-standing-kick",
+      "side": 1,
+      "metrics": {
+        "positionSamples": 198,
+        "poseSamples": 37,
+        "positionFailures": 0,
+        "poseFailures": 1,
+        "missingPoses": 0,
+        "ownerPoseFailures": 0,
+        "targetPoseFailures": 1,
+        "maximumPositionError": 0.25
+      }
+    },
+    {
+      "rival": "mk-1",
+      "case": "airVertical-standing-kick",
+      "side": -1,
+      "metrics": {
+        "positionSamples": 198,
+        "poseSamples": 37,
+        "positionFailures": 0,
+        "poseFailures": 1,
+        "missingPoses": 0,
+        "ownerPoseFailures": 0,
+        "targetPoseFailures": 1,
+        "maximumPositionError": 0.25
+      }
+    },
+    {
+      "rival": "mk-1",
+      "case": "airVertical-standing-kick2",
+      "side": 1,
+      "metrics": {
+        "positionSamples": 198,
+        "poseSamples": 37,
+        "positionFailures": 0,
+        "poseFailures": 1,
+        "missingPoses": 0,
+        "ownerPoseFailures": 0,
+        "targetPoseFailures": 1,
+        "maximumPositionError": 0.25
+      }
+    },
+    {
+      "rival": "mk-1",
+      "case": "airVertical-standing-kick2",
+      "side": -1,
+      "metrics": {
+        "positionSamples": 198,
+        "poseSamples": 37,
+        "positionFailures": 0,
+        "poseFailures": 1,
+        "missingPoses": 0,
+        "ownerPoseFailures": 0,
+        "targetPoseFailures": 1,
+        "maximumPositionError": 0.25
+      }
+    },
+    {
+      "rival": "mk-1",
+      "case": "airVertical-guard-kick",
+      "side": 1,
+      "metrics": {
+        "positionSamples": 196,
+        "poseSamples": 39,
+        "positionFailures": 12,
+        "poseFailures": 0,
+        "missingPoses": 0,
+        "ownerPoseFailures": 0,
+        "targetPoseFailures": 0,
+        "maximumPositionError": 7
+      }
+    },
+    {
+      "rival": "mk-1",
+      "case": "airVertical-guard-kick",
+      "side": -1,
+      "metrics": {
+        "positionSamples": 196,
+        "poseSamples": 39,
+        "positionFailures": 12,
+        "poseFailures": 0,
+        "missingPoses": 0,
+        "ownerPoseFailures": 0,
+        "targetPoseFailures": 0,
+        "maximumPositionError": 7
+      }
+    },
+    {
+      "rival": "mk-1",
+      "case": "airVertical-guard-kick2",
+      "side": 1,
+      "metrics": {
+        "positionSamples": 196,
+        "poseSamples": 39,
+        "positionFailures": 12,
+        "poseFailures": 0,
+        "missingPoses": 0,
+        "ownerPoseFailures": 0,
+        "targetPoseFailures": 0,
+        "maximumPositionError": 7
+      }
+    },
+    {
+      "rival": "mk-1",
+      "case": "airVertical-guard-kick2",
+      "side": -1,
+      "metrics": {
+        "positionSamples": 196,
+        "poseSamples": 39,
+        "positionFailures": 12,
+        "poseFailures": 0,
+        "missingPoses": 0,
+        "ownerPoseFailures": 0,
+        "targetPoseFailures": 0,
+        "maximumPositionError": 7
+      }
+    }
+  ],
+  "backup": "D:\\Projetos\\Mortal Kombat vs Street Fighter\\backups\\reacoes-basicos-20261222-083255"
+}

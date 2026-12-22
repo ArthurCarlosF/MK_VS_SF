@@ -1,0 +1,42 @@
+[
+  {
+    "sourceCase": "airVertical_lp_late__block",
+    "moves": [
+      "airPunch",
+      "normal_airVertical_hp"
+    ],
+    "sourceSha256": "f31ac2df3f26e97c067bd89ead7cac00d3dc58478b53a449d12df25e9c1bb28b",
+    "samples": 22,
+    "nativePush": 24.0
+  },
+  {
+    "sourceCase": "airVertical_hk_late__block",
+    "moves": [
+      "airKick",
+      "normal_airVertical_lk"
+    ],
+    "sourceSha256": "b3546ba3dd91aca40eb0497b00f8f45e0291ac2a991a511c59aa7a241f788432",
+    "samples": 22,
+    "nativePush": 24.0
+  },
+  {
+    "sourceCase": "airForward_lp_late__block",
+    "moves": [
+      "normal_airForward_lp",
+      "normal_airForward_hp"
+    ],
+    "sourceSha256": "84f8aa35f0d7ab0991f83010b6bba76a4c6c474131d9d473eb4f7f45084b4a0c",
+    "samples": 22,
+    "nativePush": 24.0
+  },
+  {
+    "sourceCase": "airForward_hk_late__block",
+    "moves": [
+      "normal_airForward_lk",
+      "normal_airForward_hk"
+    ],
+    "sourceSha256": "d0e1b0fbd0348f01f1358a2ec1a4dc6919090047a7ac32a6442858000cf7950a",
+    "samples": 22,
+    "nativePush": 24.0
+  }
+]

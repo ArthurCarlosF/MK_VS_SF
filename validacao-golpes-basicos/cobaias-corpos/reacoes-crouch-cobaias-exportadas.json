@@ -1,0 +1,146 @@
+[
+  {
+    "character": "mk-4",
+    "move": "crouch_lp",
+    "outcome": "hit",
+    "profile": "nativeCrouch_mk-4_lp_hit",
+    "samples": 13,
+    "source": "basicos-nativos-frescos-20261206\\mk-4\\provas\\crouch_close_lp\\trace.json",
+    "sourceSha256": "965d3e4a3e4d29d1ebc47e383700d93f18b504ff125965f1f39ba2964f5501f0"
+  },
+  {
+    "character": "mk-4",
+    "move": "crouch_lp",
+    "outcome": "block",
+    "profile": "nativeCrouch_mk-4_lp_block",
+    "samples": 13,
+    "source": "basicos-nativos-frescos-20261206\\mk-4\\provas\\crouch_guard_lp\\trace.json",
+    "sourceSha256": "24aaecf0eb5672e6433ab033e1acb456cda4e7a55d55c705fc13122a7d788089"
+  },
+  {
+    "character": "mk-4",
+    "move": "crouch_hp",
+    "outcome": "hit",
+    "profile": "nativeCrouch_mk-4_hp_hit",
+    "samples": 96,
+    "source": "basicos-nativos-frescos-20261206\\mk-4\\provas\\crouch_close_hp\\trace.json",
+    "sourceSha256": "2d53659dd54787436e86197df43ffe07afdecfc4c8f44bb26b23a108d7b8406f"
+  },
+  {
+    "character": "mk-4",
+    "move": "crouch_hp",
+    "outcome": "block",
+    "profile": "nativeCrouch_mk-4_hp_block",
+    "samples": 17,
+    "source": "basicos-nativos-frescos-20261206\\mk-4\\provas\\crouch_guard_hp\\trace.json",
+    "sourceSha256": "ab9190c595672683f23aedccffe7240800db5e93804d85f0b3945e5c3eadd025"
+  },
+  {
+    "character": "mk-4",
+    "move": "crouch_hk",
+    "outcome": "hit",
+    "profile": "nativeCrouch_mk-4_hk_hit",
+    "samples": 13,
+    "source": "basicos-nativos-frescos-20261206\\mk-4\\provas\\crouch_close_hk\\trace.json",
+    "sourceSha256": "c3d4339847c4818206ea7752f850b347081e5c40d58c6e595f0e395d6a78f3bf"
+  },
+  {
+    "character": "mk-4",
+    "move": "crouch_hk",
+    "outcome": "block",
+    "profile": "nativeCrouch_mk-4_hk_block",
+    "samples": 13,
+    "source": "basicos-nativos-frescos-20261206\\mk-4\\provas\\crouch_guard_hk\\trace.json",
+    "sourceSha256": "e82594d60bf26f39f1279ab9517be8bc2e5491471e2fbf5949eec4b62f1db4ca"
+  },
+  {
+    "character": "mk-4",
+    "move": "crouch_lk",
+    "outcome": "hit",
+    "profile": "nativeCrouch_mk-4_lk_hit",
+    "samples": 13,
+    "source": "basicos-nativos-frescos-20261206\\mk-4\\provas\\crouch_close_lk\\trace.json",
+    "sourceSha256": "aad76c235e9204774d495089351001ac80ae997be0fff1a4d095cbdb7702889c"
+  },
+  {
+    "character": "mk-4",
+    "move": "crouch_lk",
+    "outcome": "block",
+    "profile": "nativeCrouch_mk-4_lk_block",
+    "samples": 13,
+    "source": "basicos-nativos-frescos-20261206\\mk-4\\provas\\crouch_guard_lk\\trace.json",
+    "sourceSha256": "a6a20f81dea467d594e22b4869e7b9d1eab99f7bdbc26a064306c985cd6ce3fd"
+  },
+  {
+    "character": "mk-1",
+    "move": "crouch_lp",
+    "outcome": "hit",
+    "profile": "nativeCrouch_mk-1_lp_hit",
+    "samples": 13,
+    "source": "basicos-nativos-frescos-20261206\\mk-1\\provas\\crouch_close_lp\\trace.json",
+    "sourceSha256": "295c2cc9a1c20793d103f1dbba38c1c617b25eddbae6e8f2bedd55a7bef6d833"
+  },
+  {
+    "character": "mk-1",
+    "move": "crouch_lp",
+    "outcome": "block",
+    "profile": "nativeCrouch_mk-1_lp_block",
+    "samples": 13,
+    "source": "basicos-nativos-frescos-20261206\\mk-1\\provas\\crouch_guard_lp\\trace.json",
+    "sourceSha256": "fc792a5159196b48c3bc619943ef806c49c1c3516da2ebcab9b62b18f0cb58db"
+  },
+  {
+    "character": "mk-1",
+    "move": "crouch_hp",
+    "outcome": "hit",
+    "profile": "nativeCrouch_mk-1_hp_hit",
+    "samples": 96,
+    "source": "basicos-nativos-frescos-20261206\\mk-1\\provas\\crouch_close_hp\\trace.json",
+    "sourceSha256": "5047f6ae5d910f9bb73dff95df594411059a4b5f7167b1dfb43537e6eeca491d"
+  },
+  {
+    "character": "mk-1",
+    "move": "crouch_hp",
+    "outcome": "block",
+    "profile": "nativeCrouch_mk-1_hp_block",
+    "samples": 17,
+    "source": "basicos-nativos-frescos-20261206\\mk-1\\provas\\crouch_guard_hp\\trace.json",
+    "sourceSha256": "5c91aece8749a9e48c1fc4d35b6afd984d52090a9ba3b4e3ce4d820f2c758295"
+  },
+  {
+    "character": "mk-1",
+    "move": "crouch_hk",
+    "outcome": "hit",
+    "profile": "nativeCrouch_mk-1_hk_hit",
+    "samples": 13,
+    "source": "basicos-nativos-frescos-20261206\\mk-1\\provas\\crouch_close_hk\\trace.json",
+    "sourceSha256": "f36f1dd00a9935af69202c717fddc8e5ec3aca108adc799339770d263637d8ee"
+  },
+  {
+    "character": "mk-1",
+    "move": "crouch_hk",
+    "outcome": "block",
+    "profile": "nativeCrouch_mk-1_hk_block",
+    "samples": 13,
+    "source": "basicos-nativos-frescos-20261206\\mk-1\\provas\\crouch_guard_hk\\trace.json",
+    "sourceSha256": "c2dc383991cdd0e10f8ea554d0a5517cd1e7e3282ac169ecfe11df6faa034d4c"
+  },
+  {
+    "character": "mk-1",
+    "move": "crouch_lk",
+    "outcome": "hit",
+    "profile": "nativeCrouch_mk-1_lk_hit",
+    "samples": 13,
+    "source": "basicos-nativos-frescos-20261206\\mk-1\\provas\\crouch_close_lk\\trace.json",
+    "sourceSha256": "28621b1b2e1dd70e907786f07c89f367a969759d6fc536a0c9f75afafd8e3364"
+  },
+  {
+    "character": "mk-1",
+    "move": "crouch_lk",
+    "outcome": "block",
+    "profile": "nativeCrouch_mk-1_lk_block",
+    "samples": 13,
+    "source": "basicos-nativos-frescos-20261206\\mk-1\\provas\\crouch_guard_lk\\trace.json",
+    "sourceSha256": "ff150845f67a5b2448363d5aba4f7e11d96e77ab72043f1ec795172d344ec70c"
+  }
+]

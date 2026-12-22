@@ -1,0 +1,1533 @@
+{
+  "bindings": [
+    {
+      "target": "mk-4",
+      "sourceProfile": "scorpion_airForward_hk",
+      "families": [
+        30,
+        33,
+        130
+      ],
+      "frames": 69,
+      "priorFrames": [
+        0,
+        1
+      ]
+    },
+    {
+      "target": "mk-4",
+      "sourceProfile": "scorpion_airForward_hp",
+      "families": [
+        28
+      ],
+      "frames": 18,
+      "priorFrames": [
+        0
+      ]
+    },
+    {
+      "target": "mk-4",
+      "sourceProfile": "scorpion_airForward_lk",
+      "families": [
+        30,
+        33,
+        130
+      ],
+      "frames": 69,
+      "priorFrames": [
+        0,
+        1
+      ]
+    },
+    {
+      "target": "mk-4",
+      "sourceProfile": "scorpion_airForward_lp",
+      "families": [
+        28
+      ],
+      "frames": 18,
+      "priorFrames": [
+        0
+      ]
+    },
+    {
+      "target": "mk-4",
+      "sourceProfile": "scorpion_air_airForward_hk_late__hit",
+      "families": [
+        30,
+        33,
+        130
+      ],
+      "frames": 69,
+      "priorFrames": [
+        0,
+        1
+      ]
+    },
+    {
+      "target": "mk-4",
+      "sourceProfile": "scorpion_air_airForward_lp_late__hit",
+      "families": [
+        28
+      ],
+      "frames": 18,
+      "priorFrames": [
+        0
+      ]
+    },
+    {
+      "target": "mk-4",
+      "sourceProfile": "scorpion_air_airVertical_hk_late__hit",
+      "families": [
+        28
+      ],
+      "frames": 18,
+      "priorFrames": [
+        0
+      ]
+    },
+    {
+      "target": "mk-4",
+      "sourceProfile": "scorpion_air_airVertical_lp_late__hit",
+      "families": [
+        28
+      ],
+      "frames": 18,
+      "priorFrames": [
+        0
+      ]
+    },
+    {
+      "target": "mk-4",
+      "sourceProfile": "scorpion_contact_hk_high",
+      "families": [
+        12
+      ],
+      "frames": 22,
+      "priorFrames": []
+    },
+    {
+      "target": "mk-4",
+      "sourceProfile": "scorpion_contact_hk_low",
+      "families": [
+        4,
+        6,
+        12
+      ],
+      "frames": 22,
+      "priorFrames": []
+    },
+    {
+      "target": "mk-4",
+      "sourceProfile": "scorpion_contact_hk_None",
+      "families": [
+        28
+      ],
+      "frames": 18,
+      "priorFrames": [
+        0
+      ]
+    },
+    {
+      "target": "mk-4",
+      "sourceProfile": "scorpion_contact_hk_None__target_duck",
+      "families": [
+        4,
+        28
+      ],
+      "frames": 17,
+      "priorFrames": []
+    },
+    {
+      "target": "mk-4",
+      "sourceProfile": "scorpion_contact_hp_high",
+      "families": [
+        12
+      ],
+      "frames": 22,
+      "priorFrames": []
+    },
+    {
+      "target": "mk-4",
+      "sourceProfile": "scorpion_contact_hp_low",
+      "families": [
+        4,
+        6,
+        12
+      ],
+      "frames": 22,
+      "priorFrames": []
+    },
+    {
+      "target": "mk-4",
+      "sourceProfile": "scorpion_contact_hp_None",
+      "families": [
+        28
+      ],
+      "frames": 18,
+      "priorFrames": [
+        0
+      ]
+    },
+    {
+      "target": "mk-4",
+      "sourceProfile": "scorpion_contact_lk_high",
+      "families": [
+        12
+      ],
+      "frames": 22,
+      "priorFrames": []
+    },
+    {
+      "target": "mk-4",
+      "sourceProfile": "scorpion_contact_lk_low",
+      "families": [
+        4,
+        6,
+        12
+      ],
+      "frames": 22,
+      "priorFrames": []
+    },
+    {
+      "target": "mk-4",
+      "sourceProfile": "scorpion_contact_lk_None",
+      "families": [
+        28
+      ],
+      "frames": 18,
+      "priorFrames": [
+        0
+      ]
+    },
+    {
+      "target": "mk-4",
+      "sourceProfile": "scorpion_contact_lp_high",
+      "families": [
+        12
+      ],
+      "frames": 22,
+      "priorFrames": []
+    },
+    {
+      "target": "mk-4",
+      "sourceProfile": "scorpion_contact_lp_low",
+      "families": [
+        4,
+        6,
+        12
+      ],
+      "frames": 22,
+      "priorFrames": []
+    },
+    {
+      "target": "mk-4",
+      "sourceProfile": "scorpion_contact_lp_None",
+      "families": [
+        29
+      ],
+      "frames": 14,
+      "priorFrames": [
+        0
+      ]
+    },
+    {
+      "target": "mk-4",
+      "sourceProfile": "scorpion_corner_hk_block",
+      "families": [
+        12
+      ],
+      "frames": 22,
+      "priorFrames": []
+    },
+    {
+      "target": "mk-4",
+      "sourceProfile": "scorpion_corner_hk_hit",
+      "families": [
+        29
+      ],
+      "frames": 18,
+      "priorFrames": [
+        0
+      ]
+    },
+    {
+      "target": "mk-4",
+      "sourceProfile": "scorpion_corner_hp_block",
+      "families": [
+        12
+      ],
+      "frames": 22,
+      "priorFrames": []
+    },
+    {
+      "target": "mk-4",
+      "sourceProfile": "scorpion_corner_lp_block",
+      "families": [
+        12
+      ],
+      "frames": 22,
+      "priorFrames": []
+    },
+    {
+      "target": "mk-4",
+      "sourceProfile": "scorpion_corner_lp_hit",
+      "families": [
+        29
+      ],
+      "frames": 14,
+      "priorFrames": [
+        0
+      ]
+    },
+    {
+      "target": "mk-4",
+      "sourceProfile": "scorpion_crouch_contact_hk_high",
+      "families": [
+        12
+      ],
+      "frames": 22,
+      "priorFrames": []
+    },
+    {
+      "target": "mk-4",
+      "sourceProfile": "scorpion_crouch_contact_hk_low",
+      "families": [
+        4,
+        6,
+        12
+      ],
+      "frames": 22,
+      "priorFrames": []
+    },
+    {
+      "target": "mk-4",
+      "sourceProfile": "scorpion_crouch_contact_hk_None",
+      "families": [
+        29
+      ],
+      "frames": 14,
+      "priorFrames": [
+        0
+      ]
+    },
+    {
+      "target": "mk-4",
+      "sourceProfile": "scorpion_crouch_contact_hp_high",
+      "families": [
+        12
+      ],
+      "frames": 26,
+      "priorFrames": []
+    },
+    {
+      "target": "mk-4",
+      "sourceProfile": "scorpion_crouch_contact_hp_low",
+      "families": [
+        4,
+        6,
+        12
+      ],
+      "frames": 26,
+      "priorFrames": []
+    },
+    {
+      "target": "mk-4",
+      "sourceProfile": "scorpion_crouch_contact_hp_None",
+      "families": [
+        30,
+        33,
+        130
+      ],
+      "frames": 96,
+      "priorFrames": [
+        0
+      ]
+    },
+    {
+      "target": "mk-4",
+      "sourceProfile": "scorpion_crouch_contact_lk_high",
+      "families": [
+        12
+      ],
+      "frames": 22,
+      "priorFrames": []
+    },
+    {
+      "target": "mk-4",
+      "sourceProfile": "scorpion_crouch_contact_lk_low",
+      "families": [
+        4,
+        6
+      ],
+      "frames": 20,
+      "priorFrames": []
+    },
+    {
+      "target": "mk-4",
+      "sourceProfile": "scorpion_crouch_contact_lk_None",
+      "families": [
+        29
+      ],
+      "frames": 14,
+      "priorFrames": [
+        0
+      ]
+    },
+    {
+      "target": "mk-4",
+      "sourceProfile": "scorpion_crouch_contact_lp_high",
+      "families": [
+        12
+      ],
+      "frames": 22,
+      "priorFrames": []
+    },
+    {
+      "target": "mk-4",
+      "sourceProfile": "scorpion_crouch_contact_lp_low",
+      "families": [
+        4,
+        6,
+        12
+      ],
+      "frames": 22,
+      "priorFrames": []
+    },
+    {
+      "target": "mk-4",
+      "sourceProfile": "scorpion_crouch_contact_lp_None",
+      "families": [
+        29
+      ],
+      "frames": 14,
+      "priorFrames": [
+        0
+      ]
+    },
+    {
+      "target": "mk-4",
+      "sourceProfile": "scorpion_stand_hk_near",
+      "families": [
+        28
+      ],
+      "frames": 18,
+      "priorFrames": [
+        0
+      ]
+    },
+    {
+      "target": "mk-4",
+      "sourceProfile": "scorpion_stand_hp_near",
+      "families": [
+        28
+      ],
+      "frames": 18,
+      "priorFrames": [
+        0
+      ]
+    },
+    {
+      "target": "mk-4",
+      "sourceProfile": "scorpion_stand_lk_near",
+      "families": [
+        28
+      ],
+      "frames": 18,
+      "priorFrames": [
+        0
+      ]
+    },
+    {
+      "target": "mk-4",
+      "sourceProfile": "scorpion_chain_confirm_elbows_False",
+      "families": [
+        28
+      ],
+      "frames": 21,
+      "priorFrames": []
+    },
+    {
+      "target": "mk-4",
+      "sourceProfile": "scorpion_chain_confirm_elbows_True",
+      "families": [
+        12
+      ],
+      "frames": 22,
+      "priorFrames": []
+    },
+    {
+      "target": "mk-4",
+      "sourceProfile": "scorpion_chain_confirm_triple_False",
+      "families": [
+        28
+      ],
+      "frames": 21,
+      "priorFrames": []
+    },
+    {
+      "target": "mk-4",
+      "sourceProfile": "scorpion_chain_confirm_triple_True",
+      "families": [
+        12
+      ],
+      "frames": 22,
+      "priorFrames": []
+    },
+    {
+      "target": "mk-4",
+      "sourceProfile": "scorpion_chain_confirm_four_False",
+      "families": [
+        28,
+        30,
+        33,
+        130
+      ],
+      "frames": 65,
+      "priorFrames": []
+    },
+    {
+      "target": "mk-4",
+      "sourceProfile": "scorpion_chain_confirm_four_True",
+      "families": [
+        12
+      ],
+      "frames": 22,
+      "priorFrames": []
+    },
+    {
+      "target": "mk-4",
+      "sourceProfile": "scorpion_chain_confirm_knees_False",
+      "families": [
+        28
+      ],
+      "frames": 21,
+      "priorFrames": []
+    },
+    {
+      "target": "mk-4",
+      "sourceProfile": "scorpion_chain_confirm_knees_True",
+      "families": [
+        12
+      ],
+      "frames": 22,
+      "priorFrames": []
+    },
+    {
+      "target": "mk-4",
+      "sourceProfile": "scorpion_chain_hp_near_guard_None",
+      "families": [
+        12
+      ],
+      "frames": 22,
+      "priorFrames": []
+    },
+    {
+      "target": "mk-4",
+      "sourceProfile": "nativeAirBlock_airVertical_lp_late__block",
+      "families": [
+        12
+      ],
+      "frames": 22,
+      "priorFrames": []
+    },
+    {
+      "target": "mk-4",
+      "sourceProfile": "nativeAirBlock_airVertical_hk_late__block",
+      "families": [
+        12
+      ],
+      "frames": 22,
+      "priorFrames": []
+    },
+    {
+      "target": "mk-4",
+      "sourceProfile": "nativeAirBlock_airForward_lp_late__block",
+      "families": [
+        12
+      ],
+      "frames": 22,
+      "priorFrames": []
+    },
+    {
+      "target": "mk-4",
+      "sourceProfile": "nativeAirBlock_airForward_hk_late__block",
+      "families": [
+        12
+      ],
+      "frames": 22,
+      "priorFrames": []
+    },
+    {
+      "target": "mk-1",
+      "sourceProfile": "scorpion_airForward_hk",
+      "families": [
+        30,
+        33,
+        130
+      ],
+      "frames": 69,
+      "priorFrames": [
+        0,
+        1
+      ]
+    },
+    {
+      "target": "mk-1",
+      "sourceProfile": "scorpion_airForward_hp",
+      "families": [
+        28
+      ],
+      "frames": 18,
+      "priorFrames": [
+        0
+      ]
+    },
+    {
+      "target": "mk-1",
+      "sourceProfile": "scorpion_airForward_lk",
+      "families": [
+        30,
+        33,
+        130
+      ],
+      "frames": 69,
+      "priorFrames": [
+        0,
+        1
+      ]
+    },
+    {
+      "target": "mk-1",
+      "sourceProfile": "scorpion_airForward_lp",
+      "families": [
+        28
+      ],
+      "frames": 18,
+      "priorFrames": [
+        0
+      ]
+    },
+    {
+      "target": "mk-1",
+      "sourceProfile": "scorpion_air_airForward_hk_late__hit",
+      "families": [
+        30,
+        33,
+        130
+      ],
+      "frames": 69,
+      "priorFrames": [
+        0,
+        1
+      ]
+    },
+    {
+      "target": "mk-1",
+      "sourceProfile": "scorpion_air_airForward_lp_late__hit",
+      "families": [
+        28
+      ],
+      "frames": 18,
+      "priorFrames": [
+        0
+      ]
+    },
+    {
+      "target": "mk-1",
+      "sourceProfile": "scorpion_air_airVertical_hk_late__hit",
+      "families": [
+        28
+      ],
+      "frames": 18,
+      "priorFrames": [
+        0
+      ]
+    },
+    {
+      "target": "mk-1",
+      "sourceProfile": "scorpion_air_airVertical_lp_late__hit",
+      "families": [
+        28
+      ],
+      "frames": 18,
+      "priorFrames": [
+        0
+      ]
+    },
+    {
+      "target": "mk-1",
+      "sourceProfile": "scorpion_contact_hk_high",
+      "families": [
+        12
+      ],
+      "frames": 22,
+      "priorFrames": []
+    },
+    {
+      "target": "mk-1",
+      "sourceProfile": "scorpion_contact_hk_low",
+      "families": [
+        4,
+        6,
+        12
+      ],
+      "frames": 22,
+      "priorFrames": []
+    },
+    {
+      "target": "mk-1",
+      "sourceProfile": "scorpion_contact_hk_None",
+      "families": [
+        28
+      ],
+      "frames": 18,
+      "priorFrames": [
+        0
+      ]
+    },
+    {
+      "target": "mk-1",
+      "sourceProfile": "scorpion_contact_hk_None__target_duck",
+      "families": [
+        4,
+        28
+      ],
+      "frames": 17,
+      "priorFrames": []
+    },
+    {
+      "target": "mk-1",
+      "sourceProfile": "scorpion_contact_hp_high",
+      "families": [
+        12
+      ],
+      "frames": 22,
+      "priorFrames": []
+    },
+    {
+      "target": "mk-1",
+      "sourceProfile": "scorpion_contact_hp_low",
+      "families": [
+        4,
+        6,
+        12
+      ],
+      "frames": 22,
+      "priorFrames": []
+    },
+    {
+      "target": "mk-1",
+      "sourceProfile": "scorpion_contact_hp_None",
+      "families": [
+        28
+      ],
+      "frames": 18,
+      "priorFrames": [
+        0
+      ]
+    },
+    {
+      "target": "mk-1",
+      "sourceProfile": "scorpion_contact_lk_high",
+      "families": [
+        12
+      ],
+      "frames": 22,
+      "priorFrames": []
+    },
+    {
+      "target": "mk-1",
+      "sourceProfile": "scorpion_contact_lk_low",
+      "families": [
+        4,
+        6,
+        12
+      ],
+      "frames": 22,
+      "priorFrames": []
+    },
+    {
+      "target": "mk-1",
+      "sourceProfile": "scorpion_contact_lk_None",
+      "families": [
+        28
+      ],
+      "frames": 18,
+      "priorFrames": [
+        0
+      ]
+    },
+    {
+      "target": "mk-1",
+      "sourceProfile": "scorpion_contact_lp_high",
+      "families": [
+        12
+      ],
+      "frames": 22,
+      "priorFrames": []
+    },
+    {
+      "target": "mk-1",
+      "sourceProfile": "scorpion_contact_lp_low",
+      "families": [
+        4,
+        6,
+        12
+      ],
+      "frames": 22,
+      "priorFrames": []
+    },
+    {
+      "target": "mk-1",
+      "sourceProfile": "scorpion_contact_lp_None",
+      "families": [
+        29
+      ],
+      "frames": 14,
+      "priorFrames": [
+        0
+      ]
+    },
+    {
+      "target": "mk-1",
+      "sourceProfile": "scorpion_corner_hk_block",
+      "families": [
+        12
+      ],
+      "frames": 22,
+      "priorFrames": []
+    },
+    {
+      "target": "mk-1",
+      "sourceProfile": "scorpion_corner_hk_hit",
+      "families": [
+        29
+      ],
+      "frames": 18,
+      "priorFrames": [
+        0
+      ]
+    },
+    {
+      "target": "mk-1",
+      "sourceProfile": "scorpion_corner_hp_block",
+      "families": [
+        12
+      ],
+      "frames": 22,
+      "priorFrames": []
+    },
+    {
+      "target": "mk-1",
+      "sourceProfile": "scorpion_corner_lp_block",
+      "families": [
+        12
+      ],
+      "frames": 22,
+      "priorFrames": []
+    },
+    {
+      "target": "mk-1",
+      "sourceProfile": "scorpion_corner_lp_hit",
+      "families": [
+        29
+      ],
+      "frames": 14,
+      "priorFrames": [
+        0
+      ]
+    },
+    {
+      "target": "mk-1",
+      "sourceProfile": "scorpion_crouch_contact_hk_high",
+      "families": [
+        12
+      ],
+      "frames": 22,
+      "priorFrames": []
+    },
+    {
+      "target": "mk-1",
+      "sourceProfile": "scorpion_crouch_contact_hk_low",
+      "families": [
+        4,
+        6,
+        12
+      ],
+      "frames": 22,
+      "priorFrames": []
+    },
+    {
+      "target": "mk-1",
+      "sourceProfile": "scorpion_crouch_contact_hk_None",
+      "families": [
+        29
+      ],
+      "frames": 14,
+      "priorFrames": [
+        0
+      ]
+    },
+    {
+      "target": "mk-1",
+      "sourceProfile": "scorpion_crouch_contact_hp_high",
+      "families": [
+        12
+      ],
+      "frames": 26,
+      "priorFrames": []
+    },
+    {
+      "target": "mk-1",
+      "sourceProfile": "scorpion_crouch_contact_hp_low",
+      "families": [
+        4,
+        6,
+        12
+      ],
+      "frames": 26,
+      "priorFrames": []
+    },
+    {
+      "target": "mk-1",
+      "sourceProfile": "scorpion_crouch_contact_hp_None",
+      "families": [
+        30,
+        33,
+        130
+      ],
+      "frames": 96,
+      "priorFrames": [
+        0
+      ]
+    },
+    {
+      "target": "mk-1",
+      "sourceProfile": "scorpion_crouch_contact_lk_high",
+      "families": [
+        12
+      ],
+      "frames": 22,
+      "priorFrames": []
+    },
+    {
+      "target": "mk-1",
+      "sourceProfile": "scorpion_crouch_contact_lk_low",
+      "families": [
+        4,
+        6
+      ],
+      "frames": 20,
+      "priorFrames": []
+    },
+    {
+      "target": "mk-1",
+      "sourceProfile": "scorpion_crouch_contact_lk_None",
+      "families": [
+        29
+      ],
+      "frames": 14,
+      "priorFrames": [
+        0
+      ]
+    },
+    {
+      "target": "mk-1",
+      "sourceProfile": "scorpion_crouch_contact_lp_high",
+      "families": [
+        12
+      ],
+      "frames": 22,
+      "priorFrames": []
+    },
+    {
+      "target": "mk-1",
+      "sourceProfile": "scorpion_crouch_contact_lp_low",
+      "families": [
+        4,
+        6,
+        12
+      ],
+      "frames": 22,
+      "priorFrames": []
+    },
+    {
+      "target": "mk-1",
+      "sourceProfile": "scorpion_crouch_contact_lp_None",
+      "families": [
+        29
+      ],
+      "frames": 14,
+      "priorFrames": [
+        0
+      ]
+    },
+    {
+      "target": "mk-1",
+      "sourceProfile": "scorpion_stand_hk_near",
+      "families": [
+        28
+      ],
+      "frames": 18,
+      "priorFrames": [
+        0
+      ]
+    },
+    {
+      "target": "mk-1",
+      "sourceProfile": "scorpion_stand_hp_near",
+      "families": [
+        28
+      ],
+      "frames": 18,
+      "priorFrames": [
+        0
+      ]
+    },
+    {
+      "target": "mk-1",
+      "sourceProfile": "scorpion_stand_lk_near",
+      "families": [
+        28
+      ],
+      "frames": 18,
+      "priorFrames": [
+        0
+      ]
+    },
+    {
+      "target": "mk-1",
+      "sourceProfile": "scorpion_chain_confirm_elbows_False",
+      "families": [
+        28
+      ],
+      "frames": 21,
+      "priorFrames": []
+    },
+    {
+      "target": "mk-1",
+      "sourceProfile": "scorpion_chain_confirm_elbows_True",
+      "families": [
+        12
+      ],
+      "frames": 22,
+      "priorFrames": []
+    },
+    {
+      "target": "mk-1",
+      "sourceProfile": "scorpion_chain_confirm_triple_False",
+      "families": [
+        28
+      ],
+      "frames": 21,
+      "priorFrames": []
+    },
+    {
+      "target": "mk-1",
+      "sourceProfile": "scorpion_chain_confirm_triple_True",
+      "families": [
+        12
+      ],
+      "frames": 22,
+      "priorFrames": []
+    },
+    {
+      "target": "mk-1",
+      "sourceProfile": "scorpion_chain_confirm_four_False",
+      "families": [
+        28,
+        30,
+        33,
+        130
+      ],
+      "frames": 65,
+      "priorFrames": []
+    },
+    {
+      "target": "mk-1",
+      "sourceProfile": "scorpion_chain_confirm_four_True",
+      "families": [
+        12
+      ],
+      "frames": 22,
+      "priorFrames": []
+    },
+    {
+      "target": "mk-1",
+      "sourceProfile": "scorpion_chain_confirm_knees_False",
+      "families": [
+        28
+      ],
+      "frames": 21,
+      "priorFrames": []
+    },
+    {
+      "target": "mk-1",
+      "sourceProfile": "scorpion_chain_confirm_knees_True",
+      "families": [
+        12
+      ],
+      "frames": 22,
+      "priorFrames": []
+    },
+    {
+      "target": "mk-1",
+      "sourceProfile": "scorpion_chain_hp_near_guard_None",
+      "families": [
+        12
+      ],
+      "frames": 22,
+      "priorFrames": []
+    },
+    {
+      "target": "mk-1",
+      "sourceProfile": "nativeAirBlock_airVertical_lp_late__block",
+      "families": [
+        12
+      ],
+      "frames": 22,
+      "priorFrames": []
+    },
+    {
+      "target": "mk-1",
+      "sourceProfile": "nativeAirBlock_airVertical_hk_late__block",
+      "families": [
+        12
+      ],
+      "frames": 22,
+      "priorFrames": []
+    },
+    {
+      "target": "mk-1",
+      "sourceProfile": "nativeAirBlock_airForward_lp_late__block",
+      "families": [
+        12
+      ],
+      "frames": 22,
+      "priorFrames": []
+    },
+    {
+      "target": "mk-1",
+      "sourceProfile": "nativeAirBlock_airForward_hk_late__block",
+      "families": [
+        12
+      ],
+      "frames": 22,
+      "priorFrames": []
+    }
+  ],
+  "pending": [
+    {
+      "target": "mk-4",
+      "profile": "scorpion_far_back_lk",
+      "reason": "Non-hit/guard or missing native pose"
+    },
+    {
+      "target": "mk-4",
+      "profile": "scorpion_far_stand_hk_far",
+      "reason": "Non-hit/guard or missing native pose"
+    },
+    {
+      "target": "mk-4",
+      "profile": "scorpion_far_stand_hp_far",
+      "reason": "Non-hit/guard or missing native pose"
+    },
+    {
+      "target": "mk-4",
+      "profile": "scorpion_far_stand_lk_far",
+      "reason": "Non-hit/guard or missing native pose"
+    },
+    {
+      "target": "mk-4",
+      "profile": "scorpion_far_stand_lp_far",
+      "reason": "Non-hit/guard or missing native pose"
+    },
+    {
+      "target": "mk-4",
+      "profile": "scorpion_stand_lp_near",
+      "reason": "Non-hit/guard or missing native pose"
+    },
+    {
+      "target": "mk-4",
+      "profile": "scorpion_teleport_block",
+      "reason": "Non-hit/guard or missing native pose"
+    },
+    {
+      "target": "mk-4",
+      "profile": "scorpion_contact_hk_None__air0",
+      "reason": "Non-hit/guard or missing native pose"
+    },
+    {
+      "target": "mk-4",
+      "profile": "scorpion_contact_hp_None__air0",
+      "reason": "Non-hit/guard or missing native pose"
+    },
+    {
+      "target": "mk-4",
+      "profile": "scorpion_contact_hp_None__air2",
+      "reason": "Non-hit/guard or missing native pose"
+    },
+    {
+      "target": "mk-4",
+      "profile": "scorpion_contact_hp_None__air4",
+      "reason": "Non-hit/guard or missing native pose"
+    },
+    {
+      "target": "mk-4",
+      "profile": "scorpion_crouch_contact_hp_None__air0",
+      "reason": "Non-hit/guard or missing native pose"
+    },
+    {
+      "target": "mk-4",
+      "profile": "scorpion_airForward_hk__up_escape_quick",
+      "reason": "Non-hit/guard or missing native pose"
+    },
+    {
+      "target": "mk-4",
+      "profile": "scorpion_airForward_hp__up_escape_quick",
+      "reason": "Non-hit/guard or missing native pose"
+    },
+    {
+      "target": "mk-4",
+      "profile": "scorpion_airForward_lk__up_escape_quick",
+      "reason": "Non-hit/guard or missing native pose"
+    },
+    {
+      "target": "mk-4",
+      "profile": "scorpion_airForward_lp__up_escape_quick",
+      "reason": "Non-hit/guard or missing native pose"
+    },
+    {
+      "target": "mk-4",
+      "profile": "scorpion_air_airForward_hk_late__hit__up_escape_quick",
+      "reason": "Non-hit/guard or missing native pose"
+    },
+    {
+      "target": "mk-4",
+      "profile": "scorpion_air_airForward_lp_late__hit__up_escape_quick",
+      "reason": "Non-hit/guard or missing native pose"
+    },
+    {
+      "target": "mk-4",
+      "profile": "scorpion_air_airVertical_hk_late__hit__up_escape_quick",
+      "reason": "Non-hit/guard or missing native pose"
+    },
+    {
+      "target": "mk-4",
+      "profile": "scorpion_air_airVertical_lp_late__hit__up_escape_quick",
+      "reason": "Non-hit/guard or missing native pose"
+    },
+    {
+      "target": "mk-4",
+      "profile": "scorpion_contact_hk_None__up_escape_quick",
+      "reason": "Non-hit/guard or missing native pose"
+    },
+    {
+      "target": "mk-4",
+      "profile": "scorpion_contact_hp_None__up_escape_quick",
+      "reason": "Non-hit/guard or missing native pose"
+    },
+    {
+      "target": "mk-4",
+      "profile": "scorpion_contact_lk_None__up_escape_quick",
+      "reason": "Non-hit/guard or missing native pose"
+    },
+    {
+      "target": "mk-4",
+      "profile": "scorpion_contact_lp_None__up_escape_quick",
+      "reason": "Non-hit/guard or missing native pose"
+    },
+    {
+      "target": "mk-4",
+      "profile": "scorpion_corner_hk_hit__up_escape_quick",
+      "reason": "Non-hit/guard or missing native pose"
+    },
+    {
+      "target": "mk-4",
+      "profile": "scorpion_corner_lp_hit__up_escape_quick",
+      "reason": "Non-hit/guard or missing native pose"
+    },
+    {
+      "target": "mk-4",
+      "profile": "scorpion_crouch_contact_hk_None__up_escape_quick",
+      "reason": "Non-hit/guard or missing native pose"
+    },
+    {
+      "target": "mk-4",
+      "profile": "scorpion_crouch_contact_hp_None__up_escape_quick",
+      "reason": "Non-hit/guard or missing native pose"
+    },
+    {
+      "target": "mk-4",
+      "profile": "scorpion_crouch_contact_lk_None__up_escape_quick",
+      "reason": "Non-hit/guard or missing native pose"
+    },
+    {
+      "target": "mk-4",
+      "profile": "scorpion_crouch_contact_lp_None__up_escape_quick",
+      "reason": "Non-hit/guard or missing native pose"
+    },
+    {
+      "target": "mk-4",
+      "profile": "scorpion_far_back_lk__up_escape_quick",
+      "reason": "Non-hit/guard or missing native pose"
+    },
+    {
+      "target": "mk-4",
+      "profile": "scorpion_far_stand_hk_far__up_escape_quick",
+      "reason": "Non-hit/guard or missing native pose"
+    },
+    {
+      "target": "mk-4",
+      "profile": "scorpion_far_stand_hp_far__up_escape_quick",
+      "reason": "Non-hit/guard or missing native pose"
+    },
+    {
+      "target": "mk-4",
+      "profile": "scorpion_far_stand_lk_far__up_escape_quick",
+      "reason": "Non-hit/guard or missing native pose"
+    },
+    {
+      "target": "mk-4",
+      "profile": "scorpion_far_stand_lp_far__up_escape_quick",
+      "reason": "Non-hit/guard or missing native pose"
+    },
+    {
+      "target": "mk-4",
+      "profile": "scorpion_stand_hk_near__up_escape_quick",
+      "reason": "Non-hit/guard or missing native pose"
+    },
+    {
+      "target": "mk-4",
+      "profile": "scorpion_stand_hp_near__up_escape_quick",
+      "reason": "Non-hit/guard or missing native pose"
+    },
+    {
+      "target": "mk-4",
+      "profile": "scorpion_stand_lk_near__up_escape_quick",
+      "reason": "Non-hit/guard or missing native pose"
+    },
+    {
+      "target": "mk-4",
+      "profile": "scorpion_stand_lp_near__up_escape_quick",
+      "reason": "Non-hit/guard or missing native pose"
+    },
+    {
+      "target": "mk-4",
+      "profile": "scorpion_stand_lp_near_released",
+      "reason": "Non-hit/guard or missing native pose"
+    },
+    {
+      "target": "mk-4",
+      "profile": "scorpion_stand_lp_near__released_up_released_quick",
+      "reason": "Non-hit/guard or missing native pose"
+    },
+    {
+      "target": "mk-1",
+      "profile": "scorpion_far_back_lk",
+      "reason": "Non-hit/guard or missing native pose"
+    },
+    {
+      "target": "mk-1",
+      "profile": "scorpion_far_stand_hk_far",
+      "reason": "Non-hit/guard or missing native pose"
+    },
+    {
+      "target": "mk-1",
+      "profile": "scorpion_far_stand_hp_far",
+      "reason": "Non-hit/guard or missing native pose"
+    },
+    {
+      "target": "mk-1",
+      "profile": "scorpion_far_stand_lk_far",
+      "reason": "Non-hit/guard or missing native pose"
+    },
+    {
+      "target": "mk-1",
+      "profile": "scorpion_far_stand_lp_far",
+      "reason": "Non-hit/guard or missing native pose"
+    },
+    {
+      "target": "mk-1",
+      "profile": "scorpion_stand_lp_near",
+      "reason": "Non-hit/guard or missing native pose"
+    },
+    {
+      "target": "mk-1",
+      "profile": "scorpion_teleport_block",
+      "reason": "Non-hit/guard or missing native pose"
+    },
+    {
+      "target": "mk-1",
+      "profile": "scorpion_contact_hk_None__air0",
+      "reason": "Non-hit/guard or missing native pose"
+    },
+    {
+      "target": "mk-1",
+      "profile": "scorpion_contact_hp_None__air0",
+      "reason": "Non-hit/guard or missing native pose"
+    },
+    {
+      "target": "mk-1",
+      "profile": "scorpion_contact_hp_None__air2",
+      "reason": "Non-hit/guard or missing native pose"
+    },
+    {
+      "target": "mk-1",
+      "profile": "scorpion_contact_hp_None__air4",
+      "reason": "Non-hit/guard or missing native pose"
+    },
+    {
+      "target": "mk-1",
+      "profile": "scorpion_crouch_contact_hp_None__air0",
+      "reason": "Non-hit/guard or missing native pose"
+    },
+    {
+      "target": "mk-1",
+      "profile": "scorpion_airForward_hk__up_escape_quick",
+      "reason": "Non-hit/guard or missing native pose"
+    },
+    {
+      "target": "mk-1",
+      "profile": "scorpion_airForward_hp__up_escape_quick",
+      "reason": "Non-hit/guard or missing native pose"
+    },
+    {
+      "target": "mk-1",
+      "profile": "scorpion_airForward_lk__up_escape_quick",
+      "reason": "Non-hit/guard or missing native pose"
+    },
+    {
+      "target": "mk-1",
+      "profile": "scorpion_airForward_lp__up_escape_quick",
+      "reason": "Non-hit/guard or missing native pose"
+    },
+    {
+      "target": "mk-1",
+      "profile": "scorpion_air_airForward_hk_late__hit__up_escape_quick",
+      "reason": "Non-hit/guard or missing native pose"
+    },
+    {
+      "target": "mk-1",
+      "profile": "scorpion_air_airForward_lp_late__hit__up_escape_quick",
+      "reason": "Non-hit/guard or missing native pose"
+    },
+    {
+      "target": "mk-1",
+      "profile": "scorpion_air_airVertical_hk_late__hit__up_escape_quick",
+      "reason": "Non-hit/guard or missing native pose"
+    },
+    {
+      "target": "mk-1",
+      "profile": "scorpion_air_airVertical_lp_late__hit__up_escape_quick",
+      "reason": "Non-hit/guard or missing native pose"
+    },
+    {
+      "target": "mk-1",
+      "profile": "scorpion_contact_hk_None__up_escape_quick",
+      "reason": "Non-hit/guard or missing native pose"
+    },
+    {
+      "target": "mk-1",
+      "profile": "scorpion_contact_hp_None__up_escape_quick",
+      "reason": "Non-hit/guard or missing native pose"
+    },
+    {
+      "target": "mk-1",
+      "profile": "scorpion_contact_lk_None__up_escape_quick",
+      "reason": "Non-hit/guard or missing native pose"
+    },
+    {
+      "target": "mk-1",
+      "profile": "scorpion_contact_lp_None__up_escape_quick",
+      "reason": "Non-hit/guard or missing native pose"
+    },
+    {
+      "target": "mk-1",
+      "profile": "scorpion_corner_hk_hit__up_escape_quick",
+      "reason": "Non-hit/guard or missing native pose"
+    },
+    {
+      "target": "mk-1",
+      "profile": "scorpion_corner_lp_hit__up_escape_quick",
+      "reason": "Non-hit/guard or missing native pose"
+    },
+    {
+      "target": "mk-1",
+      "profile": "scorpion_crouch_contact_hk_None__up_escape_quick",
+      "reason": "Non-hit/guard or missing native pose"
+    },
+    {
+      "target": "mk-1",
+      "profile": "scorpion_crouch_contact_hp_None__up_escape_quick",
+      "reason": "Non-hit/guard or missing native pose"
+    },
+    {
+      "target": "mk-1",
+      "profile": "scorpion_crouch_contact_lk_None__up_escape_quick",
+      "reason": "Non-hit/guard or missing native pose"
+    },
+    {
+      "target": "mk-1",
+      "profile": "scorpion_crouch_contact_lp_None__up_escape_quick",
+      "reason": "Non-hit/guard or missing native pose"
+    },
+    {
+      "target": "mk-1",
+      "profile": "scorpion_far_back_lk__up_escape_quick",
+      "reason": "Non-hit/guard or missing native pose"
+    },
+    {
+      "target": "mk-1",
+      "profile": "scorpion_far_stand_hk_far__up_escape_quick",
+      "reason": "Non-hit/guard or missing native pose"
+    },
+    {
+      "target": "mk-1",
+      "profile": "scorpion_far_stand_hp_far__up_escape_quick",
+      "reason": "Non-hit/guard or missing native pose"
+    },
+    {
+      "target": "mk-1",
+      "profile": "scorpion_far_stand_lk_far__up_escape_quick",
+      "reason": "Non-hit/guard or missing native pose"
+    },
+    {
+      "target": "mk-1",
+      "profile": "scorpion_far_stand_lp_far__up_escape_quick",
+      "reason": "Non-hit/guard or missing native pose"
+    },
+    {
+      "target": "mk-1",
+      "profile": "scorpion_stand_hk_near__up_escape_quick",
+      "reason": "Non-hit/guard or missing native pose"
+    },
+    {
+      "target": "mk-1",
+      "profile": "scorpion_stand_hp_near__up_escape_quick",
+      "reason": "Non-hit/guard or missing native pose"
+    },
+    {
+      "target": "mk-1",
+      "profile": "scorpion_stand_lk_near__up_escape_quick",
+      "reason": "Non-hit/guard or missing native pose"
+    },
+    {
+      "target": "mk-1",
+      "profile": "scorpion_stand_lp_near__up_escape_quick",
+      "reason": "Non-hit/guard or missing native pose"
+    },
+    {
+      "target": "mk-1",
+      "profile": "scorpion_stand_lp_near_released",
+      "reason": "Non-hit/guard or missing native pose"
+    },
+    {
+      "target": "mk-1",
+      "profile": "scorpion_stand_lp_near__released_up_released_quick",
+      "reason": "Non-hit/guard or missing native pose"
+    }
+  ],
+  "romSha256": "27827b4fc48eb8e2fd2f7291ca9ef84455a54c35776d48bddb9f28152a5053da"
+}

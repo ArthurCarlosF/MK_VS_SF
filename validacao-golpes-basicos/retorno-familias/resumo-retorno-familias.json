@@ -1,0 +1,26 @@
+{
+  "date": "21/12/2026",
+  "character": "scorpion",
+  "checkboxApproved": false,
+  "newCheckboxes": 0,
+  "mainPlanChanged": false,
+  "nativeR3": {
+    "pass": 132,
+    "fail": 96,
+    "noContact": 28
+  },
+  "positionPoseRegressions": 0,
+  "nativeWindows": 568,
+  "mirrorContactMK": 1495,
+  "independentContactR2": 560,
+  "independentContactR3": 400,
+  "focusedFunctionalScorpion": 3384,
+  "partialFunctionalMatrix": {
+    "scorpion": 1430,
+    "ryu": 1950
+  },
+  "quickUppercutIndependentlyValidated": false,
+  "audioBloodValidated": false,
+  "completeOriginalFidelityValidated": false,
+  "backup": "D:\\Projetos\\Mortal Kombat vs Street Fighter\\backups\\reacoes-basicos-20261221-121943"
+}

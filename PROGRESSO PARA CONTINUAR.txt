@@ -1,5 +1,41 @@
-ATUALIZAÇÃO DA VALIDAÇÃO RIGOROSA — 09/12/2026
-Scorpion recebeu correções verificadas de janelas e de quatro reações visuais de Sub-Zero. Os 568 casos de limites/entrada tardia passaram. A validação integral dos 43 continua pendente, e nenhuma caixa nova foi marcada. Consulte Validacao rigorosa dos golpes basicos.txt.
+VALIDAÇÃO RIGOROSA DOS GOLPES BÁSICOS — 22/12/2026
+
+EM ANDAMENTO. A caixa de golpes básicos do Scorpion continua desmarcada. Nenhuma caixa do plano principal foi alterada.
+
+CORREÇÕES INSTALADAS
+- Recuo nativo ao defender os golpes aéreos básicos do Scorpion.
+- Arco comum do uppercut: 96 amostras e altura máxima nativa de 186, substituindo o perfil que vinha de uma elevação de cenário.
+- Poses de reação de Sub-Zero e Sonya, incluindo reação baixa, defesa agachada e retorno à postura.
+- Retorno do atacante após contato em 21 golpes básicos do Scorpion. No ar vertical, o retorno começa pela altura durante a queda, em vez de copiar um tempo fixo de outro contato.
+- Reações medidas aos quatro golpes agachados de Sub-Zero e Sonya e suas poses de retorno após contato.
+- Contato de corpos após o golpe aéreo direcional do Scorpion contra um alvo MK agachado: o relógio continua durante a pausa do atacante e o deslocamento não é sobrescrito pela trajetória absoluta da reação. Escopo atual de dois lutadores MK; não é uma aprovação desse comportamento para todos os elencos ou N jogadores.
+
+COMPARAÇÃO COMPLETA DOS DOIS ATORES
+R3: 220 aprovados, oito com divergências, 28 sem contato, retidos separadamente. Os 118 contatos contra Sub-Zero passaram; contra Sonya, 102 de 110 passaram. Não houve piora das métricas em nenhum caso R3 em relação ao início da rodada.
+Os oito restantes são os dois chutes aéreos verticais contra Sonya em pé e defendendo, nos dois lados: quatro divergências de pose inicial e quatro de trajetória do atacante após a defesa.
+R2: 16 aprovados, 84 com divergências e 364 sem contato nessa auditoria de poses/posições. Essa bateria antiga tem outra distribuição de ações e ainda requer diagnóstico das condições iniciais e das diferenças. Não foi descartada nem substituída pela R3.
+O critério usa um pixel nativo e um quadro para posição e um quadro para poses durante ataque/reação. Esses números não certificam efeitos de sangue nem áudio.
+
+REGRESSÕES APROVADAS
+- 568 casos de janelas, alcance e entrada tardia.
+- 1.495 espelhos MK de dano e primeiro contato.
+- 560 casos R2 e 400 R3 de dano/primeiro contato. Esta verificação é mais limitada que a auditoria de poses/posições acima.
+- 3.970 situações funcionais atuais: Scorpion 1.430, Sub-Zero 1.238 e Sonya 1.302, sem falhas.
+- Navegador da bancada: Scorpion, Sub-Zero e Sonya aprovados. A cópia instalada tem relatório próprio de verificação.
+A matriz antiga de 63.581 situações dos 43 é histórica; não foi repetida integralmente com estes últimos ajustes.
+
+ANTES DE MARCAR A CAIXA
+- Resolver os oito casos R3 e diagnosticar os 84 casos R2 com diferenças de poses/posições.
+- Validar independentemente a recuperação rápida do uppercut, ainda provisória.
+- Completar sangue, impactos, áudio, interrupções e cantos que ainda não têm comparação integral.
+- Concluir os aspectos visuais/físicos pendentes contra dois adversários SF. Os testes funcionais não substituem essa comparação.
+
+Instalação: D:\Projetos\Mortal Kombat vs Street Fighter\expansao
+Backup mais recente: D:\Projetos\Mortal Kombat vs Street Fighter\backups\reacoes-basicos-20261222-083255
+Evidências: C:\Users\Pichau\Documents\ChatGPT\ALL_FIGHT\expansao-trabalho\evidencias\validacao-rigorosa-basicos-20261209
+Vídeos: D:\Projetos\Mortal Kombat vs Street Fighter\VIDEOS_PUBLICAÇÕES
+
+HISTÓRICO ANTERIOR (os números acima são os atuais)
 
 RETOMADA — GOLPES BÁSICOS — 09/12/2026
 

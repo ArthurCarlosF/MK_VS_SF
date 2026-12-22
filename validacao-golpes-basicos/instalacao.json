@@ -69,13 +69,13 @@
     },
     {
       "file": "arena/index.html",
-      "sha256": "0d5fa5bc11f5807e842af9a652962b86bea641dcb86b374db5ab71c78416dcaa",
-      "normalizedUtf8Sha256": "9561036726ccf8f682fa7c6eace79e1a10006df64f1986f027f15d024f9150b5"
+      "sha256": "d6a88ade377c03ebb9a8c85881fab8ac6362e25dd0544ffee0b5b7374141ff24",
+      "normalizedUtf8Sha256": "8c374c630889889bea90938c7e0d57e8087bdd755b01f579f234218f8ffb9329"
     },
     {
       "file": "rede/server.cjs",
-      "sha256": "19baebfb806bcd5ea07ae90b824217434932ba7941dd9f4c95379977e2ff804d",
-      "normalizedUtf8Sha256": "c3ca495eb75c8cb6a397cc8a59a2c3fd681d124755fc1e64899016634e2ea728"
+      "sha256": "3609baaaf5a2320b2eb770211a7a5c432cf5a2cfc18f13c40194ddf4ae803a80",
+      "normalizedUtf8Sha256": "73bdae3d320c5c675663003f9878eff4fbff5f54e7edacae2801ac5c5c6c7f2b"
     },
     {
       "file": "arena/assets/basicos-medidos-20261206/human-smoke/basic-ff936950.png",
@@ -4802,6 +4802,912 @@
     {
       "file": "arena/assets/reacoes-basicos-medidas-20261209/mk-4/reaction-basic-ff86cd00.png",
       "sha256": "9c1cd1a1c0b8716e3933a7bc6de7c61d53144caa75a166a4d6b1357a64aaa926"
+    },
+    {
+      "file": "arena/basicos-defesa-aerea-scorpion.js",
+      "sha256": "cae3da9183b41e676338495c46f58885e7907c948cdc0659bc3fa88ba98da84c",
+      "normalizedUtf8Sha256": "9f9822b77d2f653ea3cf0ab4a00042838899214b23f859f7cbfec71484154f95"
+    },
+    {
+      "file": "arena/basicos-uppercut-comum-scorpion.js",
+      "sha256": "6223d77ab00090bde247ac342aaf8344f127703468372d2ab668486e889f5d61",
+      "normalizedUtf8Sha256": "afe2d0973501dcfcbb136819d05a0882f1111043c3c1db910c22913a8edba0e2"
+    },
+    {
+      "file": "arena/basicos-reacoes-familias-mk.js",
+      "sha256": "8e0c6e068553ad4cad0ed120b126e1ff3e380ddc0b41671801838ebd8bc00e47",
+      "normalizedUtf8Sha256": "c5a45c0eaaa5ab29b340ad79955fb39c09574f4523e36e48f7b1274d4ae42916"
+    },
+    {
+      "file": "arena/basicos-retorno-contato-scorpion.js",
+      "sha256": "2e36a0480f40c30e7d08e89f99d6b7df5db1f5ead223210679d7b171828a4002",
+      "normalizedUtf8Sha256": "2de5287f7ade31b41de1ec933667e362f3573586f3b5b3251da13084455178c6"
+    },
+    {
+      "file": "arena/assets/scorpion-retorno-basicos/return-ff937a50.png",
+      "sha256": "6483a45ea5ae92e0101267a3a73f8585682093302377d6e3d2ada3c76bf946d9"
+    },
+    {
+      "file": "arena/assets/scorpion-retorno-basicos/return-ff937ed0.png",
+      "sha256": "f123d8e005271172219334fc1ef4b0248d8a6484e1505410765301ea597cdaec"
+    },
+    {
+      "file": "arena/assets/scorpion-retorno-basicos/return-ff937f30.png",
+      "sha256": "19a7ae8a2cc2ab7c3eaee2c0ed240614de32ae7189c2298069130386b0cc986f"
+    },
+    {
+      "file": "arena/assets/scorpion-retorno-basicos/return-ff938110.png",
+      "sha256": "6f7264a948eb4b6e926a4b23d15f24cd450cbf7378b767cc5ebf6f4b0a04afe5"
+    },
+    {
+      "file": "arena/assets/scorpion-retorno-basicos/return-ff938170.png",
+      "sha256": "c9bc5420adf9c488d24f102148d3228699f4c9bc46e223e665607e61aae53014"
+    },
+    {
+      "file": "arena/assets/scorpion-retorno-basicos/return-ff938330.png",
+      "sha256": "50d682f8c19ca3b1e4d980a35c013f4770652861be5f49a2f353cb4c77d85e66"
+    },
+    {
+      "file": "arena/assets/scorpion-retorno-basicos/return-ff938390.png",
+      "sha256": "abb3379fb5c72c516c73bec0bc813fc2fb03c478dbc8d2b896bdcb02b7b5af22"
+    },
+    {
+      "file": "arena/assets/scorpion-retorno-basicos/return-ff9383f0.png",
+      "sha256": "7636bd3d467f96dc0c78a40d6f44161f9c67307c9b2f0d0857551c97f75cb761"
+    },
+    {
+      "file": "arena/assets/scorpion-retorno-basicos/return-ff938450.png",
+      "sha256": "7af04114627601b38d41e91bfcc407fbdfeefed7a030ad1079571c04f910063a"
+    },
+    {
+      "file": "arena/assets/scorpion-retorno-basicos/return-ff9386f0.png",
+      "sha256": "178eaf5606b4366ff4cd3f76306da03e0b958d3fcf44eb52f04e3f839dae2f7a"
+    },
+    {
+      "file": "arena/assets/scorpion-retorno-basicos/return-ff938770.png",
+      "sha256": "c1643893b6c384ed97b5a90c1961026d713711da94335e81b7d08ac4de8bf437"
+    },
+    {
+      "file": "arena/assets/scorpion-retorno-basicos/return-ff938d10.png",
+      "sha256": "c7414e853de5dac8202f7e8ca302e8514ab2b6a8613003da85bfcb07ae9e1c4d"
+    },
+    {
+      "file": "arena/assets/scorpion-retorno-basicos/return-ff938d70.png",
+      "sha256": "7c4579d14cc3d8a274621f3bdbbb5d92254d4f0dbff50bcc937e2abaa33c36e9"
+    },
+    {
+      "file": "arena/assets/scorpion-retorno-basicos/return-ff938dd0.png",
+      "sha256": "ec20e7cf9728e029d56cc7ba4037b5f230128cded05c54fe076d57767600b1b7"
+    },
+    {
+      "file": "arena/assets/scorpion-retorno-basicos/return-ff939310.png",
+      "sha256": "5887d0c05bcf084d6395e86707474e59a31dbde3e4cad359e2c1c1bbd5d1fc8c"
+    },
+    {
+      "file": "arena/assets/scorpion-retorno-basicos/return-ff939370.png",
+      "sha256": "4469816aff66dee08772320cb7c5ad705475253195cc2a1d33a7ca0d4dc343ac"
+    },
+    {
+      "file": "arena/assets/scorpion-retorno-basicos/return-ff9393d0.png",
+      "sha256": "bcdf69c38408635a120508936b422e125b0325f3fc9e732b92d28d5faeceb78b"
+    },
+    {
+      "file": "arena/assets/scorpion-retorno-basicos/return-ff93a1d0.png",
+      "sha256": "e1cfda69bf68ba4bf5df33f3af4d44ac546540eb9b00f016126602cbdaf3775f"
+    },
+    {
+      "file": "arena/assets/scorpion-retorno-basicos/return-ff93a230.png",
+      "sha256": "16d3dcbe8d340e3a908fa7b4074fa0365f9025e20e0e2b64823c644e8f10c291"
+    },
+    {
+      "file": "arena/assets/scorpion-retorno-basicos/return-ff93a310.png",
+      "sha256": "1daa0e1b9a5d5b811a4dd04131d7ec626a309a0e6f2544d56a515ee32c5092c4"
+    },
+    {
+      "file": "arena/assets/scorpion-retorno-basicos/return-ff93aaf0.png",
+      "sha256": "953080c94759c6b07202f689aded283d9945ee8897b176e91c6473787b70b7df"
+    },
+    {
+      "file": "arena/assets/scorpion-retorno-basicos/return-ff93ab50.png",
+      "sha256": "3907316ecb43db44ebcddaea7a26985f0513d566b3e6de34cb8080e2f836ab38"
+    },
+    {
+      "file": "arena/assets/scorpion-retorno-basicos/return-ff93ab90.png",
+      "sha256": "66ca920064fbe99c474f2c7e8291bb55f14c8673614be3a370fda7fe376e32c2"
+    },
+    {
+      "file": "arena/assets/scorpion-retorno-basicos/return-ff93abf0.png",
+      "sha256": "7cea2a8b401e19b6b36931524fe519cb76a1d5082ac2f91e499cfd7e25ae0dc9"
+    },
+    {
+      "file": "arena/assets/scorpion-retorno-basicos/return-ff93ac30.png",
+      "sha256": "062a1cef8f33a93625621798928bff423cd1f224cc21e3c68b1e9f31b26b35c1"
+    },
+    {
+      "file": "arena/assets/scorpion-retorno-basicos/return-ff93ac90.png",
+      "sha256": "ba9b0cab58aa9e8d80d47579c7979305a5c32c8966e2c9cc8e6b04dd16796902"
+    },
+    {
+      "file": "arena/assets/scorpion-retorno-basicos/return-ff93ae70.png",
+      "sha256": "9b0b52d79460dd3bbb64b663bda22dcd15491a10e5015d49d746aaea5a406c56"
+    },
+    {
+      "file": "arena/assets/scorpion-retorno-basicos/return-ff93aed0.png",
+      "sha256": "ed5036d4ef495639b0a9465149d962144916f529c937acfe9b287c38ba2c093d"
+    },
+    {
+      "file": "arena/assets/scorpion-retorno-basicos/return-ff93af30.png",
+      "sha256": "2c77089379ade6110507b5e9026c4f3d933adb205d6269fd450abfb3a3c4274e"
+    },
+    {
+      "file": "arena/assets/scorpion-retorno-basicos/return-ff93af70.png",
+      "sha256": "e9773eb03764bae02126df9fa29cc8692735f0c607df25be37828ad1743f1d5f"
+    },
+    {
+      "file": "arena/assets/scorpion-retorno-basicos/return-ff93afd0.png",
+      "sha256": "00832d3459543a5efdfba5369450f5f381040b05449e2dff397790cc320b7c8d"
+    },
+    {
+      "file": "arena/assets/scorpion-retorno-basicos/return-ff93b010.png",
+      "sha256": "0af1a92024d8fcbd30c1365dfc68647ddd305e569a866b0989a8b953049debf8"
+    },
+    {
+      "file": "arena/assets/scorpion-retorno-basicos/return-ff93b810.png",
+      "sha256": "ddc449478181dec78a3fe64784b71c52b586c16e936359dd7a43671c493ea131"
+    },
+    {
+      "file": "arena/assets/scorpion-retorno-basicos/return-ff93b870.png",
+      "sha256": "96ead575b9325dc316fe1f7fbee5f714c3def0b52fa56f59156720aceec3e783"
+    },
+    {
+      "file": "arena/assets/scorpion-retorno-basicos/return-ff93b8b0.png",
+      "sha256": "ecd984e635a095b552045df701b63f3368dde9aadfda41b9bf1859a580eff8c1"
+    },
+    {
+      "file": "arena/assets/scorpion-retorno-basicos/return-ff93bf90.png",
+      "sha256": "0952e6f3c0dd9e62aab41e4bc0f2839bb3ea721d81631a7c5b98acffd0d5251b"
+    },
+    {
+      "file": "arena/assets/scorpion-retorno-basicos/return-ff93bff0.png",
+      "sha256": "ae691dde3efd3cd2e81b8eeaecbc5ce7f79f6bfbe30738752fb461f0077e2432"
+    },
+    {
+      "file": "arena/assets/scorpion-retorno-basicos/return-ff93c050.png",
+      "sha256": "d9bd26649cdce294d3ef6ded644264881cf01d492e5c9021336a152c3b919b35"
+    },
+    {
+      "file": "arena/assets/scorpion-retorno-basicos/return-ff93c0b0.png",
+      "sha256": "e2703f6857e5bcba797fadad484ad1f4ab4e7ec043dd5033b14cb3413c79fe9b"
+    },
+    {
+      "file": "arena/assets/scorpion-retorno-basicos/return-ff93c590.png",
+      "sha256": "48f3a20ae41b8b74b51226fa9b28e8787cff4658fd5333f51f79eb0c79e5587a"
+    },
+    {
+      "file": "arena/assets/scorpion-retorno-basicos/return-ff93c610.png",
+      "sha256": "a125208acc022b878402060f7c0f5c0288597aff80be3feb8474825b1f42ff69"
+    },
+    {
+      "file": "arena/assets/scorpion-retorno-basicos/return-ff93c650.png",
+      "sha256": "7963a88f3f08765cd60adff7bdeb6e6be064b87d2094f56800ae2bdbf5643ea2"
+    },
+    {
+      "file": "arena/assets/scorpion-retorno-basicos/return-ff93c690.png",
+      "sha256": "5d58c22dc4da647bea9282b158a16e6aa8582b4f0f803a0a95bd7e435fcd72ce"
+    },
+    {
+      "file": "arena/assets/scorpion-retorno-basicos/return-ff93c770.png",
+      "sha256": "3d6e707a063c05f9459c6caf18427003664d9f07eb2fd0997a26ccf855321b4d"
+    },
+    {
+      "file": "arena/assets/scorpion-retorno-basicos/return-ff93c7d0.png",
+      "sha256": "62f58e1dc93152260ff9999f387f0a917d0c725431ad5b1c99f26f5c16326808"
+    },
+    {
+      "file": "arena/assets/scorpion-retorno-basicos/return-ff93c970.png",
+      "sha256": "3439e7f740fa1546b25f25044a1dc308ac0946d30ae2c13aa65b54ef241fd5bb"
+    },
+    {
+      "file": "arena/assets/scorpion-retorno-basicos/return-ff93c9b0.png",
+      "sha256": "cc015dcdcd3c23d728a2b28633502ad75f77fbb6b37f657658c9d5f7165ed0f7"
+    },
+    {
+      "file": "arena/assets/scorpion-retorno-basicos/return-ff93ca10.png",
+      "sha256": "eeca328b99e2714b288a6a74be5803e51fc9a3d3fd0a30953b0ab03068110273"
+    },
+    {
+      "file": "arena/assets/scorpion-retorno-basicos/return-ff93ccf0.png",
+      "sha256": "5e4500857fff4a4609e130555a5d927c19593c39bc5bc900b2af5e68527294ed"
+    },
+    {
+      "file": "arena/assets/scorpion-retorno-basicos/return-ff93d050.png",
+      "sha256": "e874fff7ddac4360e81fab9fc1bd5aa72b4590d47056ff2a266b3fa55c272a90"
+    },
+    {
+      "file": "arena/assets/scorpion-retorno-basicos/return-ff93d170.png",
+      "sha256": "099fc748c8a8551fd38fab80414c72243c763aeb1abbbacf63dc80030909c4b6"
+    },
+    {
+      "file": "arena/assets/scorpion-retorno-basicos/return-ff93d1b0.png",
+      "sha256": "5246dd6755f625405af9343f640c517869eb2d5a6dc0b60a7ffab522ee6dffc6"
+    },
+    {
+      "file": "arena/assets/scorpion-retorno-basicos/return-ff93d210.png",
+      "sha256": "9e3a77ac489c6594dba73f7455e9df3740bf70b71b28797e782e11ea80363255"
+    },
+    {
+      "file": "arena/assets/scorpion-uppercut-comum/uppercut-ff936830.png",
+      "sha256": "fe9f18d5b5ad5404d9344c5a10887a348a507c07a988b7b927e3fcb4a6bd56b1"
+    },
+    {
+      "file": "arena/assets/scorpion-uppercut-comum/uppercut-ff93c770.png",
+      "sha256": "3d6e707a063c05f9459c6caf18427003664d9f07eb2fd0997a26ccf855321b4d"
+    },
+    {
+      "file": "arena/assets/scorpion-uppercut-comum/uppercut-ff93c7d0.png",
+      "sha256": "62f58e1dc93152260ff9999f387f0a917d0c725431ad5b1c99f26f5c16326808"
+    },
+    {
+      "file": "arena/assets/scorpion-uppercut-comum/uppercut-ff93c830.png",
+      "sha256": "5b4e6ef6f50b41f59b9084dfb0b0c86a83e1ad0d108faa375de137f1fb217e6b"
+    },
+    {
+      "file": "arena/assets/scorpion-uppercut-comum/uppercut-ff93def0.png",
+      "sha256": "5073a7ebe2c45478f55208443ca322f55f2e7cf27e57bf51798b6d47654bc6e2"
+    },
+    {
+      "file": "arena/assets/scorpion-uppercut-comum/uppercut-ff93df50.png",
+      "sha256": "da85539b0ec1acfb8b437b7d4fc3cf29b50af3f29c302bf83fa2289882aaf3a4"
+    },
+    {
+      "file": "arena/assets/scorpion-uppercut-comum/uppercut-ff93df90.png",
+      "sha256": "180abb593c8ec2b55fdd1b1e2fbde4a9f36bd792ede123b5d2abe167fc1cb1f3"
+    },
+    {
+      "file": "arena/assets/scorpion-uppercut-comum/uppercut-ff93dfd0.png",
+      "sha256": "f72c720e2f1e75e69b38e04a6875e2cc2b875ab46c1bf5577e6773a7b27238b5"
+    },
+    {
+      "file": "arena/assets/scorpion-uppercut-comum/uppercut-ff93e010.png",
+      "sha256": "a2d1b7b5006006a6a51ca4a1af5ee74397eaae0f205c4ed9bd40435178aff09f"
+    },
+    {
+      "file": "arena/assets/scorpion-uppercut-comum/uppercut-ff93e070.png",
+      "sha256": "eb6401c00255c37680507a4e201b46275cea61a2664fcdfbc8aa483886791a04"
+    },
+    {
+      "file": "arena/assets/scorpion-uppercut-comum/uppercut-ff93e0d0.png",
+      "sha256": "c5b96d3c4524b2a7f0e09314475989cd664c6b65c48df3a868eee6865f416096"
+    },
+    {
+      "file": "arena/assets/scorpion-uppercut-comum/uppercut-ff93e110.png",
+      "sha256": "f8458b8ee9ae63983d86531cbfd94972c7a006e4ff52e6a591ff10c9ff303c0b"
+    },
+    {
+      "file": "arena/assets/scorpion-uppercut-comum/uppercut-ff93e230.png",
+      "sha256": "0d7f6e5d2cc04a4b073a27c1becbc5c33ff9252a40f31a678c4c552b69b09880"
+    },
+    {
+      "file": "arena/assets/scorpion-uppercut-comum/uppercut-ff93e270.png",
+      "sha256": "193537b9a2a71f417f0a6deabf56dac2efbbc353343570091d6f8925da18c193"
+    },
+    {
+      "file": "arena/assets/scorpion-uppercut-comum/uppercut-ff93e2b0.png",
+      "sha256": "4f840d5e7f9ca52d1796e104755891e3bc9143dbc812194111e116b2898b6311"
+    },
+    {
+      "file": "arena/assets/scorpion-uppercut-comum/uppercut-ff93e2f0.png",
+      "sha256": "444a6d63f0aa932630a6ac465604a5f145da2a3269d07daa137f9f5910e2f5ab"
+    },
+    {
+      "file": "arena/assets/scorpion-uppercut-comum/uppercut-ff93e350.png",
+      "sha256": "cca5a208894fca624da63efc0ec3b89cd9fb1cbe4e8a3cb401d3991429e30445"
+    },
+    {
+      "file": "arena/assets/scorpion-uppercut-comum/uppercut-ff93e3b0.png",
+      "sha256": "1bdbf67079faca6392b4b458fdb6f60a5b8b969e8b0f814779e316d424f378e3"
+    },
+    {
+      "file": "arena/assets/reacoes-familias-mk/mk-1/family-ff8386f0.png",
+      "sha256": "b9cae469beef62ac6d3537e4f335d185e8f934cd832b0e525afa8c907d587c62"
+    },
+    {
+      "file": "arena/assets/reacoes-familias-mk/mk-1/family-ff838750.png",
+      "sha256": "24af6b02b137e0779fcfbacc52b0b58e61c70a2df9aaa5012f0b998f94b1f52b"
+    },
+    {
+      "file": "arena/assets/reacoes-familias-mk/mk-1/family-ff8387b0.png",
+      "sha256": "39b06b846eaf935e6b6554d2b0bd6bd84647afa1137dd8adc910e8c2b26cb19c"
+    },
+    {
+      "file": "arena/assets/reacoes-familias-mk/mk-1/family-ff838890.png",
+      "sha256": "d2a0128784365ec633280b8d9f2c6b3d542e2c3dad54cc144cf3ef6768dfc2d9"
+    },
+    {
+      "file": "arena/assets/reacoes-familias-mk/mk-1/family-ff8388f0.png",
+      "sha256": "9a4737c5c5b502d9f58a94abcf9637c9f8d9735a6e2138f329fc189df9abf072"
+    },
+    {
+      "file": "arena/assets/reacoes-familias-mk/mk-1/family-ff838950.png",
+      "sha256": "d968a1182fa2d3ca6a8133f67d5274831b322f634f3be90d9e59428590025d6e"
+    },
+    {
+      "file": "arena/assets/reacoes-familias-mk/mk-1/family-ff838c70.png",
+      "sha256": "3f3e2a5b41a0fdb4b6392d7d7f4c9a29a8d33b1f4c8bcf9f4a4c522d00529a03"
+    },
+    {
+      "file": "arena/assets/reacoes-familias-mk/mk-1/family-ff838cd0.png",
+      "sha256": "c2646c4aa25660b26e30d5f8fb121ab0379951be09931ad7a65877456e1028da"
+    },
+    {
+      "file": "arena/assets/reacoes-familias-mk/mk-1/family-ff838d30.png",
+      "sha256": "ad0e041fb8e6e9653a3ee96baa77817e97548b60a461b0357054a756dbf49e3f"
+    },
+    {
+      "file": "arena/assets/reacoes-familias-mk/mk-1/family-ff839750.png",
+      "sha256": "3ee13f2cab533d3da557fbb4bda7a07fce4adfd110ee795ff81340b3532fc321"
+    },
+    {
+      "file": "arena/assets/reacoes-familias-mk/mk-1/family-ff8397b0.png",
+      "sha256": "8824314a5935fb49b4b4dd9e56217259e23adf45ba688e52040016996e8abdd5"
+    },
+    {
+      "file": "arena/assets/reacoes-familias-mk/mk-1/family-ff83bf30.png",
+      "sha256": "ab1f59263b02f5be35100ee7623ee41675db3415d3a3044c5dde91dd9be4e8e4"
+    },
+    {
+      "file": "arena/assets/reacoes-familias-mk/mk-1/family-ff83bf90.png",
+      "sha256": "9572df1583003f9f734445da6e4197c35a7932195982eafb7490c21433580248"
+    },
+    {
+      "file": "arena/assets/reacoes-familias-mk/mk-1/family-ff83bff0.png",
+      "sha256": "be0452e51d2216853ad54bf02baec59506b05130374a7a1030c66d2533d7c156"
+    },
+    {
+      "file": "arena/assets/reacoes-familias-mk/mk-1/family-ff83c0f0.png",
+      "sha256": "1be23ac504a611e62d08e00eae51ac6375c6632dadb62e55bdee8631475ef518"
+    },
+    {
+      "file": "arena/assets/reacoes-familias-mk/mk-1/family-ff83c150.png",
+      "sha256": "9cc2391eb7228c383489dd565528baada00f11372595dc05c32f112abea3688e"
+    },
+    {
+      "file": "arena/assets/reacoes-familias-mk/mk-1/family-ff83c1b0.png",
+      "sha256": "425b1d90ab49562a2cce74832a4d693a65b2cdaf49a9651f2eaecdd3c93ac90b"
+    },
+    {
+      "file": "arena/assets/reacoes-familias-mk/mk-1/family-ff83c330.png",
+      "sha256": "fd2b9738849ee256eb31c23389a0fac4f17e096cee14db2429f7cc2689d1c0c6"
+    },
+    {
+      "file": "arena/assets/reacoes-familias-mk/mk-1/family-ff83c370.png",
+      "sha256": "68f0875df6aa5e44870e54247e310e5f1e7b2207001e45abf4f99fdcc4485b3e"
+    },
+    {
+      "file": "arena/assets/reacoes-familias-mk/mk-1/family-ff83c3d0.png",
+      "sha256": "cf2836ceeedbcaf24b773d0869f64da83306b4ac4cb19b08b32c75052a9e1612"
+    },
+    {
+      "file": "arena/assets/reacoes-familias-mk/mk-1/family-ff83c430.png",
+      "sha256": "71b17d31cd19c07cb8b2af5d1fa6225c0753ac85d067e18a5ce5a8ff57127146"
+    },
+    {
+      "file": "arena/assets/reacoes-familias-mk/mk-1/family-ff83c490.png",
+      "sha256": "973597e062298107c55c3b8a6bda0cbbfce8d8f6a1c0014a01ce16c4c65178fd"
+    },
+    {
+      "file": "arena/assets/reacoes-familias-mk/mk-1/family-ff83c4f0.png",
+      "sha256": "c223fa67e6eadf377b6e33b97f04fe42c4b5a5211569c04ec7b9da05dcf94259"
+    },
+    {
+      "file": "arena/assets/reacoes-familias-mk/mk-1/family-ff83c530.png",
+      "sha256": "6f8a727ced2922bf25c80a77c93ac540224046347141d0d99e6f417c06e00ef2"
+    },
+    {
+      "file": "arena/assets/reacoes-familias-mk/mk-1/family-ff83c650.png",
+      "sha256": "49b77925b71b2dde843d0743dcc6e06553418e71442a2c9dea829f7a88f88bed"
+    },
+    {
+      "file": "arena/assets/reacoes-familias-mk/mk-1/family-ff83c690.png",
+      "sha256": "6351b3007138eecf7460353ca16941c666fbe1da6d86f34ec41b218d4ecfc7f6"
+    },
+    {
+      "file": "arena/assets/reacoes-familias-mk/mk-1/family-ff83c6d0.png",
+      "sha256": "e7261c1a4ee033f0d791ea26568a6e9558d4d5cd90e8508a895f8fc66e4bb5a0"
+    },
+    {
+      "file": "arena/assets/reacoes-familias-mk/mk-1/family-ff83c710.png",
+      "sha256": "ea4a9c481dd05456111c66f6c0d7400be14d5c6aeac35533535ed5b9c6b7137a"
+    },
+    {
+      "file": "arena/assets/reacoes-familias-mk/mk-1/family-ff83c770.png",
+      "sha256": "41b38f05d436b784bc41f4a897571f222e70ae4ccd671a976249d856ccb55491"
+    },
+    {
+      "file": "arena/assets/reacoes-familias-mk/mk-1/family-ff83c7b0.png",
+      "sha256": "93ebab430e5aca4d2880448117a7b48b68175971b91fb3061aa47e6c8a0c5ade"
+    },
+    {
+      "file": "arena/assets/reacoes-familias-mk/mk-4/family-ff86d9a0.png",
+      "sha256": "6b82f50cabcfda0459d9277321d556a69392d000cf6b5e6ece66b9768738bfde"
+    },
+    {
+      "file": "arena/assets/reacoes-familias-mk/mk-4/family-ff86da00.png",
+      "sha256": "44f3c5e74e3a443fd6c8269f4ba9fce4d31b495b6cd359d4d1f1a3f4c86a2b1d"
+    },
+    {
+      "file": "arena/assets/reacoes-familias-mk/mk-4/family-ff86da60.png",
+      "sha256": "8cca3dfa54697522ca6f85e0eebc36af97521aecb636e757682f9df21b88fd8f"
+    },
+    {
+      "file": "arena/assets/reacoes-familias-mk/mk-4/family-ff86dce0.png",
+      "sha256": "536a5c1df5ecf2209a91a127954b20a43b5ef68d28e01f614c300183305c8385"
+    },
+    {
+      "file": "arena/assets/reacoes-familias-mk/mk-4/family-ff86dd40.png",
+      "sha256": "3a215dc97bc9790e915b9556e0d11b2bb0c512dbf45bc3b57992b84f00d9a717"
+    },
+    {
+      "file": "arena/assets/reacoes-familias-mk/mk-4/family-ff86dda0.png",
+      "sha256": "bcc7af2bda6d11169b135e4f881c64cabd6be9b036b228474499704c9829f2e0"
+    },
+    {
+      "file": "arena/assets/reacoes-familias-mk/mk-4/family-ff86dea0.png",
+      "sha256": "621e3972a8342f095c50dc013826d4d709706ff6468d9b4a15f0c6237d61825d"
+    },
+    {
+      "file": "arena/assets/reacoes-familias-mk/mk-4/family-ff86df00.png",
+      "sha256": "9d593949b900cbf25d990d57d97b826f4b62ddcae4e92502f0e4d8162e55d93c"
+    },
+    {
+      "file": "arena/assets/reacoes-familias-mk/mk-4/family-ff86df60.png",
+      "sha256": "77421c0ca2ee371f008cfd59f394e85b97b3076826c7d4633e8145b56585205f"
+    },
+    {
+      "file": "arena/assets/reacoes-familias-mk/mk-4/family-ff86fda0.png",
+      "sha256": "3a7477c14fbd95cb276b932049dc7f695f586217c54d4388a5aefc7c25c5dccb"
+    },
+    {
+      "file": "arena/assets/reacoes-familias-mk/mk-4/family-ff86fe00.png",
+      "sha256": "6c11b052b220d03870b3ec623757e2c5cc233d79e03478ca9422b0842a9bd631"
+    },
+    {
+      "file": "arena/assets/reacoes-familias-mk/mk-4/family-ff872740.png",
+      "sha256": "dd7cfd3a8520d16b8b97a114d1b8ae28f9a803680e365a39acfaf8c955cae463"
+    },
+    {
+      "file": "arena/assets/reacoes-familias-mk/mk-4/family-ff8727a0.png",
+      "sha256": "918d36d5ed7e5dfde9b8c43104a2880290bc32ebbef1612318f328def3e7e2ab"
+    },
+    {
+      "file": "arena/assets/reacoes-familias-mk/mk-4/family-ff872800.png",
+      "sha256": "ec9de5906fb55db92489384caa57c4a941e42d1b92a2bbafa25f982b209777ef"
+    },
+    {
+      "file": "arena/assets/reacoes-familias-mk/mk-4/family-ff872900.png",
+      "sha256": "18c0e385987dfb802d8c0afdaaab2c818aaecad7de8187ab5a1a553f04140e28"
+    },
+    {
+      "file": "arena/assets/reacoes-familias-mk/mk-4/family-ff872960.png",
+      "sha256": "3ad03696bc60e7c45071778b998db844d577780ce1f6cd4840e437834e0fc17c"
+    },
+    {
+      "file": "arena/assets/reacoes-familias-mk/mk-4/family-ff8729c0.png",
+      "sha256": "a139cb70befabc126626dcf159927867bf1bcb3573014a9e7eaad9512c3e153a"
+    },
+    {
+      "file": "arena/assets/reacoes-familias-mk/mk-4/family-ff873400.png",
+      "sha256": "90e4271f54b86126d5ea98cce04b4d70060e71523a5a316e47d6fa9a6493463b"
+    },
+    {
+      "file": "arena/assets/reacoes-familias-mk/mk-4/family-ff873460.png",
+      "sha256": "03a858e4bd3eb38e383253e6f19d9093f9f257a3f471c04a05df028cd0ebfe58"
+    },
+    {
+      "file": "arena/assets/reacoes-familias-mk/mk-4/family-ff8734a0.png",
+      "sha256": "3696603eb9fbf86d53fa8c51fd74595ef93d96b38c1e418d36ba70ec4b0fc9f3"
+    },
+    {
+      "file": "arena/assets/reacoes-familias-mk/mk-4/family-ff8734e0.png",
+      "sha256": "531ff9c3ecab2f50761ecd5ecd485c8262de86cb281caa6fdbed0d58d53b3bb2"
+    },
+    {
+      "file": "arena/assets/reacoes-familias-mk/mk-4/family-ff873560.png",
+      "sha256": "87732563b5e5466505efcc30778e5a46b1b336605c53e41bd644e7ff3c62753c"
+    },
+    {
+      "file": "arena/assets/reacoes-familias-mk/mk-4/family-ff8735c0.png",
+      "sha256": "0cbc1528832c331b13628a70f5a53d2fa02d07cf05eb855d06b42be093976fb0"
+    },
+    {
+      "file": "arena/assets/reacoes-familias-mk/mk-4/family-ff873600.png",
+      "sha256": "1eaba1ebf8b540cb56bbfb1a92e099eedc7741107830d740a0f8f216bcb8298a"
+    },
+    {
+      "file": "arena/assets/reacoes-familias-mk/mk-4/family-ff873720.png",
+      "sha256": "fbe822ddbe2a4cdd33f86dcc1da27c2a8ca10abc2237117aef37b809229a2893"
+    },
+    {
+      "file": "arena/assets/reacoes-familias-mk/mk-4/family-ff873780.png",
+      "sha256": "38f2ed90a932faa416aeb0699df1a98eb1f383c380216227c9efecf3873a6acd"
+    },
+    {
+      "file": "arena/assets/reacoes-familias-mk/mk-4/family-ff8737c0.png",
+      "sha256": "a4f8948dbae5a758897167c81713f450b72667f679a3c3fcc36a95b28c8b48fa"
+    },
+    {
+      "file": "arena/assets/reacoes-familias-mk/mk-4/family-ff873800.png",
+      "sha256": "69c11d4a638ab726f105ed8bc3e945dcc4ca71538726566c535878655135b118"
+    },
+    {
+      "file": "arena/assets/reacoes-familias-mk/mk-4/family-ff873860.png",
+      "sha256": "274cba358c7f3a5df93512e15e28ff29fdb8f010660d1cbd981ca601d9464c27"
+    },
+    {
+      "file": "arena/assets/reacoes-familias-mk/mk-4/family-ff8738a0.png",
+      "sha256": "185c65860c77938b4b40cc7fd0765008661f722c4c96647ddaa15c95429435e0"
+    },
+    {
+      "file": "arena/basicos-reacoes-crouch-cobaias.js",
+      "sha256": "b5aee2ad847ae54d7ed27ba3ae9e809c04f0da9342ae614e6e66f2c2ed7d0709",
+      "normalizedUtf8Sha256": "b083657483f2c5fd2916373db96afbb5a67fd40daa08c77cce0b9c92ef64b086"
+    },
+    {
+      "file": "arena/basicos-corpos-contato-aereo-mk.js",
+      "sha256": "a8579d38cb3cac5c762a50aeec6d810f0fe28796d61c8c011b5d2834274df344",
+      "normalizedUtf8Sha256": "8567cca004d197670d81c01277c0e4ee4215dd89a93af6b03e6bc5ec44bce725"
+    },
+    {
+      "file": "arena/assets/reacoes-crouch-cobaias/mk-1/crouch-reaction-ff837a90.png",
+      "sha256": "0c653c6c1ef88a787cecc4c4646a18497ed53e057cac3b8da7e7854e65abe442"
+    },
+    {
+      "file": "arena/assets/reacoes-crouch-cobaias/mk-1/crouch-reaction-ff8387b0.png",
+      "sha256": "39b06b846eaf935e6b6554d2b0bd6bd84647afa1137dd8adc910e8c2b26cb19c"
+    },
+    {
+      "file": "arena/assets/reacoes-crouch-cobaias/mk-1/crouch-reaction-ff8388f0.png",
+      "sha256": "9a4737c5c5b502d9f58a94abcf9637c9f8d9735a6e2138f329fc189df9abf072"
+    },
+    {
+      "file": "arena/assets/reacoes-crouch-cobaias/mk-1/crouch-reaction-ff838950.png",
+      "sha256": "d968a1182fa2d3ca6a8133f67d5274831b322f634f3be90d9e59428590025d6e"
+    },
+    {
+      "file": "arena/assets/reacoes-crouch-cobaias/mk-1/crouch-reaction-ff838ab0.png",
+      "sha256": "ca03aaad0d69ac9ebea4cb815f1604e60994835501de2d13dca86df3f0d6d026"
+    },
+    {
+      "file": "arena/assets/reacoes-crouch-cobaias/mk-1/crouch-reaction-ff838b10.png",
+      "sha256": "c3bd5cc6a0723757f6e3d11817c872ab48287668cdf8a005bb5f82c5f9ae2bd6"
+    },
+    {
+      "file": "arena/assets/reacoes-crouch-cobaias/mk-1/crouch-reaction-ff838c70.png",
+      "sha256": "3f3e2a5b41a0fdb4b6392d7d7f4c9a29a8d33b1f4c8bcf9f4a4c522d00529a03"
+    },
+    {
+      "file": "arena/assets/reacoes-crouch-cobaias/mk-1/crouch-reaction-ff838cd0.png",
+      "sha256": "c2646c4aa25660b26e30d5f8fb121ab0379951be09931ad7a65877456e1028da"
+    },
+    {
+      "file": "arena/assets/reacoes-crouch-cobaias/mk-1/crouch-reaction-ff838d30.png",
+      "sha256": "ad0e041fb8e6e9653a3ee96baa77817e97548b60a461b0357054a756dbf49e3f"
+    },
+    {
+      "file": "arena/assets/reacoes-crouch-cobaias/mk-1/crouch-reaction-ff838eb0.png",
+      "sha256": "c74967f4709eb499bacd344c8cbf2f7a2c121280d4cf83000b5ded023fa93f9c"
+    },
+    {
+      "file": "arena/assets/reacoes-crouch-cobaias/mk-1/crouch-reaction-ff838f10.png",
+      "sha256": "2104a390bd9dd1b48af67d5fb307f770fb680d150d92cdd020fdc77b7f774f8e"
+    },
+    {
+      "file": "arena/assets/reacoes-crouch-cobaias/mk-1/crouch-reaction-ff838f70.png",
+      "sha256": "7ed4caf078f12fb4a401595b6671cdb8828e42c0b6bfa0b5604a39fd866ab183"
+    },
+    {
+      "file": "arena/assets/reacoes-crouch-cobaias/mk-1/crouch-reaction-ff838ff0.png",
+      "sha256": "f5809963d4ea5870b0ee1d33b897a20477cb6751d890b352e20aed124ef0e0fa"
+    },
+    {
+      "file": "arena/assets/reacoes-crouch-cobaias/mk-1/crouch-reaction-ff839150.png",
+      "sha256": "307ad82e2912ace719055d32e040c5db1489042047dc4e8e686e7c246600afde"
+    },
+    {
+      "file": "arena/assets/reacoes-crouch-cobaias/mk-1/crouch-reaction-ff8391b0.png",
+      "sha256": "f95e4fd84b15592c31385dd88695744f4b5ce4d2aeb8f44c07d79b8ac153ba81"
+    },
+    {
+      "file": "arena/assets/reacoes-crouch-cobaias/mk-1/crouch-reaction-ff839230.png",
+      "sha256": "4d0be77d0ebbdf41ded357e7f4bc8d435164e46f413bb0305c951e25a4dabdeb"
+    },
+    {
+      "file": "arena/assets/reacoes-crouch-cobaias/mk-1/crouch-reaction-ff839590.png",
+      "sha256": "02c7526d8801686ef034f0606685cf619850b69efa6f6618fc57dcbc6f73b4b3"
+    },
+    {
+      "file": "arena/assets/reacoes-crouch-cobaias/mk-1/crouch-reaction-ff839610.png",
+      "sha256": "9c6adc73480033aa4a0e25fe52bb303b9456162a5890a4e3da9c8debf820ff2d"
+    },
+    {
+      "file": "arena/assets/reacoes-crouch-cobaias/mk-1/crouch-reaction-ff83c330.png",
+      "sha256": "fd2b9738849ee256eb31c23389a0fac4f17e096cee14db2429f7cc2689d1c0c6"
+    },
+    {
+      "file": "arena/assets/reacoes-crouch-cobaias/mk-1/crouch-reaction-ff83c370.png",
+      "sha256": "68f0875df6aa5e44870e54247e310e5f1e7b2207001e45abf4f99fdcc4485b3e"
+    },
+    {
+      "file": "arena/assets/reacoes-crouch-cobaias/mk-1/crouch-reaction-ff83c3d0.png",
+      "sha256": "cf2836ceeedbcaf24b773d0869f64da83306b4ac4cb19b08b32c75052a9e1612"
+    },
+    {
+      "file": "arena/assets/reacoes-crouch-cobaias/mk-1/crouch-reaction-ff83c430.png",
+      "sha256": "71b17d31cd19c07cb8b2af5d1fa6225c0753ac85d067e18a5ce5a8ff57127146"
+    },
+    {
+      "file": "arena/assets/reacoes-crouch-cobaias/mk-1/crouch-reaction-ff83c490.png",
+      "sha256": "973597e062298107c55c3b8a6bda0cbbfce8d8f6a1c0014a01ce16c4c65178fd"
+    },
+    {
+      "file": "arena/assets/reacoes-crouch-cobaias/mk-1/crouch-reaction-ff83c4f0.png",
+      "sha256": "c223fa67e6eadf377b6e33b97f04fe42c4b5a5211569c04ec7b9da05dcf94259"
+    },
+    {
+      "file": "arena/assets/reacoes-crouch-cobaias/mk-1/crouch-reaction-ff83c530.png",
+      "sha256": "6f8a727ced2922bf25c80a77c93ac540224046347141d0d99e6f417c06e00ef2"
+    },
+    {
+      "file": "arena/assets/reacoes-crouch-cobaias/mk-1/crouch-reaction-ff83c650.png",
+      "sha256": "49b77925b71b2dde843d0743dcc6e06553418e71442a2c9dea829f7a88f88bed"
+    },
+    {
+      "file": "arena/assets/reacoes-crouch-cobaias/mk-1/crouch-reaction-ff83c690.png",
+      "sha256": "6351b3007138eecf7460353ca16941c666fbe1da6d86f34ec41b218d4ecfc7f6"
+    },
+    {
+      "file": "arena/assets/reacoes-crouch-cobaias/mk-1/crouch-reaction-ff83c6d0.png",
+      "sha256": "e7261c1a4ee033f0d791ea26568a6e9558d4d5cd90e8508a895f8fc66e4bb5a0"
+    },
+    {
+      "file": "arena/assets/reacoes-crouch-cobaias/mk-1/crouch-reaction-ff83c710.png",
+      "sha256": "ea4a9c481dd05456111c66f6c0d7400be14d5c6aeac35533535ed5b9c6b7137a"
+    },
+    {
+      "file": "arena/assets/reacoes-crouch-cobaias/mk-1/crouch-reaction-ff83c770.png",
+      "sha256": "41b38f05d436b784bc41f4a897571f222e70ae4ccd671a976249d856ccb55491"
+    },
+    {
+      "file": "arena/assets/reacoes-crouch-cobaias/mk-1/crouch-reaction-ff83c7b0.png",
+      "sha256": "93ebab430e5aca4d2880448117a7b48b68175971b91fb3061aa47e6c8a0c5ade"
+    },
+    {
+      "file": "arena/assets/reacoes-crouch-cobaias/mk-4/crouch-reaction-ff86cdc0.png",
+      "sha256": "58653852da0f59773fa70dbd0663ec2cefcb68cf419b2a6bac247f2913c8e5ee"
+    },
+    {
+      "file": "arena/assets/reacoes-crouch-cobaias/mk-4/crouch-reaction-ff86da60.png",
+      "sha256": "8cca3dfa54697522ca6f85e0eebc36af97521aecb636e757682f9df21b88fd8f"
+    },
+    {
+      "file": "arena/assets/reacoes-crouch-cobaias/mk-4/crouch-reaction-ff86dd40.png",
+      "sha256": "3a215dc97bc9790e915b9556e0d11b2bb0c512dbf45bc3b57992b84f00d9a717"
+    },
+    {
+      "file": "arena/assets/reacoes-crouch-cobaias/mk-4/crouch-reaction-ff86dda0.png",
+      "sha256": "bcc7af2bda6d11169b135e4f881c64cabd6be9b036b228474499704c9829f2e0"
+    },
+    {
+      "file": "arena/assets/reacoes-crouch-cobaias/mk-4/crouch-reaction-ff86e0c0.png",
+      "sha256": "89c8e3d162ad4b5c7c27faaa783e6d830392fdf52c238dc6a3b38d97b24648dc"
+    },
+    {
+      "file": "arena/assets/reacoes-crouch-cobaias/mk-4/crouch-reaction-ff86e120.png",
+      "sha256": "d76612b5d8de85158528b08404c1ff9f35b6635eb22b6d9148df2f31b56a8de4"
+    },
+    {
+      "file": "arena/assets/reacoes-crouch-cobaias/mk-4/crouch-reaction-ff86e4a0.png",
+      "sha256": "8095b1a23d2bd7da52b7b7c912491f8c3c6603ac82a06ebecd5f6af3e834a2ac"
+    },
+    {
+      "file": "arena/assets/reacoes-crouch-cobaias/mk-4/crouch-reaction-ff86e600.png",
+      "sha256": "7a6c0ca5741489e003fb66b8ec16c6300fcd537f1de351b624d5bf200e7942ce"
+    },
+    {
+      "file": "arena/assets/reacoes-crouch-cobaias/mk-4/crouch-reaction-ff86e660.png",
+      "sha256": "986868b78d1dc8c20a6d8ff8f6c6ce0e80412bfd27511ff4590925ed74e19d5c"
+    },
+    {
+      "file": "arena/assets/reacoes-crouch-cobaias/mk-4/crouch-reaction-ff86e6e0.png",
+      "sha256": "427351538be281ad966adefad1233865945bcb6c228b8b7f5fa90da75f08695e"
+    },
+    {
+      "file": "arena/assets/reacoes-crouch-cobaias/mk-4/crouch-reaction-ff86e880.png",
+      "sha256": "da31ae4329a3f02402324a1443753bdc376885a0b14bb8bbda8629c67989f55c"
+    },
+    {
+      "file": "arena/assets/reacoes-crouch-cobaias/mk-4/crouch-reaction-ff86e8e0.png",
+      "sha256": "e58bd9022733fd4da4ddba3b35d5907db717a7c4fc3e46817e7630d5fe9e4c65"
+    },
+    {
+      "file": "arena/assets/reacoes-crouch-cobaias/mk-4/crouch-reaction-ff86e940.png",
+      "sha256": "1329d50832f651e5b7cd00af5f06d0ce8e94231f8a50c15d11146b13a34583d9"
+    },
+    {
+      "file": "arena/assets/reacoes-crouch-cobaias/mk-4/crouch-reaction-ff86e9a0.png",
+      "sha256": "d3a21a857a4ad644b6b672722c6a59d58220cea36f36bc5d8a16ac00496586cd"
+    },
+    {
+      "file": "arena/assets/reacoes-crouch-cobaias/mk-4/crouch-reaction-ff86f320.png",
+      "sha256": "3489e313dde7fd7c940cead114fa4c4ae739e24268d33436d91b8ff2d0e90dc1"
+    },
+    {
+      "file": "arena/assets/reacoes-crouch-cobaias/mk-4/crouch-reaction-ff872900.png",
+      "sha256": "18c0e385987dfb802d8c0afdaaab2c818aaecad7de8187ab5a1a553f04140e28"
+    },
+    {
+      "file": "arena/assets/reacoes-crouch-cobaias/mk-4/crouch-reaction-ff872960.png",
+      "sha256": "3ad03696bc60e7c45071778b998db844d577780ce1f6cd4840e437834e0fc17c"
+    },
+    {
+      "file": "arena/assets/reacoes-crouch-cobaias/mk-4/crouch-reaction-ff8729c0.png",
+      "sha256": "a139cb70befabc126626dcf159927867bf1bcb3573014a9e7eaad9512c3e153a"
+    },
+    {
+      "file": "arena/assets/reacoes-crouch-cobaias/mk-4/crouch-reaction-ff873400.png",
+      "sha256": "90e4271f54b86126d5ea98cce04b4d70060e71523a5a316e47d6fa9a6493463b"
+    },
+    {
+      "file": "arena/assets/reacoes-crouch-cobaias/mk-4/crouch-reaction-ff873460.png",
+      "sha256": "03a858e4bd3eb38e383253e6f19d9093f9f257a3f471c04a05df028cd0ebfe58"
+    },
+    {
+      "file": "arena/assets/reacoes-crouch-cobaias/mk-4/crouch-reaction-ff8734a0.png",
+      "sha256": "3696603eb9fbf86d53fa8c51fd74595ef93d96b38c1e418d36ba70ec4b0fc9f3"
+    },
+    {
+      "file": "arena/assets/reacoes-crouch-cobaias/mk-4/crouch-reaction-ff8734e0.png",
+      "sha256": "531ff9c3ecab2f50761ecd5ecd485c8262de86cb281caa6fdbed0d58d53b3bb2"
+    },
+    {
+      "file": "arena/assets/reacoes-crouch-cobaias/mk-4/crouch-reaction-ff873560.png",
+      "sha256": "87732563b5e5466505efcc30778e5a46b1b336605c53e41bd644e7ff3c62753c"
+    },
+    {
+      "file": "arena/assets/reacoes-crouch-cobaias/mk-4/crouch-reaction-ff8735c0.png",
+      "sha256": "0cbc1528832c331b13628a70f5a53d2fa02d07cf05eb855d06b42be093976fb0"
+    },
+    {
+      "file": "arena/assets/reacoes-crouch-cobaias/mk-4/crouch-reaction-ff873600.png",
+      "sha256": "1eaba1ebf8b540cb56bbfb1a92e099eedc7741107830d740a0f8f216bcb8298a"
+    },
+    {
+      "file": "arena/assets/reacoes-crouch-cobaias/mk-4/crouch-reaction-ff873720.png",
+      "sha256": "fbe822ddbe2a4cdd33f86dcc1da27c2a8ca10abc2237117aef37b809229a2893"
+    },
+    {
+      "file": "arena/assets/reacoes-crouch-cobaias/mk-4/crouch-reaction-ff873780.png",
+      "sha256": "38f2ed90a932faa416aeb0699df1a98eb1f383c380216227c9efecf3873a6acd"
+    },
+    {
+      "file": "arena/assets/reacoes-crouch-cobaias/mk-4/crouch-reaction-ff8737c0.png",
+      "sha256": "a4f8948dbae5a758897167c81713f450b72667f679a3c3fcc36a95b28c8b48fa"
+    },
+    {
+      "file": "arena/assets/reacoes-crouch-cobaias/mk-4/crouch-reaction-ff873800.png",
+      "sha256": "69c11d4a638ab726f105ed8bc3e945dcc4ca71538726566c535878655135b118"
+    },
+    {
+      "file": "arena/assets/reacoes-crouch-cobaias/mk-4/crouch-reaction-ff873860.png",
+      "sha256": "274cba358c7f3a5df93512e15e28ff29fdb8f010660d1cbd981ca601d9464c27"
+    },
+    {
+      "file": "arena/assets/reacoes-crouch-cobaias/mk-4/crouch-reaction-ff8738a0.png",
+      "sha256": "185c65860c77938b4b40cc7fd0765008661f722c4c96647ddaa15c95429435e0"
+    },
+    {
+      "file": "arena/assets/reacoes-crouch-cobaias/scorpion/crouch-reaction-ff936770.png",
+      "sha256": "73a94218061e57725f8d81252dff2ac8deeb97d5819243b82fed36ade3e53e7f"
+    },
+    {
+      "file": "arena/assets/reacoes-crouch-cobaias/scorpion/crouch-reaction-ff936830.png",
+      "sha256": "fe9f18d5b5ad5404d9344c5a10887a348a507c07a988b7b927e3fcb4a6bd56b1"
+    },
+    {
+      "file": "arena/assets/reacoes-crouch-cobaias/scorpion/crouch-reaction-ff937850.png",
+      "sha256": "2570bb0f5b09f6e87f3b80d91ddeb527305a86b03214567bcb5c6410c3dd75df"
+    },
+    {
+      "file": "arena/assets/reacoes-crouch-cobaias/scorpion/crouch-reaction-ff9378b0.png",
+      "sha256": "ea55bd41d6f9fc8a2c851fbab27031471c1adde4a2e1757f2fa9e4bf957901b9"
+    },
+    {
+      "file": "arena/assets/reacoes-crouch-cobaias/scorpion/crouch-reaction-ff937b90.png",
+      "sha256": "b53ef7d655a38a849b0cb873f34673d368f3499b6782543cb41646a153b9bfc7"
+    },
+    {
+      "file": "arena/assets/reacoes-crouch-cobaias/scorpion/crouch-reaction-ff937bf0.png",
+      "sha256": "437ef8a35634142dbcb5ec4f900927a2c5be762fe70e5289053d7ddfd2211fec"
+    },
+    {
+      "file": "arena/assets/reacoes-crouch-cobaias/scorpion/crouch-reaction-ff938870.png",
+      "sha256": "79a2759b85a99763ed2441007e1ccab1061b2caab4d63d206c08b1273b8ed46a"
+    },
+    {
+      "file": "arena/assets/reacoes-crouch-cobaias/scorpion/crouch-reaction-ff9388d0.png",
+      "sha256": "fa0a923649e94006dc9f063ff3fdeb883699b31dd0bc7ecb8361b4d08fdf5d94"
+    },
+    {
+      "file": "arena/assets/reacoes-crouch-cobaias/scorpion/crouch-reaction-ff938930.png",
+      "sha256": "65eec8fcaec18a3d7d0bb895ef94c945985714dbf534f9932359afdbfa64279a"
+    },
+    {
+      "file": "arena/assets/reacoes-crouch-cobaias/scorpion/crouch-reaction-ff93d730.png",
+      "sha256": "0464c94b30be632189352c6bebc9d836524026e9c0feb5d454acc190526260b9"
+    },
+    {
+      "file": "arena/assets/reacoes-crouch-cobaias/scorpion/crouch-reaction-ff93d790.png",
+      "sha256": "604fa0605e8a4d6ac58642c78641121d3aa94c657d6369d3f6e470b177bd05e0"
+    },
+    {
+      "file": "arena/assets/reacoes-crouch-cobaias/scorpion/crouch-reaction-ff93d7f0.png",
+      "sha256": "1d7e98c38c4003ab3a6c8a85832ec920ccfee4279b5740396cc47c03f3ff9628"
+    },
+    {
+      "file": "arena/assets/reacoes-crouch-cobaias/scorpion/crouch-reaction-ff93def0.png",
+      "sha256": "5073a7ebe2c45478f55208443ca322f55f2e7cf27e57bf51798b6d47654bc6e2"
+    },
+    {
+      "file": "arena/assets/reacoes-crouch-cobaias/scorpion/crouch-reaction-ff93df50.png",
+      "sha256": "da85539b0ec1acfb8b437b7d4fc3cf29b50af3f29c302bf83fa2289882aaf3a4"
+    },
+    {
+      "file": "arena/assets/reacoes-crouch-cobaias/scorpion/crouch-reaction-ff93df90.png",
+      "sha256": "180abb593c8ec2b55fdd1b1e2fbde4a9f36bd792ede123b5d2abe167fc1cb1f3"
+    },
+    {
+      "file": "arena/assets/reacoes-crouch-cobaias/scorpion/crouch-reaction-ff93dfd0.png",
+      "sha256": "f72c720e2f1e75e69b38e04a6875e2cc2b875ab46c1bf5577e6773a7b27238b5"
+    },
+    {
+      "file": "arena/assets/reacoes-crouch-cobaias/scorpion/crouch-reaction-ff93e010.png",
+      "sha256": "a2d1b7b5006006a6a51ca4a1af5ee74397eaae0f205c4ed9bd40435178aff09f"
+    },
+    {
+      "file": "arena/assets/reacoes-crouch-cobaias/scorpion/crouch-reaction-ff93e070.png",
+      "sha256": "eb6401c00255c37680507a4e201b46275cea61a2664fcdfbc8aa483886791a04"
+    },
+    {
+      "file": "arena/assets/reacoes-crouch-cobaias/scorpion/crouch-reaction-ff93e0d0.png",
+      "sha256": "c5b96d3c4524b2a7f0e09314475989cd664c6b65c48df3a868eee6865f416096"
+    },
+    {
+      "file": "arena/assets/reacoes-crouch-cobaias/scorpion/crouch-reaction-ff93e110.png",
+      "sha256": "f8458b8ee9ae63983d86531cbfd94972c7a006e4ff52e6a591ff10c9ff303c0b"
+    },
+    {
+      "file": "arena/assets/reacoes-crouch-cobaias/scorpion/crouch-reaction-ff93e230.png",
+      "sha256": "0d7f6e5d2cc04a4b073a27c1becbc5c33ff9252a40f31a678c4c552b69b09880"
+    },
+    {
+      "file": "arena/assets/reacoes-crouch-cobaias/scorpion/crouch-reaction-ff93e270.png",
+      "sha256": "193537b9a2a71f417f0a6deabf56dac2efbbc353343570091d6f8925da18c193"
+    },
+    {
+      "file": "arena/assets/reacoes-crouch-cobaias/scorpion/crouch-reaction-ff93e2b0.png",
+      "sha256": "4f840d5e7f9ca52d1796e104755891e3bc9143dbc812194111e116b2898b6311"
+    },
+    {
+      "file": "arena/assets/reacoes-crouch-cobaias/scorpion/crouch-reaction-ff93e2f0.png",
+      "sha256": "444a6d63f0aa932630a6ac465604a5f145da2a3269d07daa137f9f5910e2f5ab"
+    },
+    {
+      "file": "arena/assets/reacoes-crouch-cobaias/scorpion/crouch-reaction-ff93e350.png",
+      "sha256": "cca5a208894fca624da63efc0ec3b89cd9fb1cbe4e8a3cb401d3991429e30445"
+    },
+    {
+      "file": "arena/assets/reacoes-crouch-cobaias/scorpion/crouch-reaction-ff93e3b0.png",
+      "sha256": "1bdbf67079faca6392b4b458fdb6f60a5b8b969e8b0f814779e316d424f378e3"
     }
   ]
 }

@@ -1,0 +1,11 @@
+{
+  "source": "basicos-nativos-frescos-20261206\\mk-18\\provas\\crouch_close_hp\\trace.json",
+  "sourceSha256": "8edc4b59b96d24d499401ddeb92e776321cddf45c63ff48fb70ca9fd586c003f",
+  "start": 14,
+  "end": 110,
+  "samples": 96,
+  "land": 63,
+  "getup": 74,
+  "maximumHeight": 186.0,
+  "quickBranchIndependentValidationPending": true
+}

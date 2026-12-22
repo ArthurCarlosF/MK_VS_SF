@@ -33,5 +33,6 @@
   "basicAttacksOriginalFidelityValidated": false,
   "basicAttacksNewlyApprovedCheckboxes": 0,
   "basicAttacksProgressReport": "validacao-golpes-basicos/progresso.json",
-  "strictBasicValidationReport": "validacao-golpes-basicos/rigorosa-scorpion/progresso.json"
+  "strictBasicValidationReport": "validacao-golpes-basicos/rigorosa-scorpion/progresso.json",
+  "basicAttacksReactionProgress": "validacao-golpes-basicos/cobaias-corpos/resumo-cobaias-corpos.json"
 }
