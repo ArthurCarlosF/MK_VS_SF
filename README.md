@@ -46,7 +46,7 @@ Correções de golpes básicos em 09/12/2026: dano SF pelas tabelas originais, c
 
 Validação rigorosa do Scorpion: corrigidas as janelas do chute giratório e do soco aéreo para frente (568 casos originais aprovados) e quatro reações visuais de Sub-Zero conferidas em oito testes independentes. A validação completa do personagem e dos demais 42 continua pendente. Consulte [o relatório desta rodada](Validacao%20rigorosa%20dos%20golpes%20basicos.txt).
 
-Reações básicas de Scorpion: corrigidos recuo na defesa aérea, arco comum do uppercut, poses após contato e empurrão nos contatos aéreos baixos. A bateria R3 aprova 220 casos e ainda reprova oito; a auditoria visual R2 tem 84 divergências pendentes. A caixa de golpes básicos continua desmarcada. Consulte [o progresso desta rodada](validacao-golpes-basicos/cobaias-corpos/resumo-cobaias-corpos.json).
+Reações básicas de Scorpion: as oito divergências R3 contra Sonya foram corrigidas. A bateria completa passou em 228/228 contatos, além de 30 novos casos reservados e 66 verificações do limite fracionário de colisão. A auditoria visual R2 e outras etapas da validação completa continuam pendentes; nenhuma caixa nova foi marcada. Consulte [o progresso desta correção](validacao-golpes-basicos/sonya-oito/resumo-sonya-oito.json).
 
 ## Organização e publicação
 

@@ -1,0 +1,62 @@
+{
+  "date": "23/12/2026",
+  "requestedEightDivergencesResolved": true,
+  "mainPlanChanged": false,
+  "newCheckboxes": 0,
+  "fullCharacterValidationComplete": false,
+  "nativeR3": {
+    "passed": 228,
+    "failed": 0,
+    "noContact": 28
+  },
+  "additionalReplay": {
+    "passed": 32,
+    "trainingCases": 2,
+    "heldOutCasesPassed": 30
+  },
+  "nativeFractionalBoundaryChecks": 66,
+  "functional": {
+    "passed": 2732,
+    "failed": 0,
+    "characters": [
+      "scorpion",
+      "mk-1"
+    ]
+  },
+  "nativeWindows": 568,
+  "nativeMirrorContactMK": 1495,
+  "nativeContactR2": 560,
+  "nativeContactR3": 400,
+  "pendingOutsideThisFix": [
+    "R2 visual/position audit: 84 previously recorded divergences, not revalidated here",
+    "Uppercut quick-recovery independent comparison",
+    "Remaining effects, blood and audio comparison",
+    "Other unvalidated character-level cases"
+  ],
+  "backup": "D:\\Projetos\\Mortal Kombat vs Street Fighter\\backups\\sonya-oito-20261223-180831",
+  "source": {
+    "source": "evidencias\\validacao-sonya-oito-20261222\\original\\mk-1\\trace.json",
+    "sourceCase": "airVertical-standing-kick-d18",
+    "sourceSha256": "f94ec786c6064b2ebba6c74ea457e1b1cdbafdce9d3cef769457652caf467949",
+    "start": 42,
+    "end": 59,
+    "samples": 17,
+    "passivePoseHeights": {
+      "0xff8379d0": 125,
+      "0xff837a30": 124,
+      "0xff837a90": 123,
+      "0xff837af0": 123,
+      "0xff837b50": 125,
+      "0xff837bb0": 126,
+      "0xff837c10": 126,
+      "0xff837c70": 126,
+      "0xff8396f0": 123,
+      "0xff839750": 123,
+      "0xff8397b0": 123
+    },
+    "independentValidationComplete": false
+  },
+  "installedBrowserPassed": 2,
+  "installedBoundaryChecksPassed": 66,
+  "completePackageTestsPassed": true
+}

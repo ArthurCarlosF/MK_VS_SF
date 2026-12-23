@@ -1,0 +1,998 @@
+{
+  "revision": "validacao-sonya-oito-20261222",
+  "criterion": "Independent original input replays; both actors after contact; position within one native pixel and one common native frame; native displayed pose within one frame while attacking/reacting. No-contact cases are separately retained. Does not certify blood/audio or active-window boundaries.",
+  "results": [
+    {
+      "rival": "mk-1",
+      "case": "airVertical-standing-kick-d18",
+      "side": 1,
+      "owner": 0,
+      "contact": true,
+      "firstContact": 42,
+      "metrics": {
+        "positionSamples": 192,
+        "poseSamples": 36,
+        "positionFailures": 0,
+        "poseFailures": 0,
+        "missingPoses": 0,
+        "ownerPoseFailures": 0,
+        "targetPoseFailures": 0,
+        "maximumPositionError": 0.25
+      },
+      "pass": true,
+      "bindings": [
+        {
+          "key": "scorpion|mk-1|normal_airVertical_lk|jump|standing|hit",
+          "profile": "nativeSonyaVerticalKickHit",
+          "move": "normal_airVertical_lk",
+          "attacker": "scorpion",
+          "target": "mk-1",
+          "guarded": false,
+          "time": 0.7916666666666651
+        }
+      ],
+      "failures": []
+    },
+    {
+      "rival": "mk-1",
+      "case": "airVertical-standing-kick-d18",
+      "side": -1,
+      "owner": 0,
+      "contact": true,
+      "firstContact": 42,
+      "metrics": {
+        "positionSamples": 192,
+        "poseSamples": 36,
+        "positionFailures": 0,
+        "poseFailures": 0,
+        "missingPoses": 0,
+        "ownerPoseFailures": 0,
+        "targetPoseFailures": 0,
+        "maximumPositionError": 0.25
+      },
+      "pass": true,
+      "bindings": [
+        {
+          "key": "scorpion|mk-1|normal_airVertical_lk|jump|standing|hit",
+          "profile": "nativeSonyaVerticalKickHit",
+          "move": "normal_airVertical_lk",
+          "attacker": "scorpion",
+          "target": "mk-1",
+          "guarded": false,
+          "time": 0.7916666666666651
+        }
+      ],
+      "failures": []
+    },
+    {
+      "rival": "mk-1",
+      "case": "airVertical-standing-kick2-d18",
+      "side": 1,
+      "owner": 0,
+      "contact": true,
+      "firstContact": 42,
+      "metrics": {
+        "positionSamples": 192,
+        "poseSamples": 36,
+        "positionFailures": 0,
+        "poseFailures": 0,
+        "missingPoses": 0,
+        "ownerPoseFailures": 0,
+        "targetPoseFailures": 0,
+        "maximumPositionError": 0.25
+      },
+      "pass": true,
+      "bindings": [
+        {
+          "key": "scorpion|mk-1|airKick|jump|standing|hit",
+          "profile": "nativeSonyaVerticalKickHit",
+          "move": "airKick",
+          "attacker": "scorpion",
+          "target": "mk-1",
+          "guarded": false,
+          "time": 0.7916666666666651
+        }
+      ],
+      "failures": []
+    },
+    {
+      "rival": "mk-1",
+      "case": "airVertical-standing-kick2-d18",
+      "side": -1,
+      "owner": 0,
+      "contact": true,
+      "firstContact": 42,
+      "metrics": {
+        "positionSamples": 192,
+        "poseSamples": 36,
+        "positionFailures": 0,
+        "poseFailures": 0,
+        "missingPoses": 0,
+        "ownerPoseFailures": 0,
+        "targetPoseFailures": 0,
+        "maximumPositionError": 0.25
+      },
+      "pass": true,
+      "bindings": [
+        {
+          "key": "scorpion|mk-1|airKick|jump|standing|hit",
+          "profile": "nativeSonyaVerticalKickHit",
+          "move": "airKick",
+          "attacker": "scorpion",
+          "target": "mk-1",
+          "guarded": false,
+          "time": 0.7916666666666651
+        }
+      ],
+      "failures": []
+    },
+    {
+      "rival": "mk-1",
+      "case": "airVertical-guard-kick-d18",
+      "side": 1,
+      "owner": 0,
+      "contact": true,
+      "firstContact": 43,
+      "metrics": {
+        "positionSamples": 190,
+        "poseSamples": 40,
+        "positionFailures": 0,
+        "poseFailures": 0,
+        "missingPoses": 0,
+        "ownerPoseFailures": 0,
+        "targetPoseFailures": 0,
+        "maximumPositionError": 0.625
+      },
+      "pass": true,
+      "bindings": [
+        {
+          "key": "scorpion|mk-1|normal_airVertical_lk|jump|standing|block",
+          "profile": "nativeAirBlock_airVertical_hk_late__block",
+          "move": "normal_airVertical_lk",
+          "attacker": "scorpion",
+          "target": "mk-1",
+          "guarded": true,
+          "time": 0.8083333333333317
+        }
+      ],
+      "failures": []
+    },
+    {
+      "rival": "mk-1",
+      "case": "airVertical-guard-kick-d18",
+      "side": -1,
+      "owner": 0,
+      "contact": true,
+      "firstContact": 43,
+      "metrics": {
+        "positionSamples": 190,
+        "poseSamples": 40,
+        "positionFailures": 0,
+        "poseFailures": 0,
+        "missingPoses": 0,
+        "ownerPoseFailures": 0,
+        "targetPoseFailures": 0,
+        "maximumPositionError": 0.625
+      },
+      "pass": true,
+      "bindings": [
+        {
+          "key": "scorpion|mk-1|normal_airVertical_lk|jump|standing|block",
+          "profile": "nativeAirBlock_airVertical_hk_late__block",
+          "move": "normal_airVertical_lk",
+          "attacker": "scorpion",
+          "target": "mk-1",
+          "guarded": true,
+          "time": 0.8083333333333317
+        }
+      ],
+      "failures": []
+    },
+    {
+      "rival": "mk-1",
+      "case": "airVertical-guard-kick2-d18",
+      "side": 1,
+      "owner": 0,
+      "contact": true,
+      "firstContact": 43,
+      "metrics": {
+        "positionSamples": 190,
+        "poseSamples": 40,
+        "positionFailures": 0,
+        "poseFailures": 0,
+        "missingPoses": 0,
+        "ownerPoseFailures": 0,
+        "targetPoseFailures": 0,
+        "maximumPositionError": 0.625
+      },
+      "pass": true,
+      "bindings": [
+        {
+          "key": "scorpion|mk-1|airKick|jump|standing|block",
+          "profile": "nativeAirBlock_airVertical_hk_late__block",
+          "move": "airKick",
+          "attacker": "scorpion",
+          "target": "mk-1",
+          "guarded": true,
+          "time": 0.8083333333333317
+        }
+      ],
+      "failures": []
+    },
+    {
+      "rival": "mk-1",
+      "case": "airVertical-guard-kick2-d18",
+      "side": -1,
+      "owner": 0,
+      "contact": true,
+      "firstContact": 43,
+      "metrics": {
+        "positionSamples": 190,
+        "poseSamples": 40,
+        "positionFailures": 0,
+        "poseFailures": 0,
+        "missingPoses": 0,
+        "ownerPoseFailures": 0,
+        "targetPoseFailures": 0,
+        "maximumPositionError": 0.625
+      },
+      "pass": true,
+      "bindings": [
+        {
+          "key": "scorpion|mk-1|airKick|jump|standing|block",
+          "profile": "nativeAirBlock_airVertical_hk_late__block",
+          "move": "airKick",
+          "attacker": "scorpion",
+          "target": "mk-1",
+          "guarded": true,
+          "time": 0.8083333333333317
+        }
+      ],
+      "failures": []
+    },
+    {
+      "rival": "mk-1",
+      "case": "airVertical-standing-kick-d21",
+      "side": 1,
+      "owner": 0,
+      "contact": true,
+      "firstContact": 42,
+      "metrics": {
+        "positionSamples": 198,
+        "poseSamples": 36,
+        "positionFailures": 0,
+        "poseFailures": 0,
+        "missingPoses": 0,
+        "ownerPoseFailures": 0,
+        "targetPoseFailures": 0,
+        "maximumPositionError": 0.25
+      },
+      "pass": true,
+      "bindings": [
+        {
+          "key": "scorpion|mk-1|normal_airVertical_lk|jump|standing|hit",
+          "profile": "nativeSonyaVerticalKickHit",
+          "move": "normal_airVertical_lk",
+          "attacker": "scorpion",
+          "target": "mk-1",
+          "guarded": false,
+          "time": 0.7916666666666651
+        }
+      ],
+      "failures": []
+    },
+    {
+      "rival": "mk-1",
+      "case": "airVertical-standing-kick-d21",
+      "side": -1,
+      "owner": 0,
+      "contact": true,
+      "firstContact": 42,
+      "metrics": {
+        "positionSamples": 198,
+        "poseSamples": 36,
+        "positionFailures": 0,
+        "poseFailures": 0,
+        "missingPoses": 0,
+        "ownerPoseFailures": 0,
+        "targetPoseFailures": 0,
+        "maximumPositionError": 0.25
+      },
+      "pass": true,
+      "bindings": [
+        {
+          "key": "scorpion|mk-1|normal_airVertical_lk|jump|standing|hit",
+          "profile": "nativeSonyaVerticalKickHit",
+          "move": "normal_airVertical_lk",
+          "attacker": "scorpion",
+          "target": "mk-1",
+          "guarded": false,
+          "time": 0.7916666666666651
+        }
+      ],
+      "failures": []
+    },
+    {
+      "rival": "mk-1",
+      "case": "airVertical-standing-kick2-d21",
+      "side": 1,
+      "owner": 0,
+      "contact": true,
+      "firstContact": 42,
+      "metrics": {
+        "positionSamples": 198,
+        "poseSamples": 36,
+        "positionFailures": 0,
+        "poseFailures": 0,
+        "missingPoses": 0,
+        "ownerPoseFailures": 0,
+        "targetPoseFailures": 0,
+        "maximumPositionError": 0.25
+      },
+      "pass": true,
+      "bindings": [
+        {
+          "key": "scorpion|mk-1|airKick|jump|standing|hit",
+          "profile": "nativeSonyaVerticalKickHit",
+          "move": "airKick",
+          "attacker": "scorpion",
+          "target": "mk-1",
+          "guarded": false,
+          "time": 0.7916666666666651
+        }
+      ],
+      "failures": []
+    },
+    {
+      "rival": "mk-1",
+      "case": "airVertical-standing-kick2-d21",
+      "side": -1,
+      "owner": 0,
+      "contact": true,
+      "firstContact": 42,
+      "metrics": {
+        "positionSamples": 198,
+        "poseSamples": 36,
+        "positionFailures": 0,
+        "poseFailures": 0,
+        "missingPoses": 0,
+        "ownerPoseFailures": 0,
+        "targetPoseFailures": 0,
+        "maximumPositionError": 0.25
+      },
+      "pass": true,
+      "bindings": [
+        {
+          "key": "scorpion|mk-1|airKick|jump|standing|hit",
+          "profile": "nativeSonyaVerticalKickHit",
+          "move": "airKick",
+          "attacker": "scorpion",
+          "target": "mk-1",
+          "guarded": false,
+          "time": 0.7916666666666651
+        }
+      ],
+      "failures": []
+    },
+    {
+      "rival": "mk-1",
+      "case": "airVertical-guard-kick-d21",
+      "side": 1,
+      "owner": 0,
+      "contact": true,
+      "firstContact": 43,
+      "metrics": {
+        "positionSamples": 196,
+        "poseSamples": 40,
+        "positionFailures": 0,
+        "poseFailures": 0,
+        "missingPoses": 0,
+        "ownerPoseFailures": 0,
+        "targetPoseFailures": 0,
+        "maximumPositionError": 0.625
+      },
+      "pass": true,
+      "bindings": [
+        {
+          "key": "scorpion|mk-1|normal_airVertical_lk|jump|standing|block",
+          "profile": "nativeAirBlock_airVertical_hk_late__block",
+          "move": "normal_airVertical_lk",
+          "attacker": "scorpion",
+          "target": "mk-1",
+          "guarded": true,
+          "time": 0.8083333333333317
+        }
+      ],
+      "failures": []
+    },
+    {
+      "rival": "mk-1",
+      "case": "airVertical-guard-kick-d21",
+      "side": -1,
+      "owner": 0,
+      "contact": true,
+      "firstContact": 43,
+      "metrics": {
+        "positionSamples": 196,
+        "poseSamples": 40,
+        "positionFailures": 0,
+        "poseFailures": 0,
+        "missingPoses": 0,
+        "ownerPoseFailures": 0,
+        "targetPoseFailures": 0,
+        "maximumPositionError": 0.625
+      },
+      "pass": true,
+      "bindings": [
+        {
+          "key": "scorpion|mk-1|normal_airVertical_lk|jump|standing|block",
+          "profile": "nativeAirBlock_airVertical_hk_late__block",
+          "move": "normal_airVertical_lk",
+          "attacker": "scorpion",
+          "target": "mk-1",
+          "guarded": true,
+          "time": 0.8083333333333317
+        }
+      ],
+      "failures": []
+    },
+    {
+      "rival": "mk-1",
+      "case": "airVertical-guard-kick2-d21",
+      "side": 1,
+      "owner": 0,
+      "contact": true,
+      "firstContact": 43,
+      "metrics": {
+        "positionSamples": 196,
+        "poseSamples": 40,
+        "positionFailures": 0,
+        "poseFailures": 0,
+        "missingPoses": 0,
+        "ownerPoseFailures": 0,
+        "targetPoseFailures": 0,
+        "maximumPositionError": 0.625
+      },
+      "pass": true,
+      "bindings": [
+        {
+          "key": "scorpion|mk-1|airKick|jump|standing|block",
+          "profile": "nativeAirBlock_airVertical_hk_late__block",
+          "move": "airKick",
+          "attacker": "scorpion",
+          "target": "mk-1",
+          "guarded": true,
+          "time": 0.8083333333333317
+        }
+      ],
+      "failures": []
+    },
+    {
+      "rival": "mk-1",
+      "case": "airVertical-guard-kick2-d21",
+      "side": -1,
+      "owner": 0,
+      "contact": true,
+      "firstContact": 43,
+      "metrics": {
+        "positionSamples": 196,
+        "poseSamples": 40,
+        "positionFailures": 0,
+        "poseFailures": 0,
+        "missingPoses": 0,
+        "ownerPoseFailures": 0,
+        "targetPoseFailures": 0,
+        "maximumPositionError": 0.625
+      },
+      "pass": true,
+      "bindings": [
+        {
+          "key": "scorpion|mk-1|airKick|jump|standing|block",
+          "profile": "nativeAirBlock_airVertical_hk_late__block",
+          "move": "airKick",
+          "attacker": "scorpion",
+          "target": "mk-1",
+          "guarded": true,
+          "time": 0.8083333333333317
+        }
+      ],
+      "failures": []
+    },
+    {
+      "rival": "mk-1",
+      "case": "airVertical-standing-kick-d24",
+      "side": 1,
+      "owner": 0,
+      "contact": true,
+      "firstContact": 42,
+      "metrics": {
+        "positionSamples": 204,
+        "poseSamples": 36,
+        "positionFailures": 0,
+        "poseFailures": 0,
+        "missingPoses": 0,
+        "ownerPoseFailures": 0,
+        "targetPoseFailures": 0,
+        "maximumPositionError": 0.25
+      },
+      "pass": true,
+      "bindings": [
+        {
+          "key": "scorpion|mk-1|normal_airVertical_lk|jump|standing|hit",
+          "profile": "nativeSonyaVerticalKickHit",
+          "move": "normal_airVertical_lk",
+          "attacker": "scorpion",
+          "target": "mk-1",
+          "guarded": false,
+          "time": 0.7916666666666651
+        }
+      ],
+      "failures": []
+    },
+    {
+      "rival": "mk-1",
+      "case": "airVertical-standing-kick-d24",
+      "side": -1,
+      "owner": 0,
+      "contact": true,
+      "firstContact": 42,
+      "metrics": {
+        "positionSamples": 204,
+        "poseSamples": 36,
+        "positionFailures": 0,
+        "poseFailures": 0,
+        "missingPoses": 0,
+        "ownerPoseFailures": 0,
+        "targetPoseFailures": 0,
+        "maximumPositionError": 0.25
+      },
+      "pass": true,
+      "bindings": [
+        {
+          "key": "scorpion|mk-1|normal_airVertical_lk|jump|standing|hit",
+          "profile": "nativeSonyaVerticalKickHit",
+          "move": "normal_airVertical_lk",
+          "attacker": "scorpion",
+          "target": "mk-1",
+          "guarded": false,
+          "time": 0.7916666666666651
+        }
+      ],
+      "failures": []
+    },
+    {
+      "rival": "mk-1",
+      "case": "airVertical-standing-kick2-d24",
+      "side": 1,
+      "owner": 0,
+      "contact": true,
+      "firstContact": 42,
+      "metrics": {
+        "positionSamples": 204,
+        "poseSamples": 36,
+        "positionFailures": 0,
+        "poseFailures": 0,
+        "missingPoses": 0,
+        "ownerPoseFailures": 0,
+        "targetPoseFailures": 0,
+        "maximumPositionError": 0.25
+      },
+      "pass": true,
+      "bindings": [
+        {
+          "key": "scorpion|mk-1|airKick|jump|standing|hit",
+          "profile": "nativeSonyaVerticalKickHit",
+          "move": "airKick",
+          "attacker": "scorpion",
+          "target": "mk-1",
+          "guarded": false,
+          "time": 0.7916666666666651
+        }
+      ],
+      "failures": []
+    },
+    {
+      "rival": "mk-1",
+      "case": "airVertical-standing-kick2-d24",
+      "side": -1,
+      "owner": 0,
+      "contact": true,
+      "firstContact": 42,
+      "metrics": {
+        "positionSamples": 204,
+        "poseSamples": 36,
+        "positionFailures": 0,
+        "poseFailures": 0,
+        "missingPoses": 0,
+        "ownerPoseFailures": 0,
+        "targetPoseFailures": 0,
+        "maximumPositionError": 0.25
+      },
+      "pass": true,
+      "bindings": [
+        {
+          "key": "scorpion|mk-1|airKick|jump|standing|hit",
+          "profile": "nativeSonyaVerticalKickHit",
+          "move": "airKick",
+          "attacker": "scorpion",
+          "target": "mk-1",
+          "guarded": false,
+          "time": 0.7916666666666651
+        }
+      ],
+      "failures": []
+    },
+    {
+      "rival": "mk-1",
+      "case": "airVertical-guard-kick-d24",
+      "side": 1,
+      "owner": 0,
+      "contact": true,
+      "firstContact": 43,
+      "metrics": {
+        "positionSamples": 202,
+        "poseSamples": 40,
+        "positionFailures": 0,
+        "poseFailures": 0,
+        "missingPoses": 0,
+        "ownerPoseFailures": 0,
+        "targetPoseFailures": 0,
+        "maximumPositionError": 0.625
+      },
+      "pass": true,
+      "bindings": [
+        {
+          "key": "scorpion|mk-1|normal_airVertical_lk|jump|standing|block",
+          "profile": "nativeAirBlock_airVertical_hk_late__block",
+          "move": "normal_airVertical_lk",
+          "attacker": "scorpion",
+          "target": "mk-1",
+          "guarded": true,
+          "time": 0.8083333333333317
+        }
+      ],
+      "failures": []
+    },
+    {
+      "rival": "mk-1",
+      "case": "airVertical-guard-kick-d24",
+      "side": -1,
+      "owner": 0,
+      "contact": true,
+      "firstContact": 43,
+      "metrics": {
+        "positionSamples": 202,
+        "poseSamples": 40,
+        "positionFailures": 0,
+        "poseFailures": 0,
+        "missingPoses": 0,
+        "ownerPoseFailures": 0,
+        "targetPoseFailures": 0,
+        "maximumPositionError": 0.625
+      },
+      "pass": true,
+      "bindings": [
+        {
+          "key": "scorpion|mk-1|normal_airVertical_lk|jump|standing|block",
+          "profile": "nativeAirBlock_airVertical_hk_late__block",
+          "move": "normal_airVertical_lk",
+          "attacker": "scorpion",
+          "target": "mk-1",
+          "guarded": true,
+          "time": 0.8083333333333317
+        }
+      ],
+      "failures": []
+    },
+    {
+      "rival": "mk-1",
+      "case": "airVertical-guard-kick2-d24",
+      "side": 1,
+      "owner": 0,
+      "contact": true,
+      "firstContact": 43,
+      "metrics": {
+        "positionSamples": 202,
+        "poseSamples": 40,
+        "positionFailures": 0,
+        "poseFailures": 0,
+        "missingPoses": 0,
+        "ownerPoseFailures": 0,
+        "targetPoseFailures": 0,
+        "maximumPositionError": 0.625
+      },
+      "pass": true,
+      "bindings": [
+        {
+          "key": "scorpion|mk-1|airKick|jump|standing|block",
+          "profile": "nativeAirBlock_airVertical_hk_late__block",
+          "move": "airKick",
+          "attacker": "scorpion",
+          "target": "mk-1",
+          "guarded": true,
+          "time": 0.8083333333333317
+        }
+      ],
+      "failures": []
+    },
+    {
+      "rival": "mk-1",
+      "case": "airVertical-guard-kick2-d24",
+      "side": -1,
+      "owner": 0,
+      "contact": true,
+      "firstContact": 43,
+      "metrics": {
+        "positionSamples": 202,
+        "poseSamples": 40,
+        "positionFailures": 0,
+        "poseFailures": 0,
+        "missingPoses": 0,
+        "ownerPoseFailures": 0,
+        "targetPoseFailures": 0,
+        "maximumPositionError": 0.625
+      },
+      "pass": true,
+      "bindings": [
+        {
+          "key": "scorpion|mk-1|airKick|jump|standing|block",
+          "profile": "nativeAirBlock_airVertical_hk_late__block",
+          "move": "airKick",
+          "attacker": "scorpion",
+          "target": "mk-1",
+          "guarded": true,
+          "time": 0.8083333333333317
+        }
+      ],
+      "failures": []
+    },
+    {
+      "rival": "mk-1",
+      "case": "airVertical-standing-kick-d27",
+      "side": 1,
+      "owner": 0,
+      "contact": true,
+      "firstContact": 44,
+      "metrics": {
+        "positionSamples": 206,
+        "poseSamples": 34,
+        "positionFailures": 0,
+        "poseFailures": 0,
+        "missingPoses": 0,
+        "ownerPoseFailures": 0,
+        "targetPoseFailures": 0,
+        "maximumPositionError": 0.375
+      },
+      "pass": true,
+      "bindings": [
+        {
+          "key": "scorpion|mk-1|normal_airVertical_lk|jump|standing|hit",
+          "profile": "nativeSonyaVerticalKickHit",
+          "move": "normal_airVertical_lk",
+          "attacker": "scorpion",
+          "target": "mk-1",
+          "guarded": false,
+          "time": 0.8291666666666649
+        }
+      ],
+      "failures": []
+    },
+    {
+      "rival": "mk-1",
+      "case": "airVertical-standing-kick-d27",
+      "side": -1,
+      "owner": 0,
+      "contact": true,
+      "firstContact": 44,
+      "metrics": {
+        "positionSamples": 206,
+        "poseSamples": 34,
+        "positionFailures": 0,
+        "poseFailures": 0,
+        "missingPoses": 0,
+        "ownerPoseFailures": 0,
+        "targetPoseFailures": 0,
+        "maximumPositionError": 0.375
+      },
+      "pass": true,
+      "bindings": [
+        {
+          "key": "scorpion|mk-1|normal_airVertical_lk|jump|standing|hit",
+          "profile": "nativeSonyaVerticalKickHit",
+          "move": "normal_airVertical_lk",
+          "attacker": "scorpion",
+          "target": "mk-1",
+          "guarded": false,
+          "time": 0.8291666666666649
+        }
+      ],
+      "failures": []
+    },
+    {
+      "rival": "mk-1",
+      "case": "airVertical-standing-kick2-d27",
+      "side": 1,
+      "owner": 0,
+      "contact": true,
+      "firstContact": 44,
+      "metrics": {
+        "positionSamples": 206,
+        "poseSamples": 34,
+        "positionFailures": 0,
+        "poseFailures": 0,
+        "missingPoses": 0,
+        "ownerPoseFailures": 0,
+        "targetPoseFailures": 0,
+        "maximumPositionError": 0.375
+      },
+      "pass": true,
+      "bindings": [
+        {
+          "key": "scorpion|mk-1|airKick|jump|standing|hit",
+          "profile": "nativeSonyaVerticalKickHit",
+          "move": "airKick",
+          "attacker": "scorpion",
+          "target": "mk-1",
+          "guarded": false,
+          "time": 0.8291666666666649
+        }
+      ],
+      "failures": []
+    },
+    {
+      "rival": "mk-1",
+      "case": "airVertical-standing-kick2-d27",
+      "side": -1,
+      "owner": 0,
+      "contact": true,
+      "firstContact": 44,
+      "metrics": {
+        "positionSamples": 206,
+        "poseSamples": 34,
+        "positionFailures": 0,
+        "poseFailures": 0,
+        "missingPoses": 0,
+        "ownerPoseFailures": 0,
+        "targetPoseFailures": 0,
+        "maximumPositionError": 0.375
+      },
+      "pass": true,
+      "bindings": [
+        {
+          "key": "scorpion|mk-1|airKick|jump|standing|hit",
+          "profile": "nativeSonyaVerticalKickHit",
+          "move": "airKick",
+          "attacker": "scorpion",
+          "target": "mk-1",
+          "guarded": false,
+          "time": 0.8291666666666649
+        }
+      ],
+      "failures": []
+    },
+    {
+      "rival": "mk-1",
+      "case": "airVertical-guard-kick-d27",
+      "side": 1,
+      "owner": 0,
+      "contact": true,
+      "firstContact": 44,
+      "metrics": {
+        "positionSamples": 206,
+        "poseSamples": 39,
+        "positionFailures": 0,
+        "poseFailures": 0,
+        "missingPoses": 0,
+        "ownerPoseFailures": 0,
+        "targetPoseFailures": 0,
+        "maximumPositionError": 0.375
+      },
+      "pass": true,
+      "bindings": [
+        {
+          "key": "scorpion|mk-1|normal_airVertical_lk|jump|standing|block",
+          "profile": "nativeAirBlock_airVertical_hk_late__block",
+          "move": "normal_airVertical_lk",
+          "attacker": "scorpion",
+          "target": "mk-1",
+          "guarded": true,
+          "time": 0.8291666666666649
+        }
+      ],
+      "failures": []
+    },
+    {
+      "rival": "mk-1",
+      "case": "airVertical-guard-kick-d27",
+      "side": -1,
+      "owner": 0,
+      "contact": true,
+      "firstContact": 44,
+      "metrics": {
+        "positionSamples": 206,
+        "poseSamples": 39,
+        "positionFailures": 0,
+        "poseFailures": 0,
+        "missingPoses": 0,
+        "ownerPoseFailures": 0,
+        "targetPoseFailures": 0,
+        "maximumPositionError": 0.375
+      },
+      "pass": true,
+      "bindings": [
+        {
+          "key": "scorpion|mk-1|normal_airVertical_lk|jump|standing|block",
+          "profile": "nativeAirBlock_airVertical_hk_late__block",
+          "move": "normal_airVertical_lk",
+          "attacker": "scorpion",
+          "target": "mk-1",
+          "guarded": true,
+          "time": 0.8291666666666649
+        }
+      ],
+      "failures": []
+    },
+    {
+      "rival": "mk-1",
+      "case": "airVertical-guard-kick2-d27",
+      "side": 1,
+      "owner": 0,
+      "contact": true,
+      "firstContact": 44,
+      "metrics": {
+        "positionSamples": 206,
+        "poseSamples": 39,
+        "positionFailures": 0,
+        "poseFailures": 0,
+        "missingPoses": 0,
+        "ownerPoseFailures": 0,
+        "targetPoseFailures": 0,
+        "maximumPositionError": 0.375
+      },
+      "pass": true,
+      "bindings": [
+        {
+          "key": "scorpion|mk-1|airKick|jump|standing|block",
+          "profile": "nativeAirBlock_airVertical_hk_late__block",
+          "move": "airKick",
+          "attacker": "scorpion",
+          "target": "mk-1",
+          "guarded": true,
+          "time": 0.8291666666666649
+        }
+      ],
+      "failures": []
+    },
+    {
+      "rival": "mk-1",
+      "case": "airVertical-guard-kick2-d27",
+      "side": -1,
+      "owner": 0,
+      "contact": true,
+      "firstContact": 44,
+      "metrics": {
+        "positionSamples": 206,
+        "poseSamples": 39,
+        "positionFailures": 0,
+        "poseFailures": 0,
+        "missingPoses": 0,
+        "ownerPoseFailures": 0,
+        "targetPoseFailures": 0,
+        "maximumPositionError": 0.375
+      },
+      "pass": true,
+      "bindings": [
+        {
+          "key": "scorpion|mk-1|airKick|jump|standing|block",
+          "profile": "nativeAirBlock_airVertical_hk_late__block",
+          "move": "airKick",
+          "attacker": "scorpion",
+          "target": "mk-1",
+          "guarded": true,
+          "time": 0.8291666666666649
+        }
+      ],
+      "failures": []
+    }
+  ]
+}

@@ -1,0 +1,21 @@
+{
+  "scope": "Functional basic attacks, real controller selection and contact matrix. Original comparison is separately required before ticking validation.",
+  "characters": [
+    {
+      "id": "scorpion",
+      "name": "Scorpion",
+      "cases": 1430,
+      "passed": 1430,
+      "failures": []
+    },
+    {
+      "id": "mk-1",
+      "name": "Sonya",
+      "cases": 1302,
+      "passed": 1302,
+      "failures": []
+    }
+  ],
+  "failures": [],
+  "passed": 2732
+}

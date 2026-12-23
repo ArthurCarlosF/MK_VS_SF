@@ -1,0 +1,22 @@
+{
+  "source": "evidencias\\validacao-sonya-oito-20261222\\original\\mk-1\\trace.json",
+  "sourceCase": "airVertical-standing-kick-d18",
+  "sourceSha256": "f94ec786c6064b2ebba6c74ea457e1b1cdbafdce9d3cef769457652caf467949",
+  "start": 42,
+  "end": 59,
+  "samples": 17,
+  "passivePoseHeights": {
+    "0xff8379d0": 125,
+    "0xff837a30": 124,
+    "0xff837a90": 123,
+    "0xff837af0": 123,
+    "0xff837b50": 125,
+    "0xff837bb0": 126,
+    "0xff837c10": 126,
+    "0xff837c70": 126,
+    "0xff8396f0": 123,
+    "0xff839750": 123,
+    "0xff8397b0": 123
+  },
+  "independentValidationComplete": false
+}

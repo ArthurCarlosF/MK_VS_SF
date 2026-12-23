@@ -69,13 +69,13 @@
     },
     {
       "file": "arena/index.html",
-      "sha256": "d6a88ade377c03ebb9a8c85881fab8ac6362e25dd0544ffee0b5b7374141ff24",
-      "normalizedUtf8Sha256": "8c374c630889889bea90938c7e0d57e8087bdd755b01f579f234218f8ffb9329"
+      "sha256": "ffc9e021035a2650818fb5ec1d2beb8a836fa15520cd31b0ddef581c821a1518",
+      "normalizedUtf8Sha256": "ed577f45c57df7500e391f0cc2f2d657661877e78081651d8293052da79968e4"
     },
     {
       "file": "rede/server.cjs",
-      "sha256": "3609baaaf5a2320b2eb770211a7a5c432cf5a2cfc18f13c40194ddf4ae803a80",
-      "normalizedUtf8Sha256": "73bdae3d320c5c675663003f9878eff4fbff5f54e7edacae2801ac5c5c6c7f2b"
+      "sha256": "67bfc11ae37d45c41633383f6c464fa85617a9afe187db781330258de087a916",
+      "normalizedUtf8Sha256": "520e83b1dafe626ea5470b3babfd2be88ed0f16daeec4e7e67b1aa41734c7eb8"
     },
     {
       "file": "arena/assets/basicos-medidos-20261206/human-smoke/basic-ff936950.png",
@@ -5708,6 +5708,11 @@
     {
       "file": "arena/assets/reacoes-crouch-cobaias/scorpion/crouch-reaction-ff93e3b0.png",
       "sha256": "1bdbf67079faca6392b4b458fdb6f60a5b8b969e8b0f814779e316d424f378e3"
+    },
+    {
+      "file": "arena/basicos-contato-sonya.js",
+      "sha256": "714ec3c90901c00b473d615c9efd228bc229f6d56349d0a1214b7f7935574254",
+      "normalizedUtf8Sha256": "7c700e66fe6f544c4a8c3d115472442ad5c82223ec7077cfb1184d09de172722"
     }
   ]
 }
